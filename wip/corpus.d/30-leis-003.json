@@ -1,0 +1,1230 @@
+{
+ "country": {
+  "code": "BR-PR-FOZ-DO-IGUACU",
+  "name": "Foz do Iguaçu",
+  "slug": "brazil-foz-do-iguacu-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Foz do Iguaçu (SAPL)",
+   "email": "sapl@fozdoiguacu.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Foz do Iguaçu, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fozdoiguacu.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Foz do Iguaçu, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Foz do Iguaçu, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fozdoiguacu.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "21 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-05671": {
+   "label": "Lei nº 5.671, de 19 de março de 2026",
+   "title": "Dispõe sobre diretrizes municipais para assegurar a efetividade da prioridade no atendimento às pessoas com Diabetes Mellitus nos estabelecimentos de saúde do Município, em conformidade com a Lei Estadual nº 22.389/2025, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-19",
+   "published": "2026-03-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3726",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05669": {
+   "label": "Lei nº 5.669, de 12 de março de 2026",
+   "title": "Dispõe sobre a renovação automática de receitas médicas para pacientes com doenças crônicas previamente diagnosticadas, no âmbito do Município, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-12",
+   "published": "2026-03-13",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3623",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05668": {
+   "label": "Lei nº 5.668, de 12 de março de 2026",
+   "title": "Dispõe sobre a obrigatoriedade dos shoppings centers oferecerem, pelo menos um percentual com pontos de carregamento para veículos elétricos e híbridos, do número total de vagas de seus estacionamentos.",
+   "kind": "law",
+   "enacted": "2026-03-12",
+   "published": "2026-03-13",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3622",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05664": {
+   "label": "Lei nº 5.664, de 9 de março de 2026",
+   "title": "Dispõe sobre a substituição dos sinais sonoros nos estabelecimentos de ensino públicos e privados no âmbito do município de Foz do Iguaçu para adequação às necessidades de alunos com transtorno do espectro autista (TEA).",
+   "kind": "law",
+   "enacted": "2026-03-09",
+   "published": "2026-03-09",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3615",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05660": {
+   "label": "Lei nº 5.660, de 9 de março de 2026",
+   "title": "Autoriza a inclusão do possuidor de imóvel como responsável tributário pelo IPTU no cadastro imobiliário do Município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-09",
+   "published": "2026-03-09",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3609",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05658": {
+   "label": "Lei nº 5.658, de 3 de março de 2026",
+   "title": "Dispõe sobre a garantia de vagas nas creches e escolas de educação básica do Município de Foz do Iguaçu para crianças e adolescentes que estejam sob os cuidados do Serviço de Acolhimento em Família Acolhedora.",
+   "kind": "law",
+   "enacted": "2026-03-03",
+   "published": "2026-03-03",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3612",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05657": {
+   "label": "Lei nº 5.657, de 3 de março de 2026",
+   "title": "Dispõe sobre o fornecimento de dieta especial para pessoas com doença celíaca internadas em hospitais da rede pública e privada do Município, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-03",
+   "published": "2026-03-03",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3611",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05655": {
+   "label": "Lei nº 5.655, de 18 de fevereiro de 2026",
+   "title": "Altera a denominação de vias públicas do Loteamento denominado Gleba Guarani, localizado no Bairro Guarani. Mensagem nº 056/2025.",
+   "kind": "law",
+   "enacted": "2026-02-18",
+   "published": "2026-02-23",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3581",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05653": {
+   "label": "Lei nº 5.653, de 26 de janeiro de 2026",
+   "title": "Institui o \"Programa de Inteligência Emocional - um olhar à saúde mental\" no âmbito do Município de Foz do Iguaçu.",
+   "kind": "law",
+   "enacted": "2026-01-26",
+   "published": "2026-01-26",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3561",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05652": {
+   "label": "Lei nº 5.652, de 22 de janeiro de 2026",
+   "title": "Dispõe sobre a criação do \"Endereço Social\" no Município de Foz do Iguaçu, destinado a pessoas em situação de vulnerabilidade social, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-01-22",
+   "published": "2026-01-22",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3559",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05648": {
+   "label": "Lei nº 5.648, de 14 de janeiro de 2026",
+   "title": "Declara de Utilidade Pública a \"Associação Atlética Foz Futsal - A.A. Foz Futsal\".",
+   "kind": "law",
+   "enacted": "2026-01-14",
+   "published": "2026-01-19",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3556",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05647": {
+   "label": "Lei nº 5.647, de 14 de janeiro de 2026",
+   "title": "Declara de Utilidade Pública o Ministério Casa de Oração Unção de Deus.",
+   "kind": "law",
+   "enacted": "2026-01-14",
+   "published": "2026-01-14",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3544",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05646": {
+   "label": "Lei nº 5.646, de 14 de janeiro de 2026",
+   "title": "Declara de Utilidade Pública a \"Associação de Meliponicultores de Foz do Iguaçu - AMAsf-Foz\".",
+   "kind": "law",
+   "enacted": "2026-01-14",
+   "published": "2026-01-19",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3555",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05645": {
+   "label": "Lei nº 5.645, de 14 de janeiro de 2026",
+   "title": "Declara de Utilidade Pública a \"Associação Atlética Guairacá-AAG\".",
+   "kind": "law",
+   "enacted": "2026-01-14",
+   "published": "2026-01-19",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3554",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05644": {
+   "label": "Lei nº 5.644, de 14 de janeiro de 2026",
+   "title": "Declara de Utilidade Pública o \"Conselho Comunitário de Segurança da Vila A - Conseg Norte\".",
+   "kind": "law",
+   "enacted": "2026-01-14",
+   "published": "2026-01-14",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3543",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05643": {
+   "label": "Lei nº 5.643, de 14 de janeiro de 2026",
+   "title": "Declara de Utilidade Pública a \"APMF do 5° Colégio da Policia Militar de Foz do Iguaçu\".",
+   "kind": "law",
+   "enacted": "2026-01-14",
+   "published": "2026-01-14",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3542",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05642": {
+   "label": "Lei nº 5.642, de 14 de janeiro de 2026",
+   "title": "Dispõe sobre a obrigatoriedade de atribuição de nomes femininos em vias, logradouros e bens públicos no Município.",
+   "kind": "law",
+   "enacted": "2026-01-14",
+   "published": "2026-01-14",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3541",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05640": {
+   "label": "Lei nº 5.640, de 13 de janeiro de 2026",
+   "title": "Revoga a Lei nº 3.528, de 14 de maio de 2009, que \"Dispõe sobre a implementação do Portal da Transparência no âmbito dos Poderes Executivo e Legislativo de Foz do Iguaçu e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2026-01-13",
+   "published": "2026-01-13",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3537",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05634": {
+   "label": "Lei nº 5.634, de 15 de dezembro de 2025",
+   "title": "Declara de Utilidade Pública a organização religiosa Missão Resgate Ministério Profético de Adoração de Foz do Iguaçu.",
+   "kind": "law",
+   "enacted": "2025-12-15",
+   "published": "2025-12-15",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3511",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05631": {
+   "label": "Lei nº 5.631, de 15 de dezembro de 2025",
+   "title": "Declara de Utilidade Pública a Associação de Pais, Mestres e Funcionários - APMF - do Centro Municipal de Educação Infantil Braiz de Moura. Mensagem nº 052/2025.",
+   "kind": "law",
+   "enacted": "2025-12-15",
+   "published": "2025-12-15",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3525",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05628": {
+   "label": "Lei nº 5.628, de 15 de dezembro de 2025",
+   "title": "Dispõe sobre a obrigatoriedade da divulgação das listas de espera de pacientes que aguardam por consultas com especialidades médicas, exames e procedimentos cirúrgicos no Sistema de Saúde do Município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-12-15",
+   "published": "2025-12-15",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3528",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-05671",
+   "short": "Lei 5671/2026",
+   "title": "Lei nº 5.671, de 19 de março de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3726",
+   "first_law": "lei-2026-05671",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3726/5671.pdf",
+     "sha256": "f8ccaf2502d40ff84b2d4cfe6e0281dae7128b20e388bdd4c9711f1539af41e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.671, DE 19 DE MARÇO DE 2026.\nDispõe sobre diretrizes municipais para assegurar a efetividade da prioridade no atendimento às pessoas com Diabetes Mellitus nos estabelecimentos de saúde do Município, em conformidade com a Lei Estadual no 22.389/2025, e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o O Programa Municipal de Prioridade no Atendimento às Pessoas com Diabetes Mellitus terá como diretrizes:\nI - a observância da prioridade em exames que exijam jejum, nos termos da Lei Estadual no 22.389/2025;\nII - a ampla divulgação, por meio de cartazes, placas e avisos afixados em locais visíveis nas Unidades Básicas de Saúde (UBS), Unidades de Pronto Atendimento (UPA) e Hospitais Municipais, contendo a mensagem: \"Pessoas com Diabetes têm prioridade no atendimento em razão dos sérios riscos à saúde associados ao jejum prolongado. Lei Estadual no 22.389/2025 e Lei Municipal no 5.671/2026.\";\nIII - o estímulo à capacitação dos profissionais da rede municipal de saúde sobre os riscos do jejum prolongado em pacientes diabéticos, bem como a importância de priorizar o atendimento a este grupo;\nIV - a criação de mecanismos de monitoramento e fiscalização pela Secretaria Municipal da Saúde, garantindo o cumprimento da norma;\nV - a integração dos sistemas de agendamento para que conste, no cadastro do paciente, a informação sobre a condição clínica de diabetes, facilitando a priorização do atendimento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Caberá à Secretaria Municipal da Saúde editar normas complementares para a execução desta Lei, especialmente quanto à padronização dos avisos informativos, à forma de registro da condição de diabetes nos cadastros municipais e aos procedimentos de fiscalização.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O descumprimento das diretrizes desta Lei poderá ser objeto de denúncia junto à Secretaria Municipal da Saúde, que adotará as providências administrativas cabíveis, inclusive a aplicação de sanções, nos termos da legislação vigente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 19 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.671, de 19 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05669",
+   "short": "Lei 5669/2026",
+   "title": "Lei nº 5.669, de 12 de março de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3623",
+   "first_law": "lei-2026-05669",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-13",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3623/5669_-_promulgada.pdf",
+     "sha256": "e94c2ca018bfcbbd4900490a3c6d6bbeeddbfca273f4126c220731defcc61b86",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.669, DE 12 DE MARÇO DE 2026.\nDispõe sobre a renovação automática de receitas médicas para pacientes com doenças crônicas previamente diagnosticadas, no âmbito do Município, e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 1º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica disponibilizada, por meio do aplicativo oficial, a renovação automática de receitas médicas destinadas a pacientes da rede pública municipal de saúde cujo diagnóstico estabelecer quadro de doenças crônicas e prever o uso de medicamentos de uso contínuo e controlado.\n§ 1º O \"RP Saúde Cidadã\" ou equivalente constitui o aplicativo oficial do Município, destinado à integração eletrônica entre o sistema municipal de saúde e os pacientes da rede pública, compreendendo, entre suas finalidades, a emissão de documentos digitais.\n§ 2º Os receituários médicos poderão ser emitidos em formato digital, conforme a norma vigente que regulamenta a telemedicina e o envio de documentos médicos por meio eletrônico, desde que possuam assinatura digital do profissional de saúde.\n§ 3º Consideram-se doenças crônicas, para fins desta Lei, aquelas que demandam uso contínuo de medicamentos, tais como: hipertensão arterial, diabetes, osteoporose, cardiopatias, doenças vasculares, epilepsia, Síndrome da Imunodeficiência Adquirida (AIDS), entre outras diagnosticadas por profissional médico da rede municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A validade das receitas digitais renovadas por meio do aplicativo oficial será de 12 (doze) meses, podendo ser renovada por igual período, a partir da autorização do profissional médico responsável pelo acompanhamento do paciente.\nParágrafo único. A renovação poderá ser suspensa ou cancelada a qualquer tempo, quando o paciente deixar de realizar os exames periódicos de acompanhamento determinados pelo profissional de saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O uso do aplicativo oficial para renovação de receitas não substitui as consultas médicas de rotina ou de acompanhamento, que deverão permanecer agendadas regularmente junto à Secretaria Municipal da Saúde.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 12 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.669, de 12 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05668",
+   "short": "Lei 5668/2026",
+   "title": "Lei nº 5.668, de 12 de março de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3622",
+   "first_law": "lei-2026-05668",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-13",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3622/5668_-_promulgada.pdf",
+     "sha256": "41d287ed3158b8e2fdffbd00de13c4cd1a541a5cd730ff3a5d92ed440841c3ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.668, DE 12 DE MARÇO DE 2026.\nDispõe sobre a obrigatoriedade dos shoppings centers oferecerem, pelo menos um percentual com pontos de carregamento para veículos elétricos e híbridos, do número total de vagas de seus estacionamentos.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 1º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam obrigados os shoppings centers a oferecerem, do número total de vagas de seus estacionamentos, pelo menos 5% (cinco por cento) que disponham de pontos de carregamento para veículos elétricos e híbridos, de forma acessível e segura para os usuários.\nParágrafo único. Para os efeitos desta Lei, adotam-se as seguintes definições:\nI - veículo elétrico: veículo que emprega, de modo exclusivo, propulsão por meio de motor elétrico a partir de energia proveniente de fonte externa;\nII - veículo híbrido: veículo que utiliza, de modo combinado, propulsão por meio de motor a combustão e por meio de motor elétrico a partir de energia proveniente de fonte externa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os pontos de carregamento referidos no art. 1º deverão ser instalados em locais de fácil acesso, bem-sinalizados e compatíveis com os diferentes tipos de veículos elétricos e híbridos existentes no mercado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os shopping centers terão o prazo de 180 (cento e oitenta) dias, a contar da data de publicação desta Lei, para adequar suas instalações às exigências desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Público regulamentará esta Lei no que couber e for necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data da sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 12 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.668, de 12 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05664",
+   "short": "Lei 5664/2026",
+   "title": "Lei nº 5.664, de 9 de março de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3615",
+   "first_law": "lei-2026-05664",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-09",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3615/5664.pdf",
+     "sha256": "c284cd6ea2461a48f412c90e0b9d50913e66c567bda4769c6d20028fe3a0311f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.664, DE 9 DE MARÇO DE 2026.\nDispõe sobre a substituição dos sinais sonoros nos estabelecimentos de ensino públicos e privados no âmbito do Município de Foz do Iguaçu para adequação às necessidades de crianças e adultos com sensibilidade auditiva.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Esta Lei dispõe sobre a substituição de sirenes e sinais sonoros nos estabelecimentos de ensino públicos e privados do Município de Foz do Iguaçu que tenham matriculados crianças e adultos com sensibilidade auditiva.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Os estabelecimentos de ensino poderão substituir os sinais sonoros tradicionais por sinais musicais mais adequados às crianças e adultos com sensibilidade auditiva, minimizando incômodos sensoriais e riscos de crises de ansiedade.\nParágrafo único. A substituição poderá ocorrer de forma gradativa, levando em consideração a necessidade do estabelecimento e a viabilidade de implementação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 9 de março de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Silvana Garcia André Secretária Municipal da Educação Fábio de Mello Responsável pela Secretaria Municipal da Saúde e3dc88f0-46cf-4f49-b49a-869aa0866f2c Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 09/03/2026 às 13:19:14, SILVANA GARCIA ANDRE - SECRETARIA MUNICIPAL DE EDUCAÇÃO - 09/03/2026 às 14:17:24, FABIO DE MELLO - RESPONSAVEL PELA SECRETARIA MUNICIPAL DE SAUDE - 09/03/2026 às 16:53:10 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 09/03/2026 às 17:00:10 Documento Código: e3dc88f0-46cf-4f49-b49a-869aa0866f2c - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=e3dc88f0-46cf-4f49-b49a-869aa0866f2c P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.664/2026 Assunto: DISPÕE SOBRE A SUBSTITUIÇÃO DOS SINAIS SONOROS NOS ESTABELECIMENTOS DE ENSINO PÚBLICOS E PRIVADOS NO ÂMBITO DO MUNICÍPIO DE FOZ DO IGUAÇU PARA ADEQUAÇÃO ÀS NECESSIDADES DE CRIANÇAS E ADULTOS COM SENSIBILIDADE AUDITIVA.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=e3dc88f0-46cf-4f49-b49a-869aa0866f2c Hash do Documento Código para verificação:\ne3dc88f0-46cf-4f49-b49a-869aa0866f2c F919A8B42CB0DB2EC7D0DB1900F949262D03B5D620AB99957761A1DCBC3594D1 Anexos 5664 - SINAIS SONOROS ESCOLAS - PL 54-2025 - RANIERI..docx - 1279aacb-f78f-4ec8-a9ab-b0a177fbd9a3 PL 54-2025 - DR. RANIERI MARCHIORO.pdf - 79b9f5f8-5da8-4244-9638-7eaec8ee5562 MANIFESTAÇÃO PGM - MEMORANDO INTERNO- Nº 13770-2026.pdf - 52648620-4e04-4e5a-8112-24924cab7826 MANIFESTAÇÃO SMED - MEMORANDO INTERNO- Nº 12674-2026.pdf - ec7856ce-f9db-4138-af7e-1aad1aa92f2f MANIFESTAÇÃO SMSA - MEMORANDO INTERNO- Nº 12241-2026.pdf - 28785d10-71db-4f2a-af26-61daab1c29af 5664 - SINAIS SONOROS ESCOLAS - PL 54-2025 - RANIERI.pdf - 3d92f306-6807-4cf1-8761-2b44eca88cfa LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 09/03/2026 13:19:14 - OK Tipo: Assinatura Digital SILVANA GARCIA ANDRE (Signatário) - CPF: ***25894987** em 09/03/2026 14:17:24 - OK Tipo: Assinatura Digital FABIO DE MELLO (Signatário) - CPF: ***34638984** em 09/03/2026 16:53:10 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 09/03/2026 17:00:10 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 10/03/2026 é(são) :\nPublicado no Diário Oficial Edição: 5425 - Data: 09/03/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.664, de 9 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05660",
+   "short": "Lei 5660/2026",
+   "title": "Lei nº 5.660, de 9 de março de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3609",
+   "first_law": "lei-2026-05660",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-09",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3609/lei_ordinaria-5660-2026.pdf",
+     "sha256": "eb704c019508efd337160dc381f3f3e713650a017f5a8b3b2e60f946ad12cf71",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.660, DE 09 DE MARÇO DE 2026.\nAutoriza a inclusão do possuidor de imóvel como responsável tributário pelo IPTU no cadastro imobiliário do Município e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 7º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado a inscrição no cadastro imobiliário do município do \"possuidor do imóvel\" como responsável tributário para fins de lançamento e cobrança do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), nos termos do art. 34 do Código Tributário Nacional, sem prejuízo da responsabilidade do proprietário ou do titular do domínio útil.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins desta Lei, considera-se \"possuidor\" o indivíduo que detenha a posse direta ou indireta do imóvel, caracterizada como a situação em que alguém exerce, de fato, poderes inerentes à propriedade, independentemente da titularidade formal.\n§ 1º A comprovação da posse deverá ser realizada por meio da apresentação de documentos idôneos, admitidos conforme a natureza do caso concreto, dentre os quais se incluem:\nI - contratos escritos que atribuam a posse, tais como locação, comodato, arrendamento, cessão ou instrumentos congêneres;\nII - contrato de promessa ou compromisso de compra e venda, ou outros instrumentos translativos que confiram a posse direta ao adquirente, ainda que não registrados;\nIII - contas ou faturas de fornecimento de serviços públicos essenciais, como água, energia elétrica ou outros, emitidas em nome do possuidor;\nIV - declaração expressa do proprietário ou do titular do domínio útil, reconhecendo a condição de possuidor;\nV - decisão judicial transitada em julgado ou em vigor que reconheça a posse.\n§ 2º Em caso de conflito de posses não pacificado judicialmente, prevalecerá a responsabilidade do proprietário ou titular do domínio útil até decisão definitiva do Poder Judiciário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O cadastro imobiliário do Município deverá incluir o nome do possuidor do imóvel, quando devidamente comprovado, a fim de garantir a correta arrecadação do IPTU e evitar a frustração de receitas municipais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O possuidor do imóvel, ao ser registrado como responsável tributário, terá o direito de solicitar o parcelamento do IPTU, bem como realizar qualquer ação relacionada ao imposto, incluindo, mas não se limitando a:\nI - contestação de valores;\nII - pedidos de isenção;\nIII - recursos administrativos.\nParágrafo único. O exercício dos direitos previstos neste artigo não exclui a legitimidade do proprietário ou titular de domínio útil para intervir nos processos administrativos ou judiciais relacionados ao imóvel.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A inclusão do nome do possuidor no cadastro imobiliário poderá ser realizada através de:\nI - informações obtidas de cadastros públicos, como os de fornecimento de água e energia elétrica, da Receita Federal e de outros sistemas que possibilitem a identificação do possuidor;\nII - requerimento administrativo instruído com comprovação documental da posse.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A inclusão do possuidor como responsável tributário será subsidiária, não afastando a responsabilidade primária do proprietário ou titular do domínio útil. O Município priorizará a cobrança do proprietário, sem prejuízo da possibilidade de exigir do possuidor quando demonstrada sua utilização do imóvel.\n§ 1º O proprietário formal será notificado da inclusão do possuidor no cadastro imobiliário, preservando-se seu direito de manifestação administrativa no prazo de 30 (trinta) dias.\n§ 2º O pagamento realizado por qualquer dos responsáveis não prejudica o direito de regresso em face do outro, assegurado em ação própria ou no âmbito do processo administrativo fiscal.\n§ 3º O possuidor será excluído do cadastro imobiliário quando cessada sua posse, mediante simples comprovação documental, independentemente de anuência do proprietário.\n§ 4º Na hipótese de ocupação irregular de interesse social, caberá exclusivamente ao Município disciplinar a cobrança ou eventual isenção do tributo, sendo vedada a inclusão automática do possuidor vulnerável como responsável tributário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Antes da inscrição em dívida ativa, será facultado ao possuidor e ao proprietário requerer mediação administrativa junto à Procuradoria Fiscal do Município para dirimir divergências quanto à responsabilidade pelo tributo.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Poderá ser implementado um sistema de atualização cadastral, utilizando tecnologias de geoprocessamento e bancos de dados integrados, visando a eficiência na arrecadação e a correta identificação dos responsáveis tributários.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 09 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.660, de 9 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05658",
+   "short": "Lei 5658/2026",
+   "title": "Lei nº 5.658, de 3 de março de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3612",
+   "first_law": "lei-2026-05658",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-03",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3612/5658.pdf",
+     "sha256": "ae785532b2add746a1757c801b2d76c4f181b5b1cb9bbb8299f3acc2bf36ac8d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.658, DE 3 DE MARÇO DE 2026.\nDispõe sobre a garantia de vagas nas creches e escolas de educação básica do Município de Foz do Iguaçu para crianças e adolescentes que estejam sob os cuidados do Serviço de Acolhimento em Família Acolhedora.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica estabelecida a garantia de vagas em Centros Municipais de Educação Infantil e Escolas Municipais de Educação Básica de Foz do Iguaçu para crianças e adolescentes que estejam sob os cuidados do Serviço de Acolhimento em Famílias Acolhedoras, reconhecido e regulamentado pelo Município.\n§ 1o A garantia prevista neste artigo deverá ser assegurada em qualquer período do ano letivo e independentemente do zoneamento escolar.\n§ 2o A matrícula na instituição indicada pela família participante do Serviço de Acolhimento será efetivada de forma prioritária e sem burocracia, mediante ofício ou comunicação oficial da equipe técnica responsável pelo Serviço.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Terão preferência para vagas em período integral as crianças e adolescentes acolhidos cujas famílias acolhedoras comprovem vínculo de trabalho em horário comercial.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o As crianças e adolescentes de que trata esta Lei terão prioridade para o acesso ao transporte escolar municipal oferecido pelo Poder Público, caso a instituição de ensino escolhida não seja a mais próxima de sua residência.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o O Poder Executivo, por meio da Secretaria Municipal da Educação e da Secretaria Municipal de Assistência Social, poderá firmar termos de cooperação e criar protocolos para garantir o fluxo de comunicação e a efetivação dos direitos previstos nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 3 de março de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Silvana Garcia André Secretária Municipal da Educação Alex Priver Decian Thomazi Secretário Municipal de Assistência Social 01f3e86c-2817-49a7-a70e-46fbcf99ebc8 Autenticado com senha por ALEX PRIVER DECIAN THOMAZI - SECRETÁRIO MUNICIPAL DE ASSISTÊNCIA SOCIAL - 03/03/2026 às 13:47:01 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 03/03/2026 às 14:01:06, SILVANA GARCIA ANDRE - SECRETÁRIA MUNICIPAL DE EDUCAÇÃO - 03/03/2026 às 14:26:13 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 03/03/2026 às 14:36:06 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.658/2026 Assunto: DISPÕE SOBRE A GARANTIA DE VAGAS NAS CRECHES E ESCOLAS DE EDUCAÇÃO BÁSICA DO MUNICÍPIO DE FOZ DO IGUAÇU PARA CRIANÇAS E ADOLESCENTES QUE ESTEJAM SOB OS CUIDADOS DO SERVIÇO DE ACOLHIMENTO EM FAMÍLIA ACOLHEDORA.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=01f3e86c-2817-49a7-a70e-46fbcf99ebc8 Hash do Documento Código para verificação:\n01f3e86c-2817-49a7-a70e-46fbcf99ebc8 A48C8B84190807F62267F359A8A6E1E74CD352DC5ADA4A93317802D025AE21C7 Anexos PL 231-2025 - SOLDADO FRUET.pdf - 3a476b32-27ef-42e0-a855-017b82f91455 5658 - VAGAS CRECHES CRIANÇAS NA FAMÍLIA ACOLHEDORA - PL 231-2025 - SOLDADO FRUET.pdf - 603a032f-1b4a-4c6e-983e-1d0083338ca6 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 03/03/2026 14:01:06 - OK Tipo: Assinatura Digital SILVANA GARCIA ANDRE (Signatário) - CPF: ***25894987** em 03/03/2026 14:26:13 - OK Tipo: Assinatura Digital ALEX PRIVER DECIAN THOMAZI (Signatário) - CPF: ***50560030** em 03/03/2026 13:47:01 - OK Tipo: Assinatura Eletrônica JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 03/03/2026 14:36:06 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 04/03/2026 é(são) :\nPublicado no Diário Oficial Edição: 5420 - Data: 03/03/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.658, de 3 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05657",
+   "short": "Lei 5657/2026",
+   "title": "Lei nº 5.657, de 3 de março de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3611",
+   "first_law": "lei-2026-05657",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-03",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3611/5657.pdf",
+     "sha256": "fb1e4cc6366a8dda2d91b3f7ae0b123cd421b061ae13fae2428e5c4d3d95dbbf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.657, DE 3 DE MARÇO DE 2026.\nDispõe sobre o fornecimento de dieta especial para pessoas com doença celíaca internadas em hospitais da rede pública e privada do Município, e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam os hospitais da rede pública e privada instalados no Município obrigados a fornecer dieta especial para pessoas com doença celíaca que fizerem uso durante o período de internamento.\n§ 1o A condição de doença celíaca deverá ser comunicada pelo paciente, ou por seu responsável, à instituição de saúde, devendo constar no prontuário médico e ser obrigatoriamente observada durante todo o período de internação.\n§ 2o Para atendimento do disposto no caput deste artigo, o preparo das refeições será realizado separadamente e com a utilização de utensílios específicos, como forma de evitar contaminação por alimentos que contenham glúten.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o No caso de as refeições serem servidas em ambiente hospitalar e preparadas por empresas terceirizadas, a alimentação deverá estar em temperatura adequada, conforme a legislação sanitária vigente, e ser de preparo recente.\n§ 1o Havendo necessidade de aquecimento da comida, este deverá ser realizado em equipamento próprio e exclusivo para dietas destinadas a pessoas com doença celíaca.\n§ 2o Os utensílios utilizados para o fornecimento da alimentação da pessoa com doença celíaca deverão ser descartáveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o As instituições de saúde deverão adotar as medidas necessárias para garantir o cumprimento desta Lei, assegurando condições adequadas de preparo, armazenamento e fornecimento da alimentação destinada a pessoas com doença celíaca, respeitadas as particularidades estruturais de cada unidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o As instituições de saúde terão o prazo de 180 (cento e oitenta) dias, contados da data de publicação desta Lei, para promover as adaptações necessárias ao seu cumprimento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 3 de março de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Fábio de Mello Responsável pela Secretaria Municipal da Saúde eac0fbd9-cd90-489c-917a-a611ba3b4890 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 03/03/2026 às 09:54:11, FABIO DE MELLO - RESPONSÁVEL PELA SECRETARIA MUNICIPAL DA SAÚDE - 03/03/2026 às 10:05:09 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 03/03/2026 às 10:09:03 Documento Código: eac0fbd9-cd90-489c-917a-a611ba3b4890 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=eac0fbd9-cd90-489c-917a-a611ba3b4890 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.657/2026 Assunto: DISPÕE SOBRE O FORNECIMENTO DE DIETA ESPECIAL PARA PESSOAS COM DOENÇA CELÍACA INTERNADAS EM HOSPITAIS DA REDE PÚBLICA E PRIVADA DO MUNICÍPIO, E DÁ OUTRAS PROVIDÊNCIAS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=eac0fbd9-cd90-489c-917a-a611ba3b4890 Hash do Documento Código para verificação:\neac0fbd9-cd90-489c-917a-a611ba3b4890 61BFB315EA76E45A094F2AC7A92AFAF6F0F6FC83F6E53D9A0DF2C2061E947BA0 Anexos PL 197-2025 - BENI RODRIGUES.pdf - 76a3e889-3581-4065-8120-eeec350aa0ed 5657 - DIETA ESPECIAL PARA PESSOA DOENÇA CELÍACA - PL 197-2025 - BENI RODRIGUES.pdf - cd1abb2d-9cca-4741-a995-2bff1cd0ce67 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 03/03/2026 9:54:11 - OK Tipo: Assinatura Digital FABIO DE MELLO (Signatário) - CPF: ***34638984** em 03/03/2026 10:05:09 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 03/03/2026 10:09:03 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 04/03/2026 é(são) :\nPublicado no Diário Oficial Edição: 5420 - Data: 03/03/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.657, de 3 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05655",
+   "short": "Lei 5655/2026",
+   "title": "Lei nº 5.655, de 18 de fevereiro de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3581",
+   "first_law": "lei-2026-05655",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-02-23",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3581/5655.pdf",
+     "sha256": "c74a88fd8c35f7383ad692e31e866007ea5270d65b130e0fb2f7918abc05377d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.655, DE 18 DE FEVEREIRO DE 2026.\nAltera a denominação de vias públicas do Loteamento denominado Gleba Guarani, localizado no Bairro Guarani.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam alteradas as denominações de vias públicas do Loteamento denominado Gleba Guarani, localizado no Bairro Guarani, conforme segue:\nI - Rua D, abrangendo uma área de 3.274,19m2 (três mil, duzentos e setenta e quatro metros quadrados e dezenove decímetros quadrados), objeto da Matrícula no 99.406, do 1o Ofício, do Cartório do Registro de Imóveis desta Comarca, passa a denominar-se Rua Amaranthus;\nII - Rua E, abrangendo uma área de 2.636,87m2 (dois mil, seiscentos e trinta e seis metros quadrados e oitenta e sete decímetros quadrados), objeto da Matrícula no 99.407, do 1o Ofício, do Cartório do Registro de Imóveis desta Comarca, passa a denominar-se Rua Rosa do Deserto;\nIII - Rua F, abrangendo uma área de 1.722,89m2 (mil, setecentos e vinte e dois metros quadrados e oitenta e nove decímetros quadrados), objeto da Matrícula no 99.408, do 1o Ofício, do Cartório do Registro de Imóveis desta Comarca, passa a denominar-se Rua Cactos;\nIV - Rua Sem Denominação Oficial 1 - Parte 1, abrangendo uma área de 441,08m2 (quatrocentos e quarenta e um metros quadrados e oito decímetros quadrados), objeto da Matrícula no 99.410 e Rua Sem Denominação Oficial 1 - Parte 2, abrangendo uma área de 327,74m2 (trezentos e vinte e sete metros quadrados e setenta e quatro decímetros quadrados), objeto da Matrícula no 99.411, ambas do 1o Ofício, do Cartório do Registro de Imóveis desta Comarca, localizadas entre as Ruas D e F, passam a denominar-se Rua Lavanda; e\nV - Rua Sem Denominação Oficial 2, abrangendo uma área de 356,00 m2 (trezentos e cinquenta e seis metros quadrados), objeto da Matrícula no 99.412, do 1o Ofício, do Cartório do Registro de Imóveis desta Comarca, localizada entre as Ruas D e E, passa a denominar-se Rua Lótus.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 18 de fevereiro de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Edinardo Antônio Borba de Aguiar Secretário Municipal de Planejamento e Urbanismo - Interino a5a4732d-4196-4ce1-9752-20d8af72eb94 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 19/02/2026 às 08:53:42, EDINARDO ANTONIO BORBA DE AGUIAR - SECRETÁRIO MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E AGRICULTURA - SMDE - 23/02/2026 às 09:57:07 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 23/02/2026 às 10:07:00 Documento Código: a5a4732d-4196-4ce1-9752-20d8af72eb94 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=a5a4732d-4196-4ce1-9752-20d8af72eb94 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.655/2026 Assunto: ALTERA A DENOMINAÇÃO DE VIAS PÚBLICAS DO LOTEAMENTO DENOMINADO GLEBA GUARANI, LOCALIZADO NO BAIRRO GUARANI.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=a5a4732d-4196-4ce1-9752-20d8af72eb94 Hash do Documento Código para verificação:\na5a4732d-4196-4ce1-9752-20d8af72eb94 9BB3E7340A7C24EBE11A927910430C9E0A1C3FAF0F840BCA7C176AD8D1017236 Anexos 5655 - ALTERA DENOMINAÇÃO RUAS DO GLEBA GUARANI - PROCESSO 11190-2024 - MENSAGEM 056-2025.pdf - a164a894-57b9-4903-bc2b-ce6c7ec9b65f LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 19/02/2026 8:53:42 - OK Tipo: Assinatura Digital EDINARDO ANTONIO BORBA DE AGUIAR (Signatário) - CPF: ***25052902** em 23/02/2026 9:57:07 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 23/02/2026 10:07:00 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 24/02/2026 é(são) :\nPublicado no Diário Oficial Edição: 5414 - Data: 23/02/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.655, de 18 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05653",
+   "short": "Lei 5653/2026",
+   "title": "Lei nº 5.653, de 26 de janeiro de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3561",
+   "first_law": "lei-2026-05653",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-26",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3561/5653_-_promulgada.pdf",
+     "sha256": "36e26cc0458fcafd3a758b357fd42877a3ce5c6d878cf3070d9c5c45e54386ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.653, DE 26 DE JANEIRO DE 2026.\nInstitui o \"Programa de Inteligência Emocional - um olhar à saúde mental\" no âmbito do Município de Foz do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 1º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o \"Programa de Inteligência Emocional - um olhar à saúde mental\", a ser desenvolvido no âmbito do Município de Foz do Iguaçu.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa de que trata esta Lei terá como foco a prevenção, acolhimento e atendimento à saúde mental nas relações sociais no âmbito escolar, abrangendo os profissionais lotados na Secretaria Municipal de Educação de Foz do Iguaçu e os alunos matriculados na rede municipal de ensino.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para os efeitos desta Lei, consideram-se:\nI - inteligência emocional: a capacidade de reconhecer, avaliar e gerenciar os seus próprios sentimentos, bem como a capacidade de lidar com eles, de modo que sejam expressos de maneira apropriada e eficaz;\nII - saúde mental: um estado de bem-estar no qual o indivíduo é capaz de usar suas próprias habilidades, recuperar-se do estresse rotineiro, ser produtivo e contribuir com a sua comunidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º São objetivos do \"Programa de Inteligência Emocional - um olhar à saúde mental\":\nI - acolher os profissionais e alunos em suas fragilidades emocionais, seus sentimentos de insegurança, ansiedade e medos impactados pelas demandas apresentadas no ambiente escolar;\nII - aprimorar ações nas unidades de ensino voltadas à saúde mental, que contemplem reflexões e ações de enfrentamento referentes às fobias, bullying e a qualquer outro tipo de violência que interfira no processo de aprendizagem dos alunos, como também no desempenho do trabalho dos profissionais;\nIII - promover novas ações de cuidados com a saúde mental que proporcionem desenvolvimento pleno no âmbito cognitivo, social, físico e afetivo do público-alvo do Programa, resultando em progressos na qualidade educacional de Foz do Iguaçu;\nIV - fomentar o autoconhecimento e autocuidado, ampliando a capacidade de lidar com as situações cotidianas e, consequentemente, fortalecendo a saúde mental e o rendimento profissional/escolar;\nV - impulsionar ações preventivas aos conflitos na busca de resoluções menos reativas e mais positivas, contribuindo na formação de hábitos, atitudes e condutas de respeito em todas as relações que permeiam o cotidiano da comunidade escolar, disseminando valores da cultura de paz, do diálogo e da não violência;\nVI - reduzir os níveis de ansiedade, estresse, medos, a incidência de violência e os índices de evasão escolar;\nVII - fomentar a empatia, a compaixão e a solidariedade nas escolas e na sociedade iguaçuense;\nVIII - ensinar a lidar com as emoções e suas reações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O conteúdo e as atividades aplicadas e desenvolvidas durante o programa deverão respeitar a faixa etária, cultura, necessidades do grupo e acontecimentos atuais ligados à comunidade de Foz do Iguaçu.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 26 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.653, de 26 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05652",
+   "short": "Lei 5652/2026",
+   "title": "Lei nº 5.652, de 22 de janeiro de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3559",
+   "first_law": "lei-2026-05652",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-22",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3559/5652_-_promulgada.pdf",
+     "sha256": "645d4d5596d595c27ba5a1f634c8dbb18728704ae459a3041130fe93e4186d2e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.652, DE 22 DE JANEIRO DE 2026.\nDispõe sobre a criação do \"Endereço Social\" no Município de Foz do Iguaçu, destinado a pessoas em situação de vulnerabilidade social, e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 1º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Foz do Iguaçu, o Programa Endereço Social, com o objetivo de garantir às pessoas em situação de vulnerabilidade social, especialmente aquelas em situação de rua, migrantes, imigrantes e demais cidadãos sem residência fixa, um endereço de referência para fins de exercício de direitos e acesso a serviços públicos e privados, facilitando o acesso a programas de empregabilidade, comunicação e reinserção social.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Endereço Social consistirá em um endereço institucional disponibilizado pelo Poder Público Municipal, por meio da Secretaria competente, e funcionará como local de recebimento de correspondências, envio e recebimento de currículos, bem como recepção de propostas de emprego para seus beneficiários.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O acesso ao programa será garantido mediante o cadastramento prévio dos interessados junto à Secretaria competente, que definirá os critérios de inclusão e permanência no serviço.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Endereço Social poderá contar com parcerias públicas e privadas, incluindo organizações da sociedade civil, para ampliar suas funcionalidades e efetividade, oferecendo serviços complementares, como orientação profissional e qualificação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 22 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.652, de 22 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05648",
+   "short": "Lei 5648/2026",
+   "title": "Lei nº 5.648, de 14 de janeiro de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3556",
+   "first_law": "lei-2026-05648",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-19",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3556/5648.pdf",
+     "sha256": "7d21bb0b06b791831f292969dcf46c1ab028722762fdcdea309118a65e3ae03a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.648, DE 14 DE JANEIRO DE 2026.\nDeclara de Utilidade Pública a \"Associação Atlética Foz Futsal - A.A. Foz Futsal\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação Atlética Foz Futsal - A.A. Foz Futsal\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 14 de janeiro de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos 43560290-15ed-4d4e-ba6a-f6fdd9baf1ab Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 19/01/2026 às 10:54:39 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 19/01/2026 às 11:10:43 Documento Código: 43560290-15ed-4d4e-ba6a-f6fdd9baf1ab - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=43560290-15ed-4d4e-ba6a-f6fdd9baf1ab P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.648/2026 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO ATLÉTICA FOZ FUTSAL - A.A.\nFOZ FUTSAL\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=43560290-15ed-4d4e-ba6a-f6fdd9baf1ab Hash do Documento Código para verificação:\n43560290-15ed-4d4e-ba6a-f6fdd9baf1ab 907832C9D691BE225023A09089DA330D690E6798A5FF66EBF6ABA7CE553AD356 Anexos PL 317-2025 - ADNAN EL SAYED.pdf - 232d5b90-61a6-4ee2-b75e-79af62f5d3d1 5648 - UTILIDADE PÚBLICA ASSOCIAÇÃO ATLÉTICA FOZ FUTSAL - PL 317-2025 - ADNAN EL SAYED.pdf - fccd78a7-b504-4a8e-9093-68059c2b1bac LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 19/01/2026 10:54:39 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 19/01/2026 11:10:43 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 20/01/2026 é(são) :\nPublicado no Diário Oficial Edição: 5390 - Data: 19/01/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.648, de 14 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05647",
+   "short": "Lei 5647/2026",
+   "title": "Lei nº 5.647, de 14 de janeiro de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3544",
+   "first_law": "lei-2026-05647",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-14",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3544/5647.pdf",
+     "sha256": "76209189eab819c4c1d27f8a2e18a48b67b5c3c6ddce3352293c215c739c7f27",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.647, DE 14 DE JANEIRO DE 2026.\nDeclara de Utilidade Pública o Ministério Casa de Oração Unção de Deus.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, o Ministério Casa de Oração Unção de Deus.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 14 de janeiro de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos 1bf7247d-af0d-4517-a331-335d81765a5e Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 14/01/2026 às 13:02:50 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 14/01/2026 às 13:37:00 Documento Código: 1bf7247d-af0d-4517-a331-335d81765a5e - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=1bf7247d-af0d-4517-a331-335d81765a5e P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.647/2026 Assunto: DECLARA DE UTILIDADE PÚBLICA O MINISTÉRIO CASA DE ORAÇÃO UNÇÃO DE DEUS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=1bf7247d-af0d-4517-a331-335d81765a5e Hash do Documento Código para verificação:\n1bf7247d-af0d-4517-a331-335d81765a5e 6D02EABFDD903B58F5782874F66A90424442B9432B6BDE5AA25B2D2156AC5E57 Anexos PL 316-2025 - SIDNEI PRESTES.pdf - a016c405-1f30-4468-990a-ead6f0fa3a4a 5647 - UTILIDADE PÚBLICA MINISTÉRIO CASA DE ORAÇÃO UNÇÃO DE DEUS - PL 316-2025 - SIDNEI PRESTES.pdf - 4bdd4ddf-393e-40a0-aa1e-3c2980226d16 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 14/01/2026 13:02:50 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 14/01/2026 13:37:00 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 15/01/2026 é(são) :\nPublicado no Diário Oficial Edição: 5387 - Data: 14/01/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.647, de 14 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05646",
+   "short": "Lei 5646/2026",
+   "title": "Lei nº 5.646, de 14 de janeiro de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3555",
+   "first_law": "lei-2026-05646",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-19",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3555/5646.pdf",
+     "sha256": "50f5b0d28367a5e072909fa27aa589ea4952778533d4ec4dc804826ca1b7a09b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.646, DE 14 DE JANEIRO DE 2026.\nDeclara de Utilidade Pública a \"Associação de Meliponicultores de Foz do Iguaçu - AMAsf-Foz\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação de Meliponicultores de Foz do Iguaçu - AMAsf-Foz\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 14 de janeiro de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos f93e6e34-b2ee-4b73-b245-83ef51099c27 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 19/01/2026 às 09:02:20 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 19/01/2026 às 09:51:13 Documento Código: f93e6e34-b2ee-4b73-b245-83ef51099c27 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=f93e6e34-b2ee-4b73-b245-83ef51099c27 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.646/2026 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO DE MELIPONICULTORES DE FOZ DO IGUAÇU - AMASF-FOZ\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=f93e6e34-b2ee-4b73-b245-83ef51099c27 Hash do Documento Código para verificação:\nf93e6e34-b2ee-4b73-b245-83ef51099c27 23EC2808E70436C9D7C2412996A9298D39063630CC08BA565B5E415F54C44B9F Anexos PL 314-2025 - CABO CASSOL.pdf - 223a2e12-1045-41a3-9f1c-da0ee7f6aaa4 5646 - UTILIDADE PÚBLICA ASSOCIAÇÃO DE MELIPONICULTORES AMASF FOZ - PL 314-2025 - CABO CASSOL.pdf - d40f369c-19cf-4ef7-ab1d-c8e8925c7337 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 19/01/2026 9:02:20 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 19/01/2026 9:51:13 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 20/01/2026 é(são) :\nPublicado no Diário Oficial Edição: 5390 - Data: 19/01/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.646, de 14 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05645",
+   "short": "Lei 5645/2026",
+   "title": "Lei nº 5.645, de 14 de janeiro de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3554",
+   "first_law": "lei-2026-05645",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-19",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3554/5645.pdf",
+     "sha256": "6a8f51199620d8299b575c4e1ced56c981e68e424558dd378199441f9bb11d30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.645, DE 14 DE JANEIRO DE 2026.\nDeclara de Utilidade Pública a \"Associação Atlética Guairacá - AAG\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação Atlética Guairacá - AAG\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 14 de janeiro de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos 6886b6a2-fca3-4b87-a8e8-e72e66617123 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 19/01/2026 às 09:02:21 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 19/01/2026 às 09:52:17 Documento Código: 6886b6a2-fca3-4b87-a8e8-e72e66617123 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=6886b6a2-fca3-4b87-a8e8-e72e66617123 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.645/2026 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO ATLÉTICA GUAIRACÁ - AAG\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=6886b6a2-fca3-4b87-a8e8-e72e66617123 Hash do Documento Código para verificação:\n6886b6a2-fca3-4b87-a8e8-e72e66617123 E49FDA901FA38AC9C3B0B5850039BE02FADA8F21FF919681D58066C4B1C334E9 Anexos PL 284-2025 - BALBINOT.pdf - 63aa8d35-0937-43c5-a4d6-2491cca2b4d6 5645 - UTILIDADE PÚBLICA ASSOCIAÇÃO ATLÉTICA GUAIRACÁ AAG - PL 284-2025 - BALBINOT.pdf - b0969433-5ce8-4610-a31f-066bcc271963 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 19/01/2026 9:02:21 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 19/01/2026 9:52:17 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 20/01/2026 é(são) :\nPublicado no Diário Oficial Edição: 5390 - Data: 19/01/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.645, de 14 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05644",
+   "short": "Lei 5644/2026",
+   "title": "Lei nº 5.644, de 14 de janeiro de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3543",
+   "first_law": "lei-2026-05644",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-14",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3543/5644.pdf",
+     "sha256": "23e2727bc35306a25d21168223ef58801273a30ebc6359110353e7ef0107d424",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.644, DE 14 DE JANEIRO DE 2026.\nDeclara de Utilidade Pública o \"Conselho Comunitário de Segurança da Vila A - Conseg Norte\" A Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, o \"Conselho Comunitário de Segurança da Vila A - Conseg Norte\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 14 de janeiro de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos 8f3048b6-2112-46a1-8073-36e9f6e1e1ee Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 14/01/2026 às 13:02:50 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 14/01/2026 às 13:38:43 Documento Código: 8f3048b6-2112-46a1-8073-36e9f6e1e1ee - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=8f3048b6-2112-46a1-8073-36e9f6e1e1ee P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.644/2026 Assunto: DECLARA DE UTILIDADE PÚBLICA O \"CONSELHO COMUNITÁRIO DE SEGURANÇA DA VILA A - CONSEG NORTE\" O documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=8f3048b6-2112-46a1-8073-36e9f6e1e1ee Hash do Documento Código para verificação:\n8f3048b6-2112-46a1-8073-36e9f6e1e1ee BF988D91820EA8E61E3D01E4FAB5A470FA17BE52B8234C93EBBD33FFE4A230C7 Anexos PL 259-2025 - BOSCO FOZ.pdf - fe51fc6b-d395-4836-bd2e-3b4faab5dc38 5644 - UTILIDADE PÚBLICA CONSELHO COMUNITÁRIO SEGURANÇA VILA A - PL 259-2025 - BOSCO FOZ.pdf - 87249ce2-0e27-42e2-8a3a-71d26a340154 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 14/01/2026 13:02:50 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 14/01/2026 13:38:43 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 15/01/2026 é(são) :\nPublicado no Diário Oficial Edição: 5387 - Data: 14/01/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.644, de 14 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05643",
+   "short": "Lei 5643/2026",
+   "title": "Lei nº 5.643, de 14 de janeiro de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3542",
+   "first_law": "lei-2026-05643",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-14",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3542/5643.pdf",
+     "sha256": "13ba89cfc90ea2f02c9562be830fd98c952ecde6dfd220f943cc87d74d6d63ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.643, DE 14 DE JANEIRO DE 2026.\nDeclara de Utilidade Pública a \"APMF do 5o Colégio da Polícia Militar de Foz do Iguaçu\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"APMF do 5o Colégio da Polícia Militar de Foz do Iguaçu\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 14 de janeiro de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos d250e7f0-bd22-4c64-9e34-95a127999eec Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 14/01/2026 às 13:02:50 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 14/01/2026 às 13:39:53 Documento Código: d250e7f0-bd22-4c64-9e34-95a127999eec - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=d250e7f0-bd22-4c64-9e34-95a127999eec P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.643/2026 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"APMF DO 5º COLÉGIO DA POLÍCIA MILITAR DE FOZ DO IGUAÇU\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=d250e7f0-bd22-4c64-9e34-95a127999eec Hash do Documento Código para verificação:\nd250e7f0-bd22-4c64-9e34-95a127999eec 33563A23AE3FA59C87D4BC47402444B33D5556F62F8629A6A47C72B0F74E583F Anexos PL 223-2025 - CABO CASSOL.pdf - bd2ce9ef-b677-4baf-b164-f99a0c7d77de 5643 - UTILIDADE PÚBLICA APMF 5º COLÉGIO DE POLÍCIA MILITAR - PL 223-2025 - CABO CASSOL.pdf - 4e38d44e-1eeb-4186-8b68-e280e867e807 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 14/01/2026 13:02:50 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 14/01/2026 13:39:53 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 15/01/2026 é(são) :\nPublicado no Diário Oficial Edição: 5387 - Data: 14/01/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.643, de 14 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05642",
+   "short": "Lei 5642/2026",
+   "title": "Lei nº 5.642, de 14 de janeiro de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3541",
+   "first_law": "lei-2026-05642",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-14",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3541/5642.pdf",
+     "sha256": "2b4f5573ddb2e10747c30038f5644944cc33face95ad1fb1fd884a3a9d10fc3d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.642, DE 14 DE JANEIRO DE 2026.\nDispõe sobre a obrigatoriedade de atribuição de nomes femininos em vias, logradouros e bens públicos no Município.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica estabelecido que, a cada 3 (três) novas denominações de ruas, logradouros, praças, parques, escolas, avenidas ou demais bens e locais públicos do Município, pelo menos 1 (uma) deverá ser atribuída em homenagem a mulher.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Nos novos loteamentos aprovados no Município, no mínimo 30% (trinta por cento) das vias públicas deverão receber nomes em homenagem a mulheres.\nParágrafo único. Caberá ao órgão municipal competente, no ato de aprovação do loteamento, verificar e assegurar o cumprimento do percentual mínimo previsto no caput deste artigo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o As homenagens femininas previstas nesta Lei deverão observar, sempre que possível, a seguinte ordem de prioridade:\nI - mulheres nascidas ou que tenham residido no Município;\nII - mulheres com atuação ou relevância regional;\nIII - mulheres de importância estadual;\nIV - mulheres de notoriedade nacional.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o O disposto nesta Lei aplica-se exclusivamente às denominações realizadas após a sua entrada em vigor, não alcançando as já existentes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 14 de janeiro de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos José Teodoro Oliveira Secretário Municipal de Planejamento e Urbanismo b9b2e38d-4077-4ca1-acd1-46e4a8c4b29a Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 14/01/2026 às 12:54:42, JOSE TEODORO OLIVEIRA - SECRETÁRIO MUNICIPAL DE PLANEJAMENTO E URBANISMO - 14/01/2026 às 14:30:40 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 14/01/2026 às 14:52:23 Documento Código: b9b2e38d-4077-4ca1-acd1-46e4a8c4b29a - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=b9b2e38d-4077-4ca1-acd1-46e4a8c4b29a P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.642/2026 Assunto: DISPÕE SOBRE A OBRIGATORIEDADE DE ATRIBUIÇÃO DE NOMES FEMININOS EM VIAS, LOGRADOUROS E BENS PÚBLICOS NO MUNICÍPIO.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=b9b2e38d-4077-4ca1-acd1-46e4a8c4b29a Hash do Documento Código para verificação:\nb9b2e38d-4077-4ca1-acd1-46e4a8c4b29a 85166F81D4B73271121DD4D1F223019C1B51DFB65AA8C3D8F1EA41752BA47822 Anexos PL 212-2025 - ANICE GAZZAOUI.pdf - ab37d28c-aba4-469d-b7d4-8d18841c67b2 5642 - NOMES FEMININOS EM VIAS, LOGRADOUROS E BENS PÚBLICOS - PL 212-2025 - ANICE GAZZAOUI.pdf - 969c6816-01bf-405f-a6a7-4e9cd75c8664 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 14/01/2026 12:54:42 - OK Tipo: Assinatura Digital JOSE TEODORO OLIVEIRA (Signatário) - CPF: ***41647000** em 14/01/2026 14:30:40 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 14/01/2026 14:52:23 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 15/01/2026 é(são) :\nPublicado no Diário Oficial Edição: 5387 - Data: 14/01/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.642, de 14 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05640",
+   "short": "Lei 5640/2026",
+   "title": "Lei nº 5.640, de 13 de janeiro de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3537",
+   "first_law": "lei-2026-05640",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-13",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3537/5640.pdf",
+     "sha256": "25ef2418ed913225c6f99b81f75f703ec1f16cb916408e85116130d1d0ef15d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.640, DE 13 DE JANEIRO DE 2026.\nRevoga a Lei no 3.528, de 14 de maio de 2009, que \"Dispõe sobre a implementação do Portal da Transparência no âmbito dos Poderes Executivo e Legislativo de Foz do Iguaçu e dá outras providências\" A Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica revogada a Lei no 3.528, de 14 de maio de 2009.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 13 de janeiro de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Toríbio Ramão Silveira Controlador-Geral do Município fc0cfb2d-5a62-4d3e-b15a-5650626e5338 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 13/01/2026 às 13:09:39, TORIBIO RAMÃO SILVEIRA - CONTROLADOR GERAL DO MUNICÍPIO - 13/01/2026 às 13:58:28 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 13/01/2026 às 14:45:39 Documento Código: fc0cfb2d-5a62-4d3e-b15a-5650626e5338 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=fc0cfb2d-5a62-4d3e-b15a-5650626e5338 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.640/2026 Assunto: REVOGA A LEI Nº 3.528, DE 14 DE MAIO DE 2009, QUE \"DISPÕE SOBRE A IMPLEMENTAÇÃO DO PORTAL DA TRANSPARÊNCIA NO ÂMBITO DOS PODERES EXECUTIVO E LEGISLATIVO DE FOZ DO IGUAÇU E DÁ OUTRAS PROVIDÊNCIAS\" O documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=fc0cfb2d-5a62-4d3e-b15a-5650626e5338 Hash do Documento Código para verificação:\nfc0cfb2d-5a62-4d3e-b15a-5650626e5338 350BA636BB19665A85D54A32E691BAB86B46963027F4E17B78665421CA156C00 Anexos PL 174-2025 - MESA DIRETORA.pdf - b94fa2da-47a4-409c-b455-62a435bf3eb4 MANIFESTAÇÃO CGM - MEMORANDO INTERNO- Nº 1260-2026.pdf - ca39c71b-c863-4e3c-ade8-0e06d7377fea MANIFESTAÇÃO PGM - MEMORANDO INTERNO- Nº 1428-2026.pdf - 9edb7778-12d6-47cc-b5be-6914495296e7 5640 - REVOGA LEI 3528-2009 - PORTAL DA TRANSPARÊNCIA - PL 174-2025 - MESA DIRETORA.pdf - f3db51cb-5f47-47c6-b17d-c4f7596ba784 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 13/01/2026 13:09:39 - OK Tipo: Assinatura Digital TORIBIO RAMÃO SILVEIRA (Signatário) - CPF: ***18059953** em 13/01/2026 13:58:28 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 13/01/2026 14:45:39 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 14/01/2026 é(são) :\nPublicado no Diário Oficial Edição: 5386 - Data: 13/01/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.640, de 13 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05634",
+   "short": "Lei 5634/2025",
+   "title": "Lei nº 5.634, de 15 de dezembro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3511",
+   "first_law": "lei-2025-05634",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-15",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3511/5634.pdf",
+     "sha256": "0e3c0529b96ad1ca5fc43d68e22a4e974e45c8a92dab1266ee5867002c80886e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.634, DE 15 DE DEZEMBRO DE 2025.\nDeclara de Utilidade Pública a organização religiosa Missão Resgate Ministério Profético de Adoração de Foz do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a organização religiosa Missão Resgate Ministério Profético de Adoração de Foz do Iguaçu.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 15 de dezembro de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos 3b0c8453-b792-435f-b6b0-46fd13c89a7c Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 15/12/2025 às 13:59:09 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 15/12/2025 às 15:33:48 Documento Código: 3b0c8453-b792-435f-b6b0-46fd13c89a7c - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=3b0c8453-b792-435f-b6b0-46fd13c89a7c P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.634/2025 Assunto: DECLARA DE UTILIDADE PÚBLICA A ORGANIZAÇÃO RELIGIOSA MISSÃO RESGATE MINISTÉRIO PROFÉTICO DE ADORAÇÃO DE FOZ DO IGUAÇU.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=3b0c8453-b792-435f-b6b0-46fd13c89a7c Hash do Documento Código para verificação:\n3b0c8453-b792-435f-b6b0-46fd13c89a7c 8A85A687C4D966D7B78301E9D54A998F14596F059BB6A9DE159D99FFF1894722 Anexos 5634 - UTILIDADE PÚBLICA MISSÃO RESGATE PROFÉTICO - PL 265-2025 - SOLDADO FRUET.pdf - a0bcf1a7-c686-47b5-b396-c4c9e6157174 PL 265-2025 - SOLDADO FRUET.pdf - dca9a0ef-1e9b-4677-a94a-601985344ff1 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 15/12/2025 13:59:09 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 15/12/2025 15:33:48 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 16/12/2025 é(são) :\nPublicado no Diário Oficial Edição: 5371 - Data: 15/12/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.634, de 15 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05631",
+   "short": "Lei 5631/2025",
+   "title": "Lei nº 5.631, de 15 de dezembro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3525",
+   "first_law": "lei-2025-05631",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-15",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3525/5631.pdf",
+     "sha256": "f821182defbd4fd28ef7d375ec7343fb046173ad0033d0241d7e5fd299463787",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.631, DE 15 DE DEZEMBRO DE 2025.\nDeclara de Utilidade Pública a Associação de Pais, Mestres e Funcionários - APMF - do Centro Municipal de Educação Infantil Braiz de Moura.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a Associação de Pais, Mestres e Funcionários - APMF - do Centro Municipal de Educação Infantil Braiz de Moura.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o desta Lei deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei revogando os efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 15 de dezembro de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos fd4fabb4-c575-47e2-9af3-6e3489eb961c Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 15/12/2025 às 13:59:09 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 15/12/2025 às 15:32:53 Documento Código: fd4fabb4-c575-47e2-9af3-6e3489eb961c - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=fd4fabb4-c575-47e2-9af3-6e3489eb961c P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.631/2025 Assunto: DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE PAIS, MESTRES E FUNCIONÁRIOS - APMF - DO CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL BRAIZ DE MOURA.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=fd4fabb4-c575-47e2-9af3-6e3489eb961c Hash do Documento Código para verificação:\nfd4fabb4-c575-47e2-9af3-6e3489eb961c AFB53CC806A9E16755D02021FAAAC75BF87122FDACC8EB538866ECEA4C7312F7 Anexos 5631 - UTILIDADE PÚBLICA APMF CMEI BRAIZ DE MOURA - MI 46255-2025 - MENSAGEM 052-2025.pdf - e3df7da0-af70-4251-98eb-76703e77fce6 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 15/12/2025 13:59:09 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 15/12/2025 15:32:53 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 16/12/2025 é(são) :\nPublicado no Diário Oficial Edição: 5371 - Data: 15/12/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.631, de 15 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05628",
+   "short": "Lei 5628/2025",
+   "title": "Lei nº 5.628, de 15 de dezembro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3528",
+   "first_law": "lei-2025-05628",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-15",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3528/5628.pdf",
+     "sha256": "bce90eb57d67b14442f7bd20c5fb3e93de7d1e3b14414057ba5df57aa6e697de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.628, DE 15 DE DEZEMBRO DE 2025.\nDispõe sobre a obrigatoriedade da divulgação das listas de espera de pacientes que aguardam por consultas com especialidades médicas, exames e procedimentos cirúrgicos no Sistema de Saúde do Município e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 7º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal obrigado a dar transparência, de forma atualizada e periódica, às listas de pacientes que aguardam por consultas com especialidades médicas, exames e procedimentos cirúrgicos eletivos no âmbito da rede pública municipal de saúde de Foz do Iguaçu e instituições prestadoras de serviços público de saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O paciente que aguarda por consultas com especialidades médicas, exames ou procedimentos cirúrgicos eletivos na rede pública municipal de saúde de Foz do Iguaçu poderá consultar, em canais oficiais de fácil acesso e aplicação para dispositivos digitais móveis, além da sua posição individual nas listas de espera, as listas gerais de serviços de saúde, discriminadas por especialidade, tipo de exame e de procedimento cirúrgico eletivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º No ato da solicitação da consulta, exame ou cirurgia, o paciente receberá um protocolo, independentemente de solicitação, no qual deverá constar todas as informações necessárias para conferência.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A divulgação das informações de que trata esta Lei deve observar o direito à privacidade do paciente e demais ditames da Lei Federal nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados e deverá conter:\nI - as iniciais dos nomes e o número do Cartão Nacional de Saúde - CNS dos inscritos para a respectiva consulta, exame ou procedimento cirúrgico;\nII - a data de solicitação da consulta, do exame ou do procedimento cirúrgico;\nIII - a posição momentânea que o paciente ocupa na lista;\nIV - a relação dos pacientes já atendidos e a respectiva data de atendimento, mediante iniciais dos nomes e o número do CNS.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A atualização das respectivas listas deverá ser feita semanalmente pelo Poder Executivo Municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As listagens disponibilizadas deverão ser específicas para cada modalidade de consulta, exame ou intervenção cirúrgica e abranger todos os pacientes inscritos nas diversas unidades de saúde do Município, incluindo as entidades conveniadas ou quaisquer outros prestadores que recebam recursos públicos do Município.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As unidades de saúde afixarão, em local visível, as principais informações relacionadas ao modo de acesso às informações de que trata esta Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 15 de dezembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.628, de 15 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
