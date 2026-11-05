@@ -1,0 +1,1986 @@
+{
+ "country": {
+  "code": "BR-PR-FOZ-DO-IGUACU",
+  "name": "Foz do Iguaçu",
+  "slug": "brazil-foz-do-iguacu-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Foz do Iguaçu (SAPL)",
+   "email": "sapl@fozdoiguacu.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Foz do Iguaçu, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fozdoiguacu.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Foz do Iguaçu, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Foz do Iguaçu, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fozdoiguacu.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "35 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-05716": {
+   "label": "Lei nº 5.716, de 3 de julho de 2026",
+   "title": "Dispõe sobre a obrigatoriedade da manutenção das estradas rurais do Município por onde trafegam os veículos do transporte escolar.",
+   "kind": "law",
+   "enacted": "2026-07-03",
+   "published": "2026-07-03",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4089",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05715": {
+   "label": "Lei nº 5.715, de 30 de junho de 2026",
+   "title": "Altera a Lei nº 4.740, de 6 de junho de 2019, que \"Dispõe sobre o alinhamento e retirada de fios em desuso de postes do Município\".",
+   "kind": "law",
+   "enacted": "2026-06-30",
+   "published": "2026-07-01",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4088",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05714": {
+   "label": "Lei nº 5.714, de 26 de junho de 2026",
+   "title": "Institui a Política de Gestão do Atestado Médico e Declaração de Comparecimento (PGADC) na rede pública municipal de saúde e estabelece diretrizes para a emissão ética, responsável e transparente de atestados médicos e declarações de comparecimento, com vistas à otimização dos serviços de saúde e combate ao uso indevido.",
+   "kind": "law",
+   "enacted": "2026-06-26",
+   "published": "2026-06-29",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4087",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05713": {
+   "label": "Lei nº 5.713, de 26 de junho de 2026",
+   "title": "Institui critério objetivo de priorização no acesso a programas municipais de qualificação profissional, geração de emprego e renda e inclusão produtiva para mães atípicas e cuidadores no Município de Foz do Iguaçu.",
+   "kind": "law",
+   "enacted": "2026-06-26",
+   "published": "2026-06-30",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4086",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05712": {
+   "label": "Lei nº 5.712, de 22 de junho de 2026",
+   "title": "Altera a Lei nº 5.229, de 29 de março de 2023, que \"Estabelece o direito de as mães amamentarem os seus filhos durante a realização de concursos públicos na administração pública direta e indireta do Município de Foz do Iguaçu\".",
+   "kind": "law",
+   "enacted": "2026-06-22",
+   "published": "2026-06-22",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4080",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05711": {
+   "label": "Lei nº 5.711, de 18 de junho de 2026",
+   "title": "Autoriza o Instituto de Habitação de Foz do Iguaçu - FOZHABITA - a filiar-se à Associação Brasileira de COHAB's e Agentes Públicos de Habitação - ABC Habitação. Mensagem nº 014/2026.",
+   "kind": "law",
+   "enacted": "2026-06-18",
+   "published": "2026-06-19",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4079",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05710": {
+   "label": "Lei nº 5.710, de 17 de junho de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a conceder reposição salarial nos vencimentos e proventos dos Servidores do Quadro Geral de Cargos do Plano de Carreira do Município, das tabelas de funções gratificadas, e fixa o novo valor do auxílio-alimentação estabelecido na Lei nº 5.182, de 17 de outubro de 2022. Mensagem nº 016/2026",
+   "kind": "law",
+   "enacted": "2026-06-17",
+   "published": "2026-06-17",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4077",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05709": {
+   "label": "Lei nº 5.709, de 9 de junho de 2026",
+   "title": "Altera a Lei nº 5.159, de 21 de setembro de 2022, que \"Dispõe sobre os requisitos de investidura e atribuições dos cargos de provimento em comissão e das funções gratificadas da Câmara Municipal de Foz do Iguaçu\".",
+   "kind": "law",
+   "enacted": "2026-06-09",
+   "published": "2026-06-09",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4074",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05707": {
+   "label": "Lei nº 5.707, de 2 de junho de 2026",
+   "title": "Dispõe sobre a obrigatoriedade de isonomia nas premiações para homens e mulheres em competições esportivas que recebam recursos públicos ou apoio do Município de Foz do Iguaçu, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-02",
+   "published": "2026-06-02",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4073",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05706": {
+   "label": "Lei nº 5.706, de 2 de junho de 2026",
+   "title": "Declara de Utilidade Pública a \"Associação de Ciclismo, Esporte e Lazer de Foz do Iguaçu - ACELFI\".",
+   "kind": "law",
+   "enacted": "2026-06-02",
+   "published": "2026-06-02",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4072",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05705": {
+   "label": "Lei nº 5.705, de 27 de maio de 2026",
+   "title": "Institui o protocolo de atuação antirracista e de combate à intolerância religiosa nas escolas das redes pública e privada do município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-27",
+   "published": "2026-05-28",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4068",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05704": {
+   "label": "Lei nº 5.704, de 27 de maio de 2026",
+   "title": "Institui e inclui no Calendário Oficial de Eventos do Município de Foz do Iguaçu o \"Dia Municipal do Flash Back\".",
+   "kind": "law",
+   "enacted": "2026-05-27",
+   "published": "2026-05-28",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4070",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00462": {
+   "label": "Lei Complementar nº 462, de 27 de maio de 2026",
+   "title": "Altera a Lei Complementar nº 7, de 18 de novembro de 1991, que \"Dispõe sobre a utilização dos logradouros públicos no Município de Foz do Iguaçu, o bem-estar, a ordem, os costumes e a segurança pública, estabelece normas de proteção e conservação do meio ambiente, observadas as normas federais e estaduais relativas às matérias, e revoga a lei nº 1780/80\".",
+   "kind": "law",
+   "enacted": "2026-05-27",
+   "published": "2026-05-28",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4071",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05703": {
+   "label": "Lei nº 5.703, de 26 de maio de 2026",
+   "title": "Declara de Utilidade Pública a \"Associação dos Praças Unidos\".",
+   "kind": "law",
+   "enacted": "2026-05-26",
+   "published": "2026-05-26",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4069",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05702": {
+   "label": "Lei nº 5.702, de 14 de maio de 2026",
+   "title": "Cria o Fundo Municipal de Promoção da Igualdade Racial - FMPIR -, no âmbito do Município de Foz do Iguaçu. Mensagem nº 011/2026.",
+   "kind": "law",
+   "enacted": "2026-05-14",
+   "published": "2026-05-14",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4030",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05701": {
+   "label": "Lei nº 5.701, de 13 de maio de 2026",
+   "title": "Dispõe sobre a declaração de Utilidade Pública a entidades no Município e revoga a Lei nº 2.643, de 3 de setembro de 2002.",
+   "kind": "law",
+   "enacted": "2026-05-13",
+   "published": "2026-05-13",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3994",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05700": {
+   "label": "Lei nº 5.700, de 11 de maio de 2026",
+   "title": "Institui o \"Programa Bosque da Vida\", estabelece o plantio de uma árvore nativa para cada nascimento ou adoção e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-11",
+   "published": "2026-05-12",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3920",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05699": {
+   "label": "Lei nº 5.699, de 11 de maio de 2026",
+   "title": "Institui e inclui no Calendário Oficial de Eventos do Município o Dia dos Povos Indígenas.",
+   "kind": "law",
+   "enacted": "2026-05-11",
+   "published": "2026-05-12",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3919",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00461": {
+   "label": "Lei Complementar nº 461, de 11 de maio de 2026",
+   "title": "Altera a Lei Complementar nº 7, de 18 de novembro de 1991, que \"Dispõe sobre a utilização dos logradouros públicos no Município de Foz do Iguaçu, o bem-estar, a ordem, os costumes e a segurança pública, estabelece normas de proteção e conservação do meio ambiente, observadas as normas federais e estaduais relativas às matérias, e revoga a lei nº 1780/80\".",
+   "kind": "law",
+   "enacted": "2026-05-11",
+   "published": "2026-05-12",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3922",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05698": {
+   "label": "Lei nº 5.698, de 8 de maio de 2026",
+   "title": "Institui o Programa \"Foz de Braços Abertos\", voltado à promoção da receptividade turística qualificada no município e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-05-08",
+   "published": "2026-05-11",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3918",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05697": {
+   "label": "Lei nº 5.697, de 7 de maio de 2026",
+   "title": "Institui a Política Pública Comunidade Produtiva no Município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-07",
+   "published": "2026-05-08",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3917",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05696": {
+   "label": "Lei nº 5.696, de 6 de maio de 2026",
+   "title": "Altera a Lei nº 5.130, de 6 de julho de 2022, que \"Dispõe sobre a inclusão do ensino de Noções Básicas de Cidadania nos estabelecimentos escolares da rede pública municipal\".",
+   "kind": "law",
+   "enacted": "2026-05-06",
+   "published": "2026-05-06",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3913",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05695": {
+   "label": "Lei nº 5.695, de 5 de maio de 2026",
+   "title": "Dispõe sobre a obrigatoriedade de realização de estudo de tráfego para a implantação de novas faixas exclusivas de ônibus no Município de Foz do Iguaçu e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-05",
+   "published": "2026-05-06",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3921",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05694": {
+   "label": "Lei nº 5.694, de 4 de maio de 2026",
+   "title": "Dispõe sobre a instalação e o compartilhamento de imagens de câmeras de segurança no âmbito do Município de Foz do Iguaçu e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-07",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3915",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05693": {
+   "label": "Lei nº 5.693, de 4 de maio de 2026",
+   "title": "Dispõe sobre as diretrizes para a instituição, no âmbito do Município de Foz do Iguaçu, do Programa de Atendimento Integral e do Cadastro Municipal para Pessoas com Doença de Alzheimer, Doença de Parkinson e Outras Demências, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3924",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05691": {
+   "label": "Lei nº 5.691, de 28 de abril de 2026",
+   "title": "Institui e inclui o evento \"MegaRock\" no Calendário Oficial de Eventos do Município de Foz do Iguaçu e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-28",
+   "published": "2026-04-30",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3916",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05690": {
+   "label": "Lei nº 5.690, de 24 de abril de 2026",
+   "title": "Declara de Utilidade Pública o \"Instituto Cultural Três Fronteiras\".",
+   "kind": "law",
+   "enacted": "2026-04-24",
+   "published": "2026-04-27",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3912",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05689": {
+   "label": "Lei nº 5.689, de 24 de abril de 2026",
+   "title": "Declara de Utilidade Pública a ONG Risoterapia.",
+   "kind": "law",
+   "enacted": "2026-04-24",
+   "published": "2026-04-27",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3911",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00460": {
+   "label": "Lei Complementar nº 460, de 24 de abril de 2026",
+   "title": "Altera a Lei Complementar nº 414, de 20 de dezembro de 2023, que \"Institui o regime jurídico dos servidores da Câmara Municipal de Foz do Iguaçu e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2026-04-24",
+   "published": "2026-04-27",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3910",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05688": {
+   "label": "Lei nº 5.688, de 23 de abril de 2026",
+   "title": "Altera a Lei nº 3.534, de 4 de junho de 2009, que Dispõe sobre a inclusão no calendário oficial de eventos, o Natal das Cataratas do Iguaçu. Mensagem nº 006/2026.",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-23",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3909",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05687": {
+   "label": "Lei nº 5.687, de 17 de abril de 2026",
+   "title": "Altera a Lei nº 4.553, de 18 de outubro 2017, que \"Estabelece a obrigatoriedade dos estabelecimentos de saúde fixarem, em lugar visível, a lista dos médicos, odontólogos, enfermeiros, gerentes ou gestores e demais servidores que estejam lotados nas unidades e que devam prestar atendimento à população\".",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-22",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3902",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05686": {
+   "label": "Lei nº 5.686, de 9 de abril de 2026",
+   "title": "Dispõe sobre a proibição de práticas que promovam a adultização de crianças no âmbito do Município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-09",
+   "published": "2026-04-10",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3914",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05684": {
+   "label": "Lei nº 5.684, de 6 de abril de 2026",
+   "title": "Altera a Lei nº 5.578, de 2 de setembro de 2025, que \"Dispõe sobre a obrigatoriedade de prestação de informações pelo Poder Executivo Municipal acerca da execução de emendas parlamentares ao orçamento anual, em observância aos princípios da publicidade e transparência da administração pública, e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2026-04-06",
+   "published": "2026-04-06",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3893",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05680": {
+   "label": "Lei nº 5.680, de 31 de março de 2026",
+   "title": "Dispõe sobre a instalação de Ecopontos em Foz do Iguaçu, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-31",
+   "published": "2026-04-01",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3889",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05675": {
+   "label": "Lei nº 5.675, de 24 de março de 2026",
+   "title": "Declara as atividades do Programa Educacional de Resistência às Drogas e à Violência - PROERD como Patrimônio Imaterial do Município.",
+   "kind": "law",
+   "enacted": "2026-03-24",
+   "published": "2026-03-27",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3731",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-05716",
+   "short": "Lei 5716/2026",
+   "title": "Lei nº 5.716, de 3 de julho de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4089",
+   "first_law": "lei-2026-05716",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-03",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4089/5716.pdf",
+     "sha256": "b8ad80df64f00c1c078a734255ea070bab495b42a8de86e249b9d85954e483a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.716, DE 03 DE JULHO DE 2026.\nDispõe sobre a obrigatoriedade da manutenção das estradas rurais do Município por onde trafegam os veículos do transporte escolar.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 1º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecida a obrigatoriedade da manutenção de todas as estradas rurais do Município de Foz do Iguaçu por onde trafegam os veículos do transporte escolar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os materiais utilizados para a manutenção das estradas rurais deverão ser depositados em locais estratégicos, de acordo com estudos de engenharia de tráfego, visando garantir a segurança dos estudantes usuários do transporte.\nParágrafo único. O material utilizado para manutenção nas estradas principais também deve ser utilizado nas estradas periféricas, de acordo com a necessidade local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O Poder Executivo, por meio do órgão municipal competente, ficará encarregado de coordenar e supervisionar a manutenção das estradas rurais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° A Secretaria Municipal de Educação será responsável por apresentar semestralmente todos os itinerários percorridos pelos veículos do transporte público escolar ao órgão municipal competente, com vistas à regularidade de vistoria e manutenção nas estradas indicadas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 03 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.716, de 3 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05715",
+   "short": "Lei 5715/2026",
+   "title": "Lei nº 5.715, de 30 de junho de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4088",
+   "first_law": "lei-2026-05715",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-01",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4088/5715.pdf",
+     "sha256": "8c1085163775c7fd3272d3c9e6f57df5bd665eb90ff20d30b49c21e6070a1d62",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.715, DE 30 DE JUNHO DE 2026.\nAltera a Lei no 4.740, de 6 de junho de 2019, que \"Dispõe sobre o alinhamento e retirada de fios em desuso de postes do Município\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica alterado o caput, bem como acrescidos os §§ 2o, 3o, 4o, 5o e 6o, renumerando-se o Parágrafo único como § 1o, todos do art. 5o da Lei no 4.740, de 6 de junho de 2019, passando a ter a seguinte redação:\n\"Art. 5o As fiações e equipamentos instalados nos postes deverão ser identificados de forma visível, padronizada e rastreável, contendo o nome das empresas concessionárias ou permissionárias de energia elétrica, telefonia, internet, televisão por assinatura e afins ou sua marca comercial, devendo ainda ser instalados separadamente, salvo quando o desenvolvimento tecnológico permitir compartilhamento, nos termos do regulamento.\n§ 1o Nas ruas arborizadas, os fios condutores de energia elétrica, telefônicos e demais instalações deverão ser estendidos à distância razoável das árvores ou convenientemente isolados.\n§ 2o A identificação deverá ser realizada por meio de plaquetas, etiquetas, anilhas ou outro meio físico equivalente, fixado de forma permanente e confeccionado em material resistente às condições climáticas, de modo a garantir sua durabilidade e legibilidade.\n§ 3o A identificação deverá conter, no mínimo:\nI - o nome das empresas concessionárias ou permissionárias de energia elétrica, telefonia, internet, televisão por assinatura e afins ou sua marca comercial;\nII - número de identificação exclusivo ou código que permita a rastreabilidade do cabo ou equipamento;\nIII - meio de contato válido da empresa responsável, preferencialmente telefone, sítio eletrônico, QR Code ou outro meio que possibilite sua rápida identificação.\n§ 4o Considera-se rastreável a identificação que permita, por meio físico ou eletrônico, a vinculação inequívoca do cabo ou equipamento à empresa responsável, possibilitando sua identificação, localização e responsabilização pelos órgãos competentes.\n§ 5o As empresas concessionárias ou permissionárias de energia elétrica, telefonia, internet, televisão por assinatura e afins deverão manter cadastro atualizado de suas redes e equipamentos instalados no Município, contendo as informações necessárias à sua identificação e rastreabilidade, devendo apresentá-lo ao Poder Executivo quando solicitado.\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=3d58d917-eaa7-4446-83f5-a78cea11e583 .../Lei no 5.715 - fl. 02\n§ 6o Ainda que a execução dos serviços seja realizada por empresa terceirizada, a identificação das fiações e equipamentos deverá conter, obrigatoriamente, o nome das empresas concessionárias ou permissionárias de energia elétrica, telefonia, internet, televisão por assinatura e afins responsáveis pela rede, observado o disposto no § 3o deste artigo.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 30 de junho de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Alecsandro Broio Oliveira Secretária Municipal de Obras P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=3d58d917-eaa7-4446-83f5-a78cea11e583 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.715/2026 Assunto: ALTERA A LEI Nº 4.740, DE 6 DE JUNHO DE 2019, QUE \"DISPÕE SOBRE O ALINHAMENTO E RETIRADA DE FIOS EM DESUSO DE POSTES DO MUNICÍPIO\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=3d58d917-eaa7-4446-83f5-a78cea11e583 Hash do Documento Código para verificação:\nCA8BCACE56D5C3CB87D335ABED4B77B0B43D5E19835B28D75D07F789045D4FA3 Anexos PL 20-2026 - DR. RANIERI MARCHIORO.pdf - a95dbb98-6bd8-4b15-909f-b9318d5fde2f DESPACHO SMFO - MEMORANDO INTERNO- Nº 42312-2026.pdf - a316a496-6a66-4320-b8c0-08fc95139a9d MANIFESTAÇÃO PGM - PARECER- Nº 775-2026.pdf - 63dafeb9-0991-4099-8559-1f74798ea077 MANIFESTAÇÃO SMOB - MEMORANDO INTERNO- Nº 45301-2026.pdf - 8e9b03e7-1fc8-48c0-be5b-7a461afc2543 5715 - ALTERA LEI 4740-2019 - RETIRADA DE FIOS DE ENERGIA - PL 20-26 - VEREADOR RANIEI MARCHIORO.pdf - 81b37f2e-1469-4afb-9a36-dbaba2d79461 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 01/07/2026 14:00:25 - OK Tipo: Assinatura Digital ALECSANDRO BROIO OLIVEIRA (Signatário) - CPF: ***69844998** em 01/07/2026 15:37:43 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 01/07/2026 15:43:12 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 02/07/2026 é(são) :\nPublicado no Diário Oficial Edição: 5500 - Data: 01/07/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.715, de 30 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05714",
+   "short": "Lei 5714/2026",
+   "title": "Lei nº 5.714, de 26 de junho de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4087",
+   "first_law": "lei-2026-05714",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-29",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4087/5714.pdf",
+     "sha256": "6ca319b2ff6db97a28a0acbeb6fbf0a233740d460610d8a8f474ad62d3601326",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.714, DE 26 DE JUNHO DE 2026.\nInstitui a Política de Gestão do Atestado Médico e Declaração de Comparecimento (PGADC) na rede pública municipal de saúde e estabelece diretrizes para a emissão ética, responsável e transparente de atestados médicos e declarações de comparecimento, com vistas à otimização dos serviços de saúde e combate ao uso indevido.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituída, no âmbito da Secretaria Municipal da Saúde (SMSA) a Política de Gestão do Atestado Médico e Declaração de Comparecimento (PGADC), com o objetivo de regulamentar, orientar e promover a emissão criteriosa e ética de atestados médicos e de declarações de comparecimento nas unidades públicas de saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o São objetivos da Política de Gestão do Atestado Médico e Declaração de Comparecimento (PGADC):\nI - promover a emissão de atestados médicos de forma responsável e ética, priorizando as reais necessidades clínicas dos pacientes;\nII - promover a eficiência do sistema de saúde, desonerando as unidades de urgência e básica de atendimentos cuja única finalidade seja a obtenção de justificativas de ausência sem real necessidade de intervenção médica;\nIII - fortalecer a autonomia e responsabilidade técnica do profissional médico, garantindo que a decisão de afastamento seja fundamentada unicamente no julgamento clínico e na ética profissional;\nIV - coibir o uso indevido, fraudulento ou especulativo de documentos médicos para justificação de faltas não abonadas;\nV - estabelecer mecanismos de monitoramento e transparência sobre a utilização e a emissão dos documentos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o A emissão de documentos comprobatórios de atendimento nas unidades de saúde públicas do Município observará os seguintes critérios, respeitada a prerrogativa exclusiva do médico quanto ao ato pericial:\nI - atestado médico para afastamento: documento destinado a pacientes que necessitem de repouso ou afastamento de suas atividades laborais ou escolares por motivo de doença, emitido exclusivamente após avaliação médica;\nII - atestado para período de consulta: documento que atesta apenas o período em que o paciente permaneceu na unidade de saúde para atendimento, exames ou procedimentos, sem indicação de afastamento prolongado;\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=9fa333b6-a690-41d4-b33c-d03ddd6c07c0 .../Lei no 5.714 - fl. 02\nIII - declaração de comparecimento: nos casos que não se enquadrem na emissão de atestados de afastamento laboral e escolar conforme os incisos I e II deste artigo, as declarações de comparecimento podem ser solicitadas ao médico, no consultório ou emitidas pelo profissional responsável.\nParágrafo único. Todo atestado médico ou declaração de comparecimento deverá conter a identificação completa do profissional responsável ou da unidade emissora, a data e o horário do atendimento, devendo ser preenchido de forma clara e legível, sem rasuras.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Os atestados médicos de afastamento somente serão emitidos nos seguintes casos:\nI - quando o paciente estiver internado ou em observação clínica;\nII - quando, após avaliação clínica presencial, o médico assistente verificar que o quadro de saúde do paciente exige imperiosamente o afastamento das atividades laborais, escolares ou habituais para recuperação ou para evitar contágio.\n§ 1o Nos casos em que o quadro clínico do paciente não exigir afastamento, poderá ser emitido atestado correspondente apenas ao tempo de permanência na unidade ou, se necessário, declaração de comparecimento, que poderá ser fornecida pelo médico ou profissional de enfermagem.\n§ 2o É vedada a emissão de atestados médicos de afastamento quando, após avaliação clínica, não se constatar incapacidade temporária ou necessidade de afastamento das atividades habituais do paciente, hipótese em que será admitida apenas a declaração de comparecimento.\n§ 3o A decisão sobre a necessidade e o período de afastamento constitui ato privativo e de exclusiva responsabilidade do profissional médico, devendo observar os preceitos éticos e técnicos da profissão, sendo vedada qualquer forma de coerção, interferência ou imposição administrativa que limite sua autonomia clínica.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o A emissão de atestados e declarações pelos profissionais de saúde deverá observar rigorosamente os preceitos éticos e legais de suas respectivas profissões, bem como as diretrizes estabelecidas nesta Lei, sem prejuízo das competências dos Conselhos de Classe profissionais e dos órgãos fiscalizadores.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 26 de junho de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=9fa333b6-a690-41d4-b33c-d03ddd6c07c0 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.714/2026 Assunto: INSTITUI A POLÍTICA DE GESTÃO DO ATESTADO MÉDICO E DECLARAÇÃO DE COMPARECIMENTO (PGADC) NA REDE PÚBLICA MUNICIPAL DE SAÚDE E ESTABELECE DIRETRIZES PARA A EMISSÃO ÉTICA, RESPONSÁVEL E TRANSPARENTE DE ATESTADOS MÉDICOS E DECLARAÇÕES DE COMPARECIMENTO, COM VISTAS À OTIMIZAÇÃO DOS SERVIÇOS DE SAÚDE E COMBATE AO USO INDEVIDO.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=9fa333b6-a690-41d4-b33c-d03ddd6c07c0 Hash do Documento Código para verificação:\n4E07134A9ADC7F72E7E5D2B45C290EEC6B437CA759D739B850947B1AA2C28416 Anexos 5714 - ATESTADO MÉDICO E DECLARAÇÃO COMPARECIMENTO - PL 298-2025 - SOLDADO FRUET.pdf - 565a3e2f-e2ba-4a17-9fa9-e208a66df383 PL 298-2025 - SOLDADO FRUET.pdf - 0453f4b0-ab53-4833-889e-b1346a49ed1d MANIFESTAÇÃO SGOV - MEMORANDO INTERNO- Nº 45267-2026 SANÇÃO.pdf - ed0c2133-fd20-47e6-b3c9-cc1b7bfed774 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 29/06/2026 11:24:38 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 29/06/2026 11:46:01 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 30/06/2026 é(são) :\nPublicado no Diário Oficial Edição: 5498 - Data: 29/06/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.714, de 26 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05713",
+   "short": "Lei 5713/2026",
+   "title": "Lei nº 5.713, de 26 de junho de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4086",
+   "first_law": "lei-2026-05713",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-30",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4086/5713.pdf",
+     "sha256": "5372d3fa81202fb111c9dbf3a56ea1f6950e3a08de9d16a090172042af68d3e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.713, DE 26 DE JUNHO DE 2026.\nInstitui critério objetivo de priorização no acesso a programas municipais de qualificação profissional, geração de emprego e renda e inclusão produtiva para mães atípicas e cuidadores no Município de Foz do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Esta Lei institui critério objetivo de priorização no acesso a programas municipais de qualificação profissional, geração de emprego e renda e inclusão produtiva, em favor de mães atípicas e cuidadores.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para os fins desta Lei, considera-se:\nI - mãe atípica: a mulher que exerce, de forma permanente ou predominante, o cuidado de pessoa com deficiência, Transtorno do Espectro Autista (TEA) ou outros transtornos do neurodesenvolvimento;\nII - cuidador: a pessoa responsável pelo acompanhamento contínuo de pessoa com deficiência, nos termos da legislação vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o A priorização de que trata esta Lei consistirá em:\nI - atendimento preferencial na ordem de inscrição ou seleção nos programas referidos nesta Lei;\nII - reserva mínima de 10% (dez por cento) das vagas ofertadas, quando houver processo seletivo com número limitado de participantes, desde que atendidos os requisitos do programa.\nParágrafo único. Na hipótese de não preenchimento das vagas reservadas, estas serão destinadas aos demais candidatos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o O disposto nesta Lei aplica-se aos programas municipais que envolvam:\nI - cursos de qualificação profissional promovidos ou apoiados pelo Município;\nII - iniciativas de fomento ao emprego e reinserção no mercado de trabalho;\nIII - ações de geração de renda e inclusão produtiva coordenadas ou executadas pelo Poder Público municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o A condição de mãe atípica ou cuidador será comprovada mediante:\nI - apresentação de documento que comprove a condição da pessoa assistida, nos termos da legislação vigente;\nII - declaração do interessado quanto ao exercício do cuidado, conforme critérios usualmente adotados pela Administração Pública.\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=934f5ce5-d71f-42ac-8875-d623c22290fe Documento Código: 934f5ce5-d71f-42ac-8875-d623c22290fe - consulta à autenticidade em .../Lei no 5.713 - fl. 02\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o A priorização prevista nesta Lei não dispensa o cumprimento dos demais requisitos exigidos para participação nos programas.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "Art. 7o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 26 de junho de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Alex Priver Decian Thomazi Secretário Municipal de Assistência Social Osmar Santini Júnior Secretário Municipal de Desenvolvimento Econômico, Trabalho e Agricultura P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=934f5ce5-d71f-42ac-8875-d623c22290fe Documento Código: 934f5ce5-d71f-42ac-8875-d623c22290fe - consulta à autenticidade em PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.713/2026 Assunto: INSTITUI CRITÉRIO OBJETIVO DE PRIORIZAÇÃO NO ACESSO A PROGRAMAS MUNICIPAIS DE QUALIFICAÇÃO PROFISSIONAL, GERAÇÃO DE EMPREGO E RENDA E INCLUSÃO PRODUTIVA PARA MÃES ATÍPICAS E CUIDADORES NO MUNICÍPIO DE FOZ DO IGUAÇU.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=934f5ce5-d71f-42ac-8875-d623c22290fe Hash do Documento Código para verificação:\n2A26BE926BDAEA36F01CB1C0DA4F05CC0CC335ADCCCAEE578064BD80971BC119 Anexos PL 31-2026 - SOLDADO FRUET.pdf - 7b9e51b8-4bf7-4b1b-8b1c-34669a93195d 5713 - ACESSO QUALIFICAÇÃO MÃES ATÍPICAS - PL 31-2026 - SOLDADO FRUET.pdf - 90bba652-ba19-430b-8161-caa5f51fa3d7 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 29/06/2026 8:22:50 - OK Tipo: Assinatura Digital ALEX PRIVER DECIAN THOMAZI (Signatário) - CPF: ***50560030** em 30/06/2026 9:09:53 - OK Tipo: Assinatura Digital OSMAR SANTINI JUNIOR (Signatário) - CPF: ***14343994** em 30/06/2026 12:47:17 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 30/06/2026 12:59:57 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 01/07/2026 é(são) :\nPublicado no Diário Oficial Edição: 5499 - Data: 30/06/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.713, de 26 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05712",
+   "short": "Lei 5712/2026",
+   "title": "Lei nº 5.712, de 22 de junho de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4080",
+   "first_law": "lei-2026-05712",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-22",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4080/5712.pdf",
+     "sha256": "81825c1a1f3af69219a51e9b8ec91449b73195cae12ff35df920ff4f243c1b2f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.712, DE 22 DE JUNHO DE 2026.\nAltera a Lei no 5.229, de 29 de março de 2023, que \"Estabelece o direito de as mães amamentarem os seus filhos durante a realização de concursos públicos na administração pública direta e indireta do Município de Foz do Iguaçu\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam alterados a ementa, o art. 1o e o caput do art. 2o, bem como acrescido o § 3o ao art. 4o, da Lei no 5.229, de 29 de março de 2023, que passam a ter a seguinte redação:\n\"Ementa: Estabelece o direito de as mães amamentarem os seus filhos durante a realização de concursos públicos e demais processos de seleção pública promovidas pela administração pública direta e indireta do Município de Foz do Iguaçu.\" (NR) \"Art. 1o Esta Lei estabelece normas para assegurar o direito de amamentação de crianças de até 12 (doze) meses de idade durante a realização de concursos públicos e demais processos de seleção pública promovidos pela administração pública direta e indireta do Município de Foz do Iguaçu, incluindo processos seletivos simplificados, provas práticas, testes de aptidão física e outras etapas avaliativas.\" (NR) \"Art. 2o O direito à amamentação previsto no art. 1o desta Lei será concedido mediante prévia solicitação à instituição organizadora.\" (NR) \"Art. 4o [...] [...]\n§ 3o Quando necessário à manutenção da lactação ou ao bem-estar da candidata, poderá ser assegurada a extração de leite materno, observadas as condições estabelecidas no edital do certame.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 22 de junho de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=bf35b30a-5475-4a0d-b9b3-e5461322bea8 Documento Código: bf35b30a-5475-4a0d-b9b3-e5461322bea8 - consulta à autenticidade em MUNICIPAL - 22/06/2026 às 13:10:23 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 22/06/2026 às 13:07:47 e JOAQUIM SILVA E LUNA - PREFEITO bf35b30a-5475-4a0d-b9b3-e5461322bea8 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.712/2026 Assunto: ALTERA A LEI Nº 5.229, DE 29 DE MARÇO DE 2023, QUE \"ESTABELECE O DIREITO DE AS MÃES AMAMENTAREM OS SEUS FILHOS DURANTE A REALIZAÇÃO DE CONCURSOS PÚBLICOS NA ADMINISTRAÇÃO PÚBLICA DIRETA E INDIRETA DO MUNICÍPIO DE FOZ DO IGUAÇU\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=bf35b30a-5475-4a0d-b9b3-e5461322bea8 Hash do Documento Código para verificação:\nbf35b30a-5475-4a0d-b9b3-e5461322bea8 4F5F0BA31219DB65C3B37EABCC69882027D2706F782758F9286B920DF3E71829 Anexos PL 18-2026 - SOLDADO FRUET.pdf - b6df9029-0f64-4a4d-92ac-51ce3e3c2baf MANIFESTAÇÃO PGM - PARECER- Nº 755-2026.pdf - 31290616-d7f0-408e-bb38-f906fedc2bfb MANIFESTAÇÃO DIRH - MEMORANDO INTERNO- Nº 43351-2026.pdf - e077f879-f770-49ae-a948-a9675a58db17 5712 - ALTERA LEI 5229-2023 - AMAMENTAÇÃO CONCURSO - PL 18-26 - VEREADOR SOLDADO FRUET.pdf - 85e9a2e9-34e4-4a08-b26e-7c58a24280d4 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 22/06/2026 13:07:47 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 22/06/2026 13:10:23 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 23/06/2026 é(são) :\nPublicado no Diário Oficial Edição: 5494 - Data: 22/06/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.712, de 22 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05711",
+   "short": "Lei 5711/2026",
+   "title": "Lei nº 5.711, de 18 de junho de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4079",
+   "first_law": "lei-2026-05711",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-19",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4079/5711.pdf",
+     "sha256": "4df54e1379e6b67c63ccca441314e0221739d6b259f949823df32889a96d3966",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.711, DE 18 DE JUNHO DE 2026.\nAutoriza o Instituto de Habitação de Foz do Iguaçu - FOZHABITA - a filiar-se à Associação Brasileira de COHAB's e Agentes Públicos de Habitação - ABC Habitação.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o Instituto de Habitação de Foz do Iguaçu - FOZHABITA - autorizado a filiar-se à Associação Brasileira de COHAB's e Agentes Públicos de Habitação - ABC Habitação, portadora do CNPJ no 42.328.708/0001-16, visando contribuir para que os agentes públicos de habitação aperfeiçoem seus trabalhos e produzam habitação de melhor qualidade, incentivando também o uso de novas tecnologias para a sustentabilidade das moradias, propiciando a troca de experiências e a participação direta no debate da política de habitacional nacional.\nParágrafo único. O procedimento dar-se-á mediante instrumento próprio para admissão de associado, por meio de Termo de Filiação ou outro instrumento equivalente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Fica autorizado o pagamento da anuidade no valor de R$ 28.426,24 (vinte e oito mil quatrocentos e vinte e seis reais e vinte e quatro centavos), bem como a pactuação de parcelamento.\nParágrafo único. O reajuste da anuidade se dará com base no Índice Nacional de Preços ao Consumidor - INPC do Instituto Brasileiro de Geografia e Estatística - IBGE.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias já previstas no orçamento vigente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 18 de junho de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Ivatan Batista dos Reis Diretor Superintendente do Instituto de Habitação de Foz do Iguaçu - FOZHABITA P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=cba5fa50-6518-4155-8850-a5c91b867263 Documento Código: cba5fa50-6518-4155-8850-a5c91b867263 - consulta à autenticidade em DIRETOR SUPERINTENDENTE FOZHABITA - 19/06/2026 às 14:34:18 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 19/06/2026 às 14:46:19 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 19/06/2026 às 14:24:44, IVATAN BATISTA DOS REIS - cba5fa50-6518-4155-8850-a5c91b867263 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.711/2026 Assunto: AUTORIZA O INSTITUTO DE HABITAÇÃO DE FOZ DO IGUAÇU - FOZHABITA - A FILIAR-SE À ASSOCIAÇÃO BRASILEIRA DE COHAB'S E AGENTES PÚBLICOS DE HABITAÇÃO - ABC HABITAÇÃO.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=cba5fa50-6518-4155-8850-a5c91b867263 Hash do Documento Código para verificação:\ncba5fa50-6518-4155-8850-a5c91b867263 F58CE2C3E7AE9233172D5DB1799A0AC90513FD1B6DC712CD2C5FC83C635E54BE Anexos 5711 - AUTORIZA O FOZHABITA A FILIAR-SE À ASSOCIAÇÃO BRASILEIRA DE COHAB'S E AGENTES PÚBLICOS DE HABITAÇÃO - OFÍCIO 193-2026 - MENSAGEM 014-2026.pdf - ba0e0144-abac-4720-8d7c-c1c8b32fb615 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 19/06/2026 14:24:44 - OK Tipo: Assinatura Digital IVATAN BATISTA DOS REIS (Signatário) - CPF: ***70675960** em 19/06/2026 14:34:18 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 19/06/2026 14:46:19 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 22/06/2026 é(são) :\nPublicado no Diário Oficial Edição: 5493 - Data: 19/06/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.711, de 18 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05710",
+   "short": "Lei 5710/2026",
+   "title": "Lei nº 5.710, de 17 de junho de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4077",
+   "first_law": "lei-2026-05710",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-17",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4077/5710.pdf",
+     "sha256": "39d7fcc1a140a2e58eb98010d3a26caf5ff3bf464ed6cd77ea21d38a7e14dc92",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.710, DE 17 DE JUNHO DE 2026.\nAutoriza o Chefe do Poder Executivo Municipal a conceder reposição salarial nos vencimentos e proventos dos Servidores do Quadro Geral de Cargos do Plano de Carreira do Município, das tabelas de funções gratificadas, e fixa o novo valor do auxílio-alimentação estabelecido na Lei no 5.182, de 17 de outubro de 2022, e Lei no 5.389, de 26 de março de 2024.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o Chefe do Poder Executivo Municipal autorizado a conceder reposição salarial no percentual de 4,11% (quatro vírgula onze por cento), nas Tabelas de Vencimentos do Quadro Geral de Cargos do Plano de Carreira dos Servidores do Município dispostos na Lei no 1.997, de 13 de março de 1996, Lei no 2.290, de 28 de fevereiro de 2000, Lei no 2.892, de 29 de março de 2004, Lei no 3.829, de 14 de junho de 2011, Lei no 4.362, de 17 de agosto 2015 e Lei no 4.573, de 19 de dezembro de 2017, a ser implantado da seguinte forma:\nI - 1% (um por cento), com efeitos financeiros a partir de 1o de maio de 2026;\nII - 1% (um por cento), com efeitos financeiros a partir de 1o de junho de 2026;\nIII - 1% (um por cento), com efeitos financeiros a partir de 1o de julho de 2026; e\nIV - 1,11% (um vírgula onze por cento), com efeitos financeiros a partir de 1o de agosto de 2026.\n§ 1o O percentual de reajuste inflacionário previsto no caput deste artigo refere-se à recomposição da perda salarial medida pelo Índice Nacional de Preços ao Consumidor - INPC/IBGE - acumulado referente ao período de maio de 2025 a abril de 2026.\n§ 2o Os percentuais de que tratam os incisos I a IV não serão cumulativos, tendo por base de cálculo as Tabelas de Vencimentos do Quadro Geral de Cargos do Plano de Carreira dos Servidores do Município, vigentes na competência abril/2026.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O percentual de que trata o caput e os incisos do art. 1o desta Lei aplica-se também sobre os vencimentos dos servidores ocupantes dos cargos de provimento em comissão, funções gratificadas, aos servidores integrantes do Quadro em Extinção, para os funcionários regidos pela CLT, para os servidores contratados sob a égide da Lei Complementar no 331, de 5 de junho de 2020, servidores regidos pela Lei Complementar no 414, de 20 de dezembro de 2023 e sobre os proventos dos inativos e pensionistas amparados pela Lei Complementar no 393, de 30 de março de 2023.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O art. 2o da Lei no 5.182, de 17 de outubro de 2022, passa a vigorar acrescido do inciso IV, com a seguinte redação:\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=85f918fc-7ed0-41f3-bb13-fb9dc8fb9b8b .../Lei no 5.710 - fl. 02 \"Art. 2o [...] [...]\nIV - a partir da competência de maio de 2026, o valor de R$ 605,00 (seiscentos e cinco reais) para todos os servidores previstos nesta Lei, independentemente do valor que recebam a título de vencimento ou salário mensal, a ser pago em folha mensal a partir de 1o de maio de 2026.\n[...]\" (NR)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o O Parágrafo único do art. 1o da Lei no 5.389, de 26 de março de 2024, passa a vigorar com a seguinte redação:\n\"Art. 1o […]\nParágrafo único. A partir da competência de maio de 2026, o benefício de auxílio-alimentação previsto nesta Lei será no valor mensal de R$ 605,00 (seiscentos e cinco reais).\" (NR)\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 17 de junho de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=85f918fc-7ed0-41f3-bb13-fb9dc8fb9b8b PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.710/2026 Assunto: AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A CONCEDER REPOSIÇÃO SALARIAL NOS VENCIMENTOS E PROVENTOS DOS SERVIDORES DO QUADRO GERAL DE CARGOS DO PLANO DE CARREIRA DO MUNICÍPIO, DAS TABELAS DE FUNÇÕES GRATIFICADAS, E FIXA O NOVO VALOR DO AUXÍLIO-ALIMENTAÇÃO ESTABELECIDO NA LEI Nº 5.182, DE 17 DE OUTUBRO DE 2022, E LEI Nº 5.389, DE 26 DE MARÇO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.710, de 17 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05709",
+   "short": "Lei 5709/2026",
+   "title": "Lei nº 5.709, de 9 de junho de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4074",
+   "first_law": "lei-2026-05709",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-09",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4074/5709.pdf",
+     "sha256": "cbe56973b3cb5e16cfc4e454d07e7c707706a3d5bd3fcf121b542e9b4d84a3f8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.709, DE 9 DE JUNHO DE 2026.\nAltera a Lei no 5.159, de 21 de setembro de 2022, que \"Dispõe sobre os requisitos de investidura e atribuições dos cargos de provimento em comissão e das funções gratificadas da Câmara Municipal de Foz do Iguaçu\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica alterado o art. 21 da Lei no 5.159, de 21 de setembro de 2022, que passa a ter a seguinte redação:\n\"Art. 21. Constitui requisito mínimo para a nomeação ao cargo de Diretor de Tecnologia, alternativamente:\nI - a comprovação de conclusão de curso superior na área de Informática; ou\nII - a comprovação de conclusão de curso superior em qualquer área, juntamente com a comprovação de formação em curso técnico na área de Informática; ou\nIII - a comprovação de conclusão de curso superior em qualquer área, juntamente com comprovação de experiência de 2 (dois) anos na área de informática, em funções compatíveis com o cargo.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 9 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.709, de 9 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05707",
+   "short": "Lei 5707/2026",
+   "title": "Lei nº 5.707, de 2 de junho de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4073",
+   "first_law": "lei-2026-05707",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-02",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4073/5707.pdf",
+     "sha256": "fd3e86f056d7bd66f1a972c61728332e1fcf0a3ba716a8ea5356fc7bde4c7489",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.707, DE 2 DE JUNHO DE 2026.\nDispõe sobre a obrigatoriedade de isonomia nas premiações para homens e mulheres em competições esportivas que recebam recursos públicos ou apoio do Município de Foz do Iguaçu, e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica estabelecida a obrigatoriedade de isonomia nos valores das premiações em dinheiro ou bens materiais, destinados a homens e mulheres, em todos os eventos esportivos que recebam qualquer forma de apoio ou patrocínio do Poder Público Municipal.\nParágrafo único. Para fins desta Lei, considera-se apoio ou patrocínio:\nI - o repasse direto de recursos financeiros do Município;\nII - o uso de recursos provenientes de leis de incentivo (renúncia fiscal);\nIII - a cessão de uso de espaços públicos municipais (ginásios, praças, campos, etc.);\nIV - apoio logístico, de pessoal ou de divulgação cedido por órgãos municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A isonomia de que trata o art. 1o aplica-se a atletas e paratletas, desde que disputem na mesma categoria ou modalidade, com provas de igual percurso, duração, equivalência de esforço ou exigência técnica similar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Os editais de chamamento público, regulamentos de competições e contratos de patrocínio deverão, obrigatoriamente, conter cláusula expressa prevendo a igualdade de premiação entre os gêneros.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o O descumprimento do disposto nesta Lei sujeitará o organizador do evento às seguintes sanções:\nI - advertência por escrito para correção imediata;\nII - multa correspondente ao dobro da diferença entre os prêmios pagos;\nIII - impedimento de receber novos recursos, apoios ou patrocínios do Município pelo prazo de 2 (dois) anos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 2 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.707, de 2 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05706",
+   "short": "Lei 5706/2026",
+   "title": "Lei nº 5.706, de 2 de junho de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4072",
+   "first_law": "lei-2026-05706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-02",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4072/5706.pdf",
+     "sha256": "2abace9751a370881c342501af11d63c28941f3f111642800231fb70ba64097b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.706, DE 2 DE JUNHO DE 2026.\nDeclara de Utilidade Pública a \"Associação de Ciclismo, Esporte e Lazer de Foz do Iguaçu - ACELFI\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação de Ciclismo, Esporte e Lazer de Foz do Iguaçu - ACELFI\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de Utilidade Pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 2 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.706, de 2 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05705",
+   "short": "Lei 5705/2026",
+   "title": "Lei nº 5.705, de 27 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4068",
+   "first_law": "lei-2026-05705",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-28",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4068/5705_com_veto_e_5705_promulga_partes_vetadas.pdf",
+     "sha256": "339541c9b93ba77c91236fc60148fb516dc89adb477f5de7b5019ca5dfb1a9fa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.705, DE 27 DE MAIO DE 2026.\nInstitui o protocolo de atuação antirracista e de combate à intolerância religiosa nas escolas das redes pública e privada do Município e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Esta Lei institui o protocolo de atuação antirracista e de combate à intolerância religiosa nas redes pública e privada de ensino do Município de Foz do Iguaçu.\nParágrafo único. Para os fins desta Lei, entende-se por protocolo de atuação antirracista e de combate à intolerância religiosa nas escolas um conjunto de práticas para consolidação de uma educação antirracista e de liberdade religiosa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O protocolo de atuação antirracista e de combate à intolerância religiosa compreende as seguintes etapas:\nI - etapa preventiva, cujo objetivo é promover o acesso ao letramento antirracista na comunidade escolar;\nII - etapa repressiva, que tem por finalidade adotar as medidas administrativas necessárias para informar às autoridades competentes sobre a eventual prática de racismo e intolerância religiosa.\nParágrafo único. Vetado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Na etapa preventiva, o protocolo de atuação antirracista e de combate à intolerância religiosa prevê o desenvolvimento de atividades como palestras, seminários, oficinas, rodas de conversa, aulas de campo e eventos correlatos, que abordem temas como:\nI - as manifestações do racismo estrutural e de intolerância religiosa e variadas formas de violência e os prejuízos causado à sociedade como um todo; o racismo ambiental; a adoção de posturas e de práticas antirracistas e a disseminação e internalização do letramento racial;\nII - a história, a cultura afro-brasileira e a ciência das religiões para resgatar a participação da população afrodescendente na formação da sociedade brasileira, nas áreas da cultura, da saúde, da educação, da religiosidade, do meio ambiente, da economia, da política, da linguagem e demais áreas afins.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Vetado.\nI - Vetado.\nII - Vetado.\nIII - Vetado.\nIV - Vetado.\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=d1ed8b73-b678-4ef3-b88a-6f779f908cbf Documento Código: d1ed8b73-b678-4ef3-b88a-6f779f908cbf - consulta à autenticidade em .../Lei no 5.705 - fl. 02\nV - Vetado.\nVI - Vetado.\nVII - Vetado.\nVIII - Vetado.\nIX - Vetado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Vetado.\nI - Vetado.\nII - Vetado.\nIII - Vetado.\nIV - Vetado.\nV - Vetado.\n§ 1o Vetado.\n§ 2o Vetado.\n§ 3o Vetado.\n§ 4o Vetado.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o Vetado.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "Art. 7o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 27 de maio de 2026.\nJoaquim Silva e Luna Prefeito Municipal Fábio dos Reis Ferreira Responsável pela Secretaria Municipal da Administração e Recursos Humanos - Interino Joyce Mara Santos da Paz Silveira Responsável pela Secretaria Municipal da Educação Magda Odette Trindade Secretária Municipal de Finanças e Orçamento P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=d1ed8b73-b678-4ef3-b88a-6f779f908cbf Documento Código: d1ed8b73-b678-4ef3-b88a-6f779f908cbf - consulta à autenticidade em PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.705/2026 Assunto: INSTITUI O PROTOCOLO DE ATUAÇÃO ANTIRRACISTA E DE COMBATE À INTOLERÂNCIA RELIGIOSA NAS ESCOLAS DAS REDES PÚBLICA E PRIVADA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=d1ed8b73-b678-4ef3-b88a-6f779f908cbf Hash do Documento Código para verificação:\nCCBB66CD108385EAF7AC15BC33E1088024722F6FE50D27B302B6902E4D1ACFFB Anexos 1 - PL 323-2025 - VALENTINA.pdf - 467252d9-a854-4423-af12-4be013467827 5705 - PROTOCOLO ANTIRRACISTA - PL 323-2025 - VALENTINA.pdf - 4da26b7a-ab2d-4593-ad34-c95f2e5b42c0 FABIO DOS REIS FERREIRA (Signatário) - CPF: ***84037985** em 28/05/2026 13:05:00 - OK Tipo: Assinatura Digital JOYCE MARA SANTOS DA PAZ SILVEIRA (Signatário) - CPF: ***89580905** em 28/05/2026 13:39:13 - OK Tipo: Assinatura Digital MAGDA ODETTE TRINDADE (Signatário) - CPF: ***00156920** em 28/05/2026 12:02:00 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 28/05/2026 13:42:59 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 29/05/2026 é(são) :\nPublicado no Diário Oficial Edição: 5480 - Data: 28/05/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\nLEI Nº 4536 , DE 4 DE SETEMBRO DE 2017.\nAutoriza a utilização do meio eletrônico para a gestão dos processos administrativos e de documentos de arquivo , produzidos nos termos das Leis nºs 3.971, de 17 de abril de 2012 e 4.057, de 19 de dezembro de 2012, no âmbito dos órgãos da Administração Pública Direta, Autárquica e Fundacional do Município de Foz do Iguaçu.\nLEI Nº 5.705, DE 27 DE MAIO DE 2026.\nPartes vetadas pelo Prefeito Municipal e mantidas ao texto pela Câmara Municipal, do projeto que se transformou na Lei nº 5.705, de 27 de maio de 2026, que \"Institui o protocolo de atuação antirracista e de combate à intolerância religiosa nas escolas das redes pública e privada do Município e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, manteve, e eu Presidente, promulgo nos termos do § 8º do artigo 49 da Lei Orgânica do Município, os seguintes dispositivos da Lei 5.705, de 27 de maio de 2026:\n[...]\nArt. 4º Na etapa repressiva, o protocolo de atuação antirracista e intolerância religiosa deverá cumprir as seguintes formalidades a serem seguidas pela direção da unidade escolar:\nI - identificação e interrupção da conduta discriminatória pelo professor, coordenador ou servidor que presenciar ou receber a denúncia;\nII - acolhimento inicial da vítima, garantindo sigilo, proteção e escuta qualificada;\nIII - registro formal em ficha padronizada;\nIV - notificação à direção escolar e ao Responsável Institucional pelo Protocolo;\nV - análise preliminar para classificação da ocorrência, em leve, moderada ou grave;\nVI - comunicação aos responsáveis da vítima e do autor, quando aplicável;\nVII - encaminhamento para mediação escolar, quando possível, sem prejuízo das medidas administrativas disciplinadas nesta Lei;\nVIII - encaminhamento aos órgãos competentes, quando configurados crimes ou violações graves, incluindo Conselho Tutelar, Ministério Público, Delegacia competente e Secretaria Municipal da Educação;\nIX - acompanhamento psicossocial, quando necessário, pela rede municipal.\nArt. 5º O descumprimento das disposições desta Lei pelas escolas da rede privada sujeitará o estabelecimento às seguintes penalidades administrativas:\nI - advertência;\nII - multa de 100 (cem) Unidades Fiscais de Foz do Iguaçu - UFFI;\nIII - multa de 200 (duzentas) Unidades Fiscais de Foz do Iguaçu - UFFI, em caso de reincidência;\nIV - suspensão do alvará de funcionamento por trinta dias;\nV - cassação da licença municipal para funcionamento.\n§ 1º As penas mencionadas nos incisos II a V deste artigo não se aplicam aos órgãos e empresas públicas, cujos responsáveis serão punidos na forma do Estatuto dos Servidores Públicos do Município - Lei Complementar nº 17, de 30 de agosto de 1993, obedecidos os procedimentos dos artigos 239 e 240.\n§ 2º Os valores das multas poderão ser elevados em até dez vezes quando for verificado que, em razão do porte do estabelecimento, resultarão inócuas.\n§ 3º Os valores auferidos em decorrência da aplicação de multas serão destinados, prioritariamente, ao Fundo Municipal de Promoção da Igualdade Racial e, na hipótese de inviabilidade, ao órgão municipal responsável pela execução da política de promoção da igualdade racial.\n§ 4º Quando for imposta a pena prevista no inciso V supra, deverá ser comunicada a autoridade responsável pela emissão de licença, que providenciará a sua cassação e demais providências no âmbito de sua competência.\nArt. 6º Aos servidores públicos que, no exercício de suas funções e/ou em repartição pública, por ação ou omissão, deixarem de cumprir os dispositivos da presente Lei, serão aplicadas as penalidades cabíveis, nos termos do Estatuto dos Servidores Públicos.\n[...] Gabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 14 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.705, de 27 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05704",
+   "short": "Lei 5704/2026",
+   "title": "Lei nº 5.704, de 27 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4070",
+   "first_law": "lei-2026-05704",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-28",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4070/5704.pdf",
+     "sha256": "110dc205ae3ee74fd84ea85b4abeb651cc924c6ee3202c4037ee10af9c5166a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.704, DE 27 DE MAIO DE 2026.\nInstitui e inclui no Calendário Oficial de Eventos do Município de Foz do Iguaçu o \"Dia Municipal do Flash Back\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído no Município de Foz do Iguaçu o \"Dia Municipal do Flash Back\", a ser celebrado, anualmente, no dia 5 de novembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O \"Dia Municipal do Flash Back\" passa a integrar o Calendário Oficial de Eventos do Município de Foz do Iguaçu.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o A data instituída por esta Lei tem como objetivos:\nI - valorizar e resgatar manifestações culturais e musicais que marcaram épocas;\nII - estimular atividades artísticas, culturais e de lazer relacionadas ao gênero musical conhecido como \"Flash Back\";\nIII - promover a integração social por meio da música e da dança;\nIV - incentivar o comércio, o turismo e a economia criativa local por meio de eventos alusivos à data.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 27 de maio de 2026.\nJoaquim Silva e Luna Prefeito Municipal Fábio dos Reis Ferreira Responsável pela Secretaria Municipal da Administração e Recursos Humanos - Interino Luciano Ferrari Villela Secretário Municipal de Comunicação e Relações Institucionais Patrícia Liliana Iunovich Diretora Presidente da Fundação Cultural de Foz do Iguaçu P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=b0ee1980-27e4-4580-b505-d57e20c7748d Documento Código: b0ee1980-27e4-4580-b505-d57e20c7748d - consulta à autenticidade em ADMINISTRAÇÃO E RECURSOS HUMANOS - INTERINO - 28/05/2026 às 13:04:37 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 28/05/2026 às 13:06:29 DIRETORA PRESIDENTE DA FUNDAÇÃO CULTURAL DE FOZ DO IGUAÇU - 28/05/2026 às 11:08:51, FABIO DOS REIS FERREIRA - RESPONSÁVEL PELA SECRETARIA MUNICIPAL DA Autenticado com certificado digital por LUCIANO FERRARI VILLELA - SECRETÁRIO MUNICIPAL DE COMUNICAÇÃO E RELAÇÕES INSTITUCIONAIS - 28/05/2026 às 10:27:30, Patricia Liliana Iunovich - b0ee1980-27e4-4580-b505-d57e20c7748d PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.704/2026 Assunto: INSTITUI E INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE FOZ DO IGUAÇU O \"DIA MUNICIPAL DO FLASH BACK\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=b0ee1980-27e4-4580-b505-d57e20c7748d Hash do Documento Código para verificação:\nb0ee1980-27e4-4580-b505-d57e20c7748d C05C8C9D37C8151F17983F8BBED750DA69C8CA869C60CB89B2236EFAAE26D4EA Anexos PL 21-2026 - VALENTINA.pdf - 6b332710-226d-47a6-ad41-58ad4cd80553 MANIFESTAÇÃO SMCI - MEMORANDO INTERNO- Nº 35258-2026.pdf - 7a698e6c-13d7-4ad2-a71b-bb79f3435561 DESPACHO FUNDAÇÃO CULTURAL - MEMORANDO INTERNO- Nº 32377-2026 (2).pdf - 5b311d68-4016-4fe2-9e18-74c667dd1567 5704 - DIA DO FLASH BACK - PL 21-2026 - VALENTINA.pdf - cd6af818-9a23-4987-93ac-851f89f2aa8d FABIO DOS REIS FERREIRA (Signatário) - CPF: ***84037985** em 28/05/2026 13:04:37 - OK Tipo: Assinatura Digital Patricia Liliana Iunovich (Signatário) - CPF: ***57085862** em 28/05/2026 11:08:51 - OK Tipo: Assinatura Digital LUCIANO FERRARI VILLELA (Signatário) - CPF: ***50438087** em 28/05/2026 10:27:30 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 28/05/2026 13:06:29 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 29/05/2026 é(são) :\nPublicado no Diário Oficial Edição: 5480 - Data: 28/05/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.704, de 27 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00462",
+   "short": "LC 462/2026",
+   "title": "Lei Complementar nº 462, de 27 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4071",
+   "first_law": "lc-2026-00462",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-28",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4071/462.pdf",
+     "sha256": "c0c97030fc7b402a8ae9790a972985c43d178c9f8b5c96748b8f4da95280441f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR No 462, DE 27 DE MAIO DE 2026.\nAltera a Lei Complementar no 7, de 18 de novembro de 1991, que \"Dispõe sobre a utilização dos logradouros públicos no Município de Foz do Iguaçu, o bem-estar, a ordem, os costumes e a segurança pública, estabelece normas de proteção e conservação do meio ambiente, observadas as normas federais e estaduais relativas às matérias, e revoga a Lei no 1780/80\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica alterado o inciso VII e acrescidos os §§ 3o, 4o, 5o e 6o ao art. 36 da Lei Complementar no 7, de 18 de novembro de 1991, com a seguinte redação:\n\"Art. 36. [...] [...]\nVII - a realização de eventos, manifestações culturais, religiosas, artísticas ou recreativas, bem como apresentações musicais ao vivo ou reproduzidas por aparelhos sonoros, em locais públicos ou privados, sem a devida licença da autoridade competente ou sem a adoção das medidas necessárias de controle e isolamento acústico, nos termos do Código de Edificações e Obras;\n[...]\n§ 3o Os sons produzidos no contexto de manifestações de caráter religioso, litúrgico ou tradicional, realizadas em locais públicos ou privados, não serão considerados, por si sós, infração às normas de sossego público, sendo vedada qualquer forma de restrição ou sanção baseada exclusivamente na natureza religiosa da manifestação.\n§ 4o Vetado.\n§ 5o Vetado.\n§ 6o Vetado.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei Complementar entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 27 de maio de 2026.\nJoaquim Silva e Luna Prefeito Municipal P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=f1062d9c-f16e-446e-9a7a-fad94b6b83da Documento Código: f1062d9c-f16e-446e-9a7a-fad94b6b83da - consulta à autenticidade em .../ Lei Complementar no 462 - fl. 02 Fábio dos Reis Ferreira Responsável pela Secretaria Municipal da Administração e Recursos Humanos - Interino Magda Odette Trindade Secretária Municipal de Finanças e Orçamento Patrícia Liliana Iunovich Diretora Presidente da Fundação Cultural de Foz do Iguaçu P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=f1062d9c-f16e-446e-9a7a-fad94b6b83da Documento Código: f1062d9c-f16e-446e-9a7a-fad94b6b83da - consulta à autenticidade em PROTOCOLO DE ASSINATURA(S) Tipo: LEI COMPLEMENTAR Número: 462/2026 Assunto: ALTERA A LEI COMPLEMENTAR Nº 7, DE 18 DE NOVEMBRO DE 1991, QUE \"DISPÕE SOBRE A UTILIZAÇÃO DOS LOGRADOUROS PÚBLICOS NO MUNICÍPIO DE FOZ DO IGUAÇU, O BEM-ESTAR, A ORDEM, OS COSTUMES E A SEGURANÇA PÚBLICA, ESTABELECE NORMAS DE PROTEÇÃO E CONSERVAÇÃO DO MEIO AMBIENTE, OBSERVADAS AS NORMAS FEDERAIS E ESTADUAIS RELATIVAS ÀS MATÉRIAS, E REVOGA A LEI Nº 1780/80\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=f1062d9c-f16e-446e-9a7a-fad94b6b83da Hash do Documento Código para verificação:\n97F593260011CE10C0E5E12B05C9D0C16F5DEFF3836AEB313989AFAB2031DE54 Anexos 1 - PLC 03-2026 - VALENTINA.pdf - c89a7f86-fbfe-424b-9569-5e18e91e4cbd 462 - ALTERA LC 07-1991 - NOMAS DE SOSSEGO PÚBLICO - PLC 03-2026 - VALENTINA.pdf - 2811f805-3afa-4d94-a2b1-8909aa5521c1 FABIO DOS REIS FERREIRA (Signatário) - CPF: ***84037985** em 28/05/2026 10:29:08 - OK Tipo: Assinatura Digital MAGDA ODETTE TRINDADE (Signatário) - CPF: ***00156920** em 28/05/2026 12:00:33 - OK Tipo: Assinatura Digital Patricia Liliana Iunovich (Signatário) - CPF: ***57085862** em 28/05/2026 11:07:49 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 28/05/2026 12:05:21 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 29/05/2026 é(são) :\nPublicado no Diário Oficial Edição: 5480 - Data: 28/05/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 462, de 27 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05703",
+   "short": "Lei 5703/2026",
+   "title": "Lei nº 5.703, de 26 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4069",
+   "first_law": "lei-2026-05703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-26",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4069/5703.pdf",
+     "sha256": "d593bcfb942c36a0e919d77974ee985ea2b5ff193ed99e56de7a62d5e1783463",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.703, DE 26 DE MAIO DE 2026.\nDeclara de Utilidade Pública a \"Associação dos Praças Unidos\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação dos Praças Unidos\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de Utilidade Pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 26 de maio de 2026.\nJoaquim Silva e Luna Prefeito Municipal Fábio dos Reis Ferreira Responsável pela Secretaria Municipal da Administração e Recursos Humanos - Interino P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=00a3fcd1-5597-46c0-9d39-a296669adf87 Documento Código: 00a3fcd1-5597-46c0-9d39-a296669adf87 - consulta à autenticidade em 14:26:09 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 26/05/2026 às 14:36:36 Autenticado com certificado digital por FABIO DOS REIS FERREIRA - RESPONSÁVEL PELA SECRETARIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - INTERINO - 26/05/2026 às 00a3fcd1-5597-46c0-9d39-a296669adf87 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.703/2026 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO DOS PRAÇAS UNIDOS\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=00a3fcd1-5597-46c0-9d39-a296669adf87 Hash do Documento Código para verificação:\n00a3fcd1-5597-46c0-9d39-a296669adf87 FA032F5D50557B1A56887210C365704C5490A309AE55FD2F7A9E945DEA2BB86D Anexos PL 14-2026 - CABO CASSOL.pdf - 88d77ade-e1eb-4fcd-bd3d-ec086ed3f251 5703 - DECLARA DE UTILIDADE PÚBLICA ASSOCIAÇÃO DOS PRAÇAS UNIDOS - PL 14-2026 - CABO CASSOL.pdf - 5a605038-c44f-4879-b45b-ebaecc0d7620 FABIO DOS REIS FERREIRA (Signatário) - CPF: ***84037985** em 26/05/2026 14:26:09 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 26/05/2026 14:36:36 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 27/05/2026 é(são) :\nPublicado no Diário Oficial Edição: 5478 - Data: 26/05/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.703, de 26 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05702",
+   "short": "Lei 5702/2026",
+   "title": "Lei nº 5.702, de 14 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/4030",
+   "first_law": "lei-2026-05702",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-14",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/4030/5702.pdf",
+     "sha256": "5251573aec36d3cb75d77775cd10b2e07ab51cec9768ac4206ace03d8e81c1ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.702, DE 14 DE MAIO DE 2026.\nCria o Fundo Municipal de Promoção da Igualdade Racial - FMPIR -, no âmbito do Município de Foz do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES PRELIMINARES\nArt. 1o Fica instituído o Fundo Municipal de Promoção da Igualdade Racial - FMPIR -, vinculado ao órgão municipal responsável pela gestão da política de promoção da igualdade racial, cabendo sua gestão orçamentária, financeira e contábil à unidade administrativa designada pelo Poder Executivo, observando o controle social exercido pelo Conselho Municipal de Promoção da Igualdade Racial - COMPIR.\nParágrafo único. O FMPIR tem por objetivo garantir meios financeiros estáveis e contínuos para o desenvolvimento da Política Municipal de Promoção da Igualdade Racial, conforme as diretrizes deliberadas pelo COMPIR, criado pela Lei no 4.727, de 14 de maio de 2019.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS OBJETIVOS E DIRETRIZES\nArt. 2o São objetivos do Fundo Municipal de Promoção da Igualdade Racial - FMPIR:\nI - financiar programas, projetos e ações voltados à superação das desigualdades raciais e étnicas;\nII - apoiar políticas públicas de valorização da diversidade e da equidade racial;\nIII - fomentar ações intersetoriais nas áreas de educação, saúde, cultura, trabalho, habitação e assistência social;\nIV - apoiar campanhas, formações e atividades educativas de enfrentamento ao racismo e promoção da igualdade racial;\nV - apoiar a realização das Conferências Municipais de Promoção da Igualdade Racial;\nVI - fortalecer a atuação do COMPIR como órgão de controle social e deliberação de políticas públicas;\nVII - garantir a execução do Plano Municipal de Promoção da Igualdade Racial e demais instrumentos de planejamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS RECEITAS E FONTES DE RECURSOS\nArt. 3o Constituem receitas do Fundo Municipal de Promoção da Igualdade Racial - FMPIR:\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=7cea447a-35bc-4c10-bf5b-e5b8855856d7\nI - dotações orçamentárias consignadas no orçamento anual do Município e seus créditos adicionais;\nII - transferências, repasses e convênios de órgãos federais, estaduais e municipais;\nIII - doações, contribuições e legados de pessoas físicas ou jurídicas, nacionais ou estrangeiras;\nIV - receitas provenientes de aplicações financeiras de recursos disponíveis;\nV - valores oriundos de convênios, contratos, termos de cooperação ou parcerias com entidades públicas ou privadas, inclusive no âmbito do Sistema Nacional de Promoção da Igualdade Racial e do Conselho Estadual de Promoção da Igualdade Racial;\nVI - outras receitas que, por disposição legal, lhe forem destinadas.\n§ 1o Os recursos do FMPIR serão depositados em conta bancária específica, sob responsabilidade do órgão gestor.\n§ 2o O saldo financeiro apurado ao final de cada exercício será transferido para o exercício seguinte, a crédito do próprio FMPIR.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DA GESTÃO E DO CONTROLE SOCIAL\nArt. 4o O Fundo Municipal de Promoção da Igualdade Racial - FMPIR - será gerido pelo órgão municipal responsável pela política de promoção da igualdade racial, ao qual compete a execução orçamentária, financeira e contábil.\nParágrafo único. A gestão operacional do FMPIR contará com coordenador, servidor público efetivo, designado pelo Chefe do Poder Executivo, a quem caberá acompanhar e executar os atos de natureza administrativa, orçamentária, financeira e contábil.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Compete ao órgão gestor:\nI - planejar e coordenar as ações financiadas com recursos do FMPIR;\nII - elaborar o Plano Anual de Aplicação de Recursos, em articulação com o COMPIR;\nIII - firmar convênios, contratos e parcerias destinados à execução das ações da Política Municipal de Promoção da Igualdade Racial;\nIV - acompanhar e avaliar a execução das ações e projetos apoiados pelo FMPIR;\nV - manter a escrituração contábil e os demonstrativos de gestão do FMPIR;\nVI - apresentar ao COMPIR relatório anual da execução física e financeira.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o Compete ao Conselho Municipal de Promoção da Igualdade Racial - COMPIR:\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=7cea447a-35bc-4c10-bf5b-e5b8855856d7\nI - deliberar sobre as prioridades e diretrizes para aplicação dos recursos;\nII - acompanhar e fiscalizar a execução das ações financiadas;\nIII - aprovar o Plano Anual de Aplicação de Recursos;\nIV - emitir parecer sobre as prestações de contas do FMPIR;\nV - propor estratégias de captação de recursos e parcerias institucionais.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "## CAPÍTULO V DA EXECUÇÃO E CONTROLE\nArt. 7o A aplicação dos recursos do FMPIR observará as normas da administração financeira e orçamentária municipal, bem como as disposições da Lei Federal no 4.320, de 17 de março de 1964 e da Lei Complementar no 101/2000 - Lei de Responsabilidade Fiscal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8o",
+       "kind": "article",
+       "text": "Art. 8o A prestação de contas do FMPIR será realizada anualmente, integrando o Balanço Geral do Município, e submetida ao controle interno, ao Tribunal de Contas do Estado e ao controle social exercido pelo COMPIR.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9o",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DAS DISPOSIÇÕES FINAIS\nArt. 9o O Poder Executivo poderá instituir, mediante Decreto, subcontas temáticas no âmbito do FMPIR, para organização de recursos por eixos ou grupos populacionais específicos, tais como:\nI - população negra;\nII - comunidades quilombolas;\nIII - povos indígenas;\nIV - povos e comunidades tradicionais.\nParágrafo único. O disposto no caput não implica a criação de novos fundos, unidades orçamentárias ou estruturas administrativas, tratando-se exclusivamente de classificação e controle interno dos recursos.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Poder Executivo regulamentará esta Lei no prazo de até 90 (noventa) dias, definindo os procedimentos de gestão, execução orçamentária e controle do FMPIR.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A execução das ações financiadas pelo FMPIR observará a compatibilidade com o Plano Plurianual, a Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual, bem como a disponibilidade orçamentária e financeira do Município.\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=7cea447a-35bc-4c10-bf5b-e5b8855856d7\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 14 de maio de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=7cea447a-35bc-4c10-bf5b-e5b8855856d7 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.702/2026 Assunto: CRIA O FUNDO MUNICIPAL DE PROMOÇÃO DA IGUALDADE RACIAL - FMPIR -, NO ÂMBITO DO MUNICÍPIO DE FOZ DO IGUAÇU.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=7cea447a-35bc-4c10-bf5b-e5b8855856d7 Hash do Documento Código para verificação:\nB337093188D144CB071E6B98BAAB390D9F97FA1C0B595D3AE9B014F2E7CB0569 Anexos 5702 - CRIA O FUNDO MUNICIPAL DE PROMOÇÃO DA IGUALDADE RACIAL - FMPIR - MI 30307-2026 - MENSAGEM 011-2026.pdf - fbf46fec-7682-4c27-afee-96179458bd80 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 14/05/2026 14:15:39 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 14/05/2026 14:18:36 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 15/05/2026 é(são) :\nPublicado no Diário Oficial Edição: 5470 - Data: 14/05/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.702, de 14 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05701",
+   "short": "Lei 5701/2026",
+   "title": "Lei nº 5.701, de 13 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3994",
+   "first_law": "lei-2026-05701",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-13",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3994/5701.pdf",
+     "sha256": "efec5fdc51d8aaa5718f878c08584c731d0cf50b9e36c595f2f36df138f52bfb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.701, DE 13 DE MAIO DE 2026.\nDispõe sobre a declaração de Utilidade Pública a entidades no Município e revoga a Lei no 2.643, de 3 de setembro de 2002.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Os projetos de lei de iniciativa dos Poderes Executivo e Legislativo, que visem declarar de Utilidade Pública as sociedades civis, associações e fundações, constituídas no país com sede ou dependências em Foz do Iguaçu, que sirvam desinteressadamente a coletividade, deverão estar necessariamente instruídos da seguinte forma:\nI - cópia do Cadastro Nacional de Pessoas Jurídicas - CNPJ, comprovando-se que:\na) é constituída no país;\nb) possui sede ou filial no Município de Foz do Iguaçu;\nc) é detentora de personalidade jurídica há pelo menos 12 (doze) meses anteriores à data da apresentação do projeto perante a Câmara Municipal.\nII - cópia do estatuto da entidade;\nIII - cópia de atas que comprovem que a entidade está em pleno e efetivo funcionamento, com a exata observância dos estatutos, por pelo menos 12 (doze) meses após o registro do estatuto;\nIV - cópia da ata de eleição do quadro dirigente atual;\nV - relatório de atividades, demonstrando que a entidade tem finalidade assistencial, educacional, cultural, filantrópica, de saúde, de pesquisa científica, de esporte, de proteção ao meio ambiente ou de proteção animal, desde que comprovado o interesse público das atividades desenvolvidas, prestando serviços de forma perene, efetiva e desinteressada à coletividade nos termos do respectivo estatuto;\nVI - declaração firmada pela diretoria da entidade, certificando que os cargos de diretoria não são remunerados, por qualquer forma, e que a entidade não distribui lucros, bonificações ou vantagens a dirigentes, mantenedores ou associados, sob nenhuma forma ou pretexto, conforme Anexo I desta Lei;\nVII - declaração firmada pela diretoria da entidade, certificando que se obriga a publicar, anualmente, a demonstração da receita obtida e da despesa realizada no período anterior, conforme Anexo II desta Lei;\nVIII - comprovada idoneidade moral dos membros da direção da entidade, a ser verificada através de certidões negativas cíveis e criminais, emitidas pelos juízos federal e estadual da comarca de residência dos últimos 5 anos;\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=751d8588-f3bb-49fd-8454-055373d464ea\nIX - cópia atualizada do seu registro junto ao Conselho Municipal afeto à sua área de atuação no caso de entidades não governamentais responsáveis pelo planejamento e execução de programas que tenham por objetivo salvaguardar os direitos da criança e do adolescente, em atendimento ao que determina o artigo 91, da Lei Federal no 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente, e, exclusivamente, as que executem ações definidas pela legislação do Sistema Único de Saúde - SUS e do Sistema Único de Assistência Social - SUAS, excluídas desta exigência as entidades das demais áreas.\n§ 1o A falta de qualquer dos documentos enumerados no art. 1o desta Lei importará no arquivamento do projeto, não sendo possível sua reapresentação por 2 (dois) anos, a contar da data do seu arquivamento.\n§ 2o Ficam dispensados dos prazos previstos no art. 1o desta Lei as Associações de Pais, Mestres e Funcionários - APMF, que visem participar do Programa Dinheiro Direto na Escola - PDDE, junto ao Governo Federal.\n§ 3o Ficam dispensados da apresentação das certidões previstas no inciso VIII do art. 1o desta Lei outros órgãos e conselhos criados dentro da estrutura da entidade, bastando a documentação da diretoria.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O Projeto de Lei de declaração de Utilidade Pública deverá conter as seguintes disposições:\nI - a Entidade apresentará, até trinta de abril de cada ano, ao Chefe do Poder Executivo Municipal, relatório circunstanciado dos serviços prestados à coletividade no ano precedente;\nII - será revogada a lei de declaração de Utilidade Pública quando a entidade:\na) deixar de cumprir a exigência do inciso I deste artigo;\nb) substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nc) alterar sua denominação e, dentro de 30 (trinta) dias, contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nd) eleger nova diretoria após a declaração de Utilidade Pública e deixar de comprovar a idoneidade moral de seus novos membros, no mesmo prazo do inciso I deste artigo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O nome e características da entidade declarada de Utilidade Pública serão inscritos em livro especial que se destinará também à averbação da remessa dos relatórios a que se refere o inciso I do art. 2o desta Lei.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias, contados da data de seu recebimento, cópia do relatório circunstanciado a que alude o inciso I do art. 2o desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o As entidades mencionadas no art. 1o, bem como as empresas e firmas individuais ou coletivas que exerçam atividades inéditas e sem similar no Município, de reconhecida utilidade para a comunidade, poderão, mediante comprovação dessas condições, serem reconhecidas de \"Interesse Público\", por Decreto Executivo, precedido de autorização legislativa.\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=751d8588-f3bb-49fd-8454-055373d464ea\nParágrafo único. A declaração de \"Interesse Público\" será cancelada de ofício ou por representação fundamentada quando a entidade beneficiária deixar de exercer as atividades que deram origem ao reconhecimento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Nenhum favor do Município decorrerá do título de Utilidade Pública, nem do reconhecimento de Interesse Público.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "Art. 7o Fica revogada a Lei no 2.643, de 3 de setembro de 2002.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.701, de 13 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05700",
+   "short": "Lei 5700/2026",
+   "title": "Lei nº 5.700, de 11 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3920",
+   "first_law": "lei-2026-05700",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3920/5700.pdf",
+     "sha256": "03614e4cb9c74a240c6a2c431f2f4ffb31bda3848dbd1b5120f38c93167f376a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.700, DE 11 DE MAIO DE 2026.\nInstitui o \"Programa Bosque da Vida\", estabelece o plantio de uma árvore nativa para cada nascimento ou adoção e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído, no âmbito do Município, o \"Programa Bosque da Vida\", que tem como finalidade o plantio e a manutenção de uma árvore nativa da Mata Atlântica para cada criança nascida ou adotada na cidade.\n§ 1o A adesão ao programa por parte dos pais ou responsáveis legais é voluntária.\n§ 2o Vetado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O Programa \"Bosque da Vida\" tem como objetivos estratégicos:\nI - celebrar a vida e o vínculo dos novos cidadãos com o patrimônio natural de Foz do Iguaçu;\nII - incentivar a conscientização e a responsabilidade ambiental na comunidade, especialmente entre as famílias, desde a primeira infância;\nIII - contribuir para a ampliação da cobertura arbórea urbana, com foco em espécies nativas, melhorando a qualidade do ar, a paisagem e o bem-estar da população;\nIV - criar um espaço simbólico de referência na cidade, que represente o crescimento e o futuro da comunidade;\nV - fortalecer o sentimento de pertencimento dos cidadãos à sua cidade e ao bioma onde ela está inserida.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Vetado.\n§ 1o Vetado.\n§ 2o Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Vetado.\nI - Vetado.\nII - Vetado.\nIII - Vetado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Fica o Poder Executivo autorizado a firmar parcerias, convênios e termos de cooperação com a iniciativa privada, instituições de ensino, organizações não governamentais e outros órgãos públicos para a consecução dos objetivos deste programa.\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=fd66b901-a919-4f24-8ab6-894603ae8f6b Documento Código: fd66b901-a919-4f24-8ab6-894603ae8f6b - consulta à autenticidade em .../Lei no 5.700 - fl. 02\nParágrafo único. As parcerias de que trata o caput poderão abranger a doação de mudas, insumos, recursos financeiros, tecnologia, bem como o apoio na organização e execução dos eventos de plantio e das atividades de manutenção.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "Art. 7o Fica revogada a Lei no 3.452, de 2 de junho de 2008.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.700, de 11 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05699",
+   "short": "Lei 5699/2026",
+   "title": "Lei nº 5.699, de 11 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3919",
+   "first_law": "lei-2026-05699",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3919/5699.pdf",
+     "sha256": "7f9823222a3a9002431d51ebafb218e429b0a8c08343c53e954cd183603f3645",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.699, DE 11 DE MAIO DE 2026.\nInstitui e inclui no Calendário Oficial de Eventos do Município o Dia dos Povos Indígenas.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído e incluído no Calendário Oficial de Eventos do Município de Foz do Iguaçu o Dia dos Povos Indígenas, a ser celebrado anualmente no dia 19 de abril.\nParágrafo único. A data tem por objetivo promover a valorização da cultura indígena, o reconhecimento de sua contribuição histórica e a reflexão sobre os direitos e a resistência dos povos originários, respeitando-se a diversidade étnica e cultural existente no Brasil e na América Latina.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O Poder Público poderá desenvolver, em parceria com instituições de ensino, organizações indígenas e demais entidades da sociedade civil, atividades educativas, culturais e de conscientização alusivas à data.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 11 de maio de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Luciano Ferrari Villela Secretário Municipal de Comunicação e Relações Institucionais P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=aca35a9f-d6e7-47dd-8d11-44edf808ebab Documento Código: aca35a9f-d6e7-47dd-8d11-44edf808ebab - consulta à autenticidade em MUNICIPAL - 12/05/2026 às 12:44:42 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 11/05/2026 às 12:57:39 e JOAQUIM SILVA E LUNA - PREFEITO Autenticado com senha por LUCIANO FERRARI VILLELA - SECRETÁRIO MUNICIPAL DE COMUNICAÇÃO E RELAÇÕES INSTITUCIONAIS - 12/05/2026 às 12:33:08 aca35a9f-d6e7-47dd-8d11-44edf808ebab PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.699/2026 Assunto: INSTITUI E INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO O DIA DOS POVOS INDÍGENAS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=aca35a9f-d6e7-47dd-8d11-44edf808ebab Hash do Documento Código para verificação:\naca35a9f-d6e7-47dd-8d11-44edf808ebab DCF6E3C8631B3B801EA1FF6FCBC5AF942DFA3A9C2898F62755986676EAF5634D Anexos 1 - PL 110-2025 - ADNAN EL SAYED.pdf - 8757f2f3-6fd9-407f-bbe9-78c168469f73 2 - MANIFESTAÇÃO SMCI - MEMORANDO INTERNO- Nº 27083-2026.pdf - 8fdb1cdd-5bf9-4a7e-a323-99930cbf8bd8 5 - ANUÊNCIA SEC EXECUTIVO - MEMORANDO INTERNO- Nº 29974-2026.pdf - 0394b824-bfc2-478c-8591-b194781eb107 5699 - DIA DOS POVOS INDÍGENAS - PL 110-2025 - ADNAN EL SAYED.pdf - 938b6b89-ecc2-4827-9cea-c6b419f953af LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 11/05/2026 12:57:39 - OK Tipo: Assinatura Digital LUCIANO FERRARI VILLELA (Signatário) - CPF: ***50438087** em 12/05/2026 12:33:08 - OK Tipo: Assinatura Eletrônica JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 12/05/2026 12:44:42 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 13/05/2026 é(são) :\nPublicado no Diário Oficial Edição: 5468 - Data: 12/05/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.699, de 11 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00461",
+   "short": "LC 461/2026",
+   "title": "Lei Complementar nº 461, de 11 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3922",
+   "first_law": "lc-2026-00461",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3922/461.pdf",
+     "sha256": "266d3ad859ae7231709474e1d890e696a695715483c9f334432f5e16949dddea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR No 461, DE 11 DE MAIO DE 2026.\nAltera a Lei Complementar no 7, de 18 de novembro de 1991, que \"Dispõe sobre a utilização dos logradouros públicos no Município de Foz do Iguaçu, o bem-estar, a ordem, os costumes e a segurança pública, estabelece normas de proteção e conservação do meio ambiente, observadas as normas federais e estaduais relativas às matérias, e revoga a lei no 1780/80\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam acrescidos os §§ 2o, 3o e 4o ao art. 188, renumerando-se o Parágrafo único como § 1o, da Lei Complementar no 7, de 18 de novembro de 1991, com a seguinte redação:\n\"Art. 188. [...] [...]\n§ 2o O Poder Executivo Municipal envidará esforços, em articulação com o Governo Federal e com os órgãos e instituições competentes, para promover a universalização da atribuição de Código de Endereçamento Postal - CEP a todos os logradouros do Município, adotando as providências administrativas cabíveis.\n§ 3o É obrigatória a implantação de placas de identificação de logradouro nos cruzamentos, entroncamentos e nos pontos de início e término das vias públicas, admitida dispensa apenas nos casos de impossibilidade técnica devidamente justificada pelo órgão municipal competente.\n§ 4o Vetado.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei Complementar entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 11 de maio de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Priscila Ozório Ramundo Secretária Municipal de Transportes e Mobilidade Urbana - Interina Edinardo Antônio Borba de Aguiar Secretário Municipal de Planejamento e Urbanismo Maxwell Lucena de Moraes Diretor Superintendente do Instituto de Transportes e Trânsito de Foz do Iguaçu - FOZTRANS P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=a026452f-f90e-4142-894e-f1a0a7fd4178 Documento Código: a026452f-f90e-4142-894e-f1a0a7fd4178 - consulta à autenticidade em - 12/05/2026 às 11:12:15 P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=a026452f-f90e-4142-894e-f1a0a7fd4178 Documento Código: a026452f-f90e-4142-894e-f1a0a7fd4178 - consulta à autenticidade em - 12/05/2026 às 11:12:15 PROTOCOLO DE ASSINATURA(S) Tipo: LEI COMPLEMENTAR Número: 461/2026 Assunto: ALTERA A LEI COMPLEMENTAR Nº 7, DE 18 DE NOVEMBRO DE 1991, QUE \"DISPÕE SOBRE A UTILIZAÇÃO DOS LOGRADOUROS PÚBLICOS NO MUNICÍPIO DE FOZ DO IGUAÇU, O BEM-ESTAR, A ORDEM, OS COSTUMES E A SEGURANÇA PÚBLICA, ESTABELECE NORMAS DE PROTEÇÃO E CONSERVAÇÃO DO MEIO AMBIENTE, OBSERVADAS AS NORMAS FEDERAIS E ESTADUAIS RELATIVAS ÀS MATÉRIAS, E REVOGA A LEI NO 1780/80\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=a026452f-f90e-4142-894e-f1a0a7fd4178 Hash do Documento Código para verificação:\nAB96856300291A2981F7BD9F579382A9FF56FC3351EC059F3ED9D2DA4DE11D86 Anexos 1 - PLC 05-2026 - ADNAN EL SAYED.pdf - 87f37041-9d57-4932-8d18-d0af7c274764 461 - ALTERA LC 07-1991 - PLACA LOGRADOUROS - PLC 05-2026 - ADNAN EL SAYED.pdf - 4e81eabe-7715-44d8-8455-00d9b57bbc2f LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 12/05/2026 8:06:11 - OK Tipo: Assinatura Digital PRISCILA OZORIO RAMUNDO (Signatário) - CPF: ***31694702** em 12/05/2026 8:30:39 - OK Tipo: Assinatura Digital EDINARDO ANTONIO BORBA DE AGUIAR (Signatário) - CPF: ***25052902** em 12/05/2026 9:31:55 - OK Tipo: Assinatura Digital MAXWELL LUCENA DE MORAES (Signatário) - CPF: ***61848915** em 12/05/2026 10:58:50 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 12/05/2026 11:12:15 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 13/05/2026 é(são) :\nPublicado no Diário Oficial Edição: 5468 - Data: 12/05/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 461, de 11 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05698",
+   "short": "Lei 5698/2026",
+   "title": "Lei nº 5.698, de 8 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3918",
+   "first_law": "lei-2026-05698",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-11",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3918/5698_e_5698_partes_vetadas.pdf",
+     "sha256": "7550d672e261ebb8c4324d0a37c18f7e2d9665af3661830b4202e377ecad9e2b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.698, DE 8 DE MAIO DE 2026.\nInstitui o Programa \"Foz de Braços Abertos\", voltado à promoção da receptividade turística qualificada no Município e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído no âmbito do Município o Programa \"Foz de Braços Abertos\", com a finalidade de promover a conscientização, capacitação e estímulo à receptividade turística qualificada, voltada a comerciantes, prestadores de serviços e à população em geral.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O Programa \"Foz de Braços Abertos\" terá como diretrizes:\nI - promover a educação turística por meio de ações voltadas a crianças, jovens e adultos, incentivando o aprendizado de idiomas como inglês e espanhol;\nII - estimular a empatia e o bom atendimento aos turistas, visando tornar a experiência de visitação ao Município mais agradável e acolhedora;\nIII - incentivar a adoção de boas práticas de recepção e hospitalidade por comerciantes e prestadores de serviços;\nIV - Vetado.\nV - estimular parcerias com instituições públicas e privadas, entidades de ensino e organizações do setor de turismo, para oferta de treinamentos, capacitações e cursos de boas práticas;\nVI - promover campanhas de conscientização sobre a importância do turismo como motor de desenvolvimento econômico e cultural;\nVII - apoiar eventos, feiras e festivais que promovam a cultura e hospitalidade local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O Programa será regulamentado por ato do Poder Executivo, que poderá definir, por meio de decretos ou portarias, os instrumentos e mecanismos necessários à implementação das diretrizes previstas nesta Lei.\nParágrafo único. A regulamentação do programa pelo Poder Executivo poderá incluir:\nI - as formas de cadastro e certificação de estabelecimentos interessados em participar do Programa;\nII - Vetado.\nIII - os procedimentos para realização de capacitações, treinamentos e eventos de conscientização.\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=eb84c71f-ad23-4807-8bfd-c0cd7b99ae69 Documento Código: eb84c71f-ad23-4807-8bfd-c0cd7b99ae69 - consulta à autenticidade em .../Lei no 5.698 - fl. 02\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 8 de maio de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Antônio Aparecido Sapia Secretário Municipal de Esporte, Lazer, Juventude e Melhor Idade Joyce Mara Santos da Paz Silveira Responsável pela Secretaria Municipal da Educação Osmar Santini Júnior Secretário Municipal de Desenvolvimento Econômico, Trabalho e Agricultura Jin Bruno da Rosa Petrycoski Secretário Municipal de Turismo Patrícia Liliana Iunovich Diretora Presidente da Fundação Cultural de Foz do Iguaçu P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=eb84c71f-ad23-4807-8bfd-c0cd7b99ae69 Documento Código: eb84c71f-ad23-4807-8bfd-c0cd7b99ae69 - consulta à autenticidade em P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=eb84c71f-ad23-4807-8bfd-c0cd7b99ae69 Documento Código: eb84c71f-ad23-4807-8bfd-c0cd7b99ae69 - consulta à autenticidade em PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.698/2026 Assunto: INSTITUI O PROGRAMA \"FOZ DE BRAÇOS ABERTOS\", VOLTADO À PROMOÇÃO DA RECEPTIVIDADE TURÍSTICA QUALIFICADA NO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=eb84c71f-ad23-4807-8bfd-c0cd7b99ae69 Hash do Documento Código para verificação:\nF4958BF7EF6A0E42A2DE876CCDF822229BABB0D6EB4FF90583C3C47F7264449D Anexos 1 - PL 220-2025 - BOSCO FOZ.pdf - 6834b775-0c6c-4692-9d66-bb7d5f07dd93 5698 - PROGRAMA FOZ DE BRAÇOS ABERTOS - PL 220-2025 - BOSCO FOZ.pdf - e982434d-e7bb-4a5d-9cc6-bdfe23fd07b9 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 08/05/2026 16:14:57 - OK Tipo: Assinatura Digital ANTONIO APARECIDO SAPIA (Signatário) - CPF: ***87761865** em 08/05/2026 16:27:01 - OK Tipo: Assinatura Digital JOYCE MARA SANTOS DA PAZ SILVEIRA (Signatário) - CPF: ***89580905** em 08/05/2026 17:55:22 - OK Tipo: Assinatura Digital OSMAR SANTINI JUNIOR (Signatário) - CPF: ***14343994** em 09/05/2026 16:44:03 - OK Tipo: Assinatura Eletrônica JIN BRUNO DA ROSA PETRYCOSKI (Signatário) - CPF: ***69725985** em 11/05/2026 11:29:29 - OK Tipo: Assinatura Eletrônica Patricia Liliana Iunovich (Signatário) - CPF: ***57085862** em 11/05/2026 11:39:02 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 11/05/2026 11:47:01 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 12/05/2026 é(são) :\nPublicado no Diário Oficial Edição: 5467 - Data: 11/05/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\nLEI Nº 4536 , DE 4 DE SETEMBRO DE 2017.\nAutoriza a utilização do meio eletrônico para a gestão dos processos administrativos e de documentos de arquivo , produzidos nos termos das Leis nºs 3.971, de 17 de abril de 2012 e 4.057, de 19 de dezembro de 2012, no âmbito dos órgãos da Administração Pública Direta, Autárquica e Fundacional do Município de Foz do Iguaçu.\nTravessa Oscar Muxfeldt, nº 81 - Centro - Foz do Iguaçu/PR - 85.851-490 - Telefone (45) 3521-8100 LEI Nº 5.698, DE 08 DE MAIO DE 2026.\nPartes vetadas pelo Prefeito Municipal e mantidas ao texto pela Câmara Municipal, do projeto que se transformou na Lei nº 5.698, de 08 de maio de 2026, que \"Institui o Programa 'Foz de Braços Abertos', voltado à promoção da receptividade turística qualificada no Município e dá outras providências\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, manteve, e eu Presidente, promulgo nos termos do § 8º do artigo 49 da Lei Orgânica do Município, os seguintes dispositivos da Lei 5.698, de 08 de maio de 2026:\n...\nArt. 2º...\nIV - criar o \"Selo Foz de Braços Abertos\", como reconhecimento voluntário a estabelecimentos e profissionais que se destaquem na qualidade do atendimento;\n...\nArt. 3º...\n...\nII - os critérios para a operacionalização do \"Selo Foz de Braços Abertos\";\n...\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 11 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.698, de 8 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05697",
+   "short": "Lei 5697/2026",
+   "title": "Lei nº 5.697, de 7 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3917",
+   "first_law": "lei-2026-05697",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-08",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3917/5697.pdf",
+     "sha256": "445d8139a93d89300b901deeeec9d07de4f4e3f8811483c6f9e0fcf3e8830e9c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.697, DE 7 DE MAIO DE 2026.\nInstitui a Política Pública Comunidade Produtiva no Município e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituída, no âmbito do Município, a Política Pública Comunidade Produtiva, com o objetivo de fomentar a cultura empreendedora nos bairros da cidade, promovendo o desenvolvimento econômico local e a inclusão produtiva de empreendedores formais e informais.\nParágrafo único. Para os fins desta Lei consideram-se:\nI - empreendedor formal: aquele que exerce atividade econômica ou profissional de forma legalizada, registrado em órgãos competentes, como Junta Comercial, Receita Federal, Prefeitura e outros;\nII - empreendedor informal: aquele que atua sem registro legal da atividade, como trabalhador que atua por conta própria, sem CNPJ e sem registro em carteira de trabalho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o São diretrizes da Política Pública Comunidade Produtiva o fomento e a promoção da livre iniciativa e do desenvolvimento econômico local, através de:\nI - apoiar a regularização das atividades informais, com vistas a garantir sua inserção no mercado formal;\nII - fortalecer os núcleos comerciais nos bairros e contribuir com o desenvolvimento em todas as regiões do Município;\nIII - facilitar o financiamento das atividades econômicas, notadamente para empreendedores formais, favorecendo sua competitividade e fortalecimento no mercado;\nIV - promover a formação, capacitação e qualificação profissional adequada às necessidades atuais e futuras dos diferentes segmentos econômicos, voltada aos empreendedores formais e informais;\nV - reduzir os níveis de desemprego no Município;\nVI - aproximar os empreendedores do Poder Público Municipal, incorporando-os ao esforço comum de desenvolvimento local, por meio, da promoção de políticas públicas voltadas ao fortalecimento do ambiente de negócios, e da ampliação do acesso a crédito, capacitação e oportunidades de mercado;\nVII - estreitar as relações entre as instituições de ensino pública e a comunidade, propiciando a troca do conhecimento aos empreendedores do Município;\nVIII - estimular o aprimoramento tecnológico e o incremento da inovação em produtos e processos dos novos empreendimentos, oportunizando condições iguais de competitividade e maior acesso ao mercado;\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=796ea3a0-6b71-4269-abc5-e8f0f9461447 Documento Código: 796ea3a0-6b71-4269-abc5-e8f0f9461447 - consulta à autenticidade em JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 08/05/2026 às 14:19:56 .../Lei no 5.697 - fl. 02\nIX - favorecer a troca sinérgica de experiências entre empreendedores dos bairros, facilitando a resolução de problemas comuns e a busca conjunta de soluções, como compras coletivas, contratações em grupo e formulação de políticas públicas;\nX - promover a formação de Arranjos Produtivos Locais (APL), unindo empreendedores da mesma cadeia produtiva, inclusive de bairros distintos, para a busca de apoio e recursos, visando ao fortalecimento dos pequenos negócios;\nXI - estimular a organização dos produtos e serviços locais, promovendo a criação de um \"Selo de Qualidade\" para produtos artesanais e sustentáveis produzidos sob condições especiais de apoio e com reconhecimento de instituições municipais, estaduais e federais;\nXII - promover ações nos bairros, dispondo os serviços públicos de forma descentralizada, com o objetivo de incentivar e facilitar a formalização dos empreendedores locais, por meio de orientações técnicas, acesso à regularização fiscal, emissão de alvarás e demais procedimentos necessários à legalização e desenvolvimento das atividades econômicas.\nParágrafo único. Para os fins do inciso X deste artigo, considera-se Arranjos Produtivos Locais (APL) o conjunto de empresas localizadas em um mesmo território, que apresentam especialização produtiva e mantêm vínculos de articulação, interação, cooperação e aprendizagem entre si e com outros agentes locais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Para a formação, capacitação e qualificação profissional, parcerias poderão ser celebradas com entidades públicas e privadas, universidades, organizações do terceiro setor, cooperativas e associações comerciais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 7 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.697, de 7 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05696",
+   "short": "Lei 5696/2026",
+   "title": "Lei nº 5.696, de 6 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3913",
+   "first_law": "lei-2026-05696",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-06",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3913/5696.pdf",
+     "sha256": "b2b7450c91aec996dbb78bcdb263da4685f1bda9e64e76937cd9234bd1179709",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.696, DE 6 DE MAIO DE 2026.\nAltera a Lei no 5.130, de 6 de julho de 2022, que \"Dispõe sobre a inclusão do ensino de Noções Básicas de Cidadania nos estabelecimentos escolares da rede pública municipal\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica alterado o inciso V do art. 1o da Lei no 5.130, de 6 de julho de 2022, que passa a ter a seguinte redação:\n\"Art. 1o [...] [...]\nV - educação ambiental, podendo incluir temas relacionados à saúde preventiva, educação alimentar, saúde bucal e noções de práticas sanitárias;\n[...]\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 6 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.696, de 6 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05695",
+   "short": "Lei 5695/2026",
+   "title": "Lei nº 5.695, de 5 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3921",
+   "first_law": "lei-2026-05695",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-06",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3921/5695.pdf",
+     "sha256": "b1d78be4444d93f7f4e34bcd8fdbb57208e8d7ab1733096218944875f4fc231f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.695, DE 5 DE MAIO DE 2026.\nDispõe sobre a obrigatoriedade de realização de estudo de tráfego para a implantação de novas faixas exclusivas de ônibus no Município de Foz do Iguaçu e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica estabelecida a obrigatoriedade de realização de estudo de tráfego e necessidade da implantação de novas faixas exclusivas de ônibus no Município de Foz do Iguaçu.\nParágrafo único. Vetado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O estudo de que trata o art.1o deverá abranger:\nI - análise do impacto na fluidez do trânsito;\nII - avaliação dos efeitos sobre o transporte coletivo e individual;\nIII - viabilidade técnica e operacional da implantação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 5 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.695, de 5 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05694",
+   "short": "Lei 5694/2026",
+   "title": "Lei nº 5.694, de 4 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3915",
+   "first_law": "lei-2026-05694",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-07",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3915/5694.pdf",
+     "sha256": "a9952530461834a87aeb0ba5929a5705ccac10140ad8cef427d13da38849ead9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.694, DE 4 DE MAIO DE 2026.\nDispõe sobre a instalação e o compartilhamento de imagens de câmeras de segurança no âmbito do Município de Foz do Iguaçu e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica autorizado, no âmbito do Município de Foz do Iguaçu, o compartilhamento voluntário de imagens captadas por totens e câmeras de segurança instaladas em áreas externas de residências, condomínios, estabelecimentos comerciais, empresas de vigilância privada e instituições, mediante solicitação dos órgãos de segurança pública ou do Poder Executivo, exclusivamente para fins de prevenção, investigação e repressão de crimes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para os fins desta Lei, considera-se:\nI - cedente das imagens: as pessoas físicas ou jurídicas responsáveis pelos estabelecimentos enumerados no art. 1o;\nII - câmeras de segurança: dispositivos de vigilância eletrônica que registram imagens e, em alguns casos, áudio, com o objetivo de monitorar espaços físicos, seja para segurança, prevenção de crimes, controle de acesso ou outras finalidades específicas;\nIII - totens de segurança: estruturas verticais equipadas com câmeras de vigilância, botões de emergência e sistemas de comunicação, projetadas para aumentar a segurança em áreas públicas e privadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o As câmeras e os totens poderão incluir tecnologia embarcada de identificação facial e de placas desde que estejam alinhados com os objetivos estabelecidos no artigo 1o e em conformidade com a Lei Geral de Proteção de Dados - LGPD (Lei no 13.709/2018).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Todas as despesas decorrentes da aquisição, instalação, integração e manutenção dos totens e das câmeras de segurança são de responsabilidade exclusiva dos cedentes.\n§ 1o O Município de Foz do Iguaçu poderá autorizar comerciantes, shoppings, associações, empresas, entidades e cidadãos a instalarem totens e câmeras de videomonitoramento em vias públicas, desde que atendidos os critérios técnicos e urbanísticos previamente definidos pelo Poder Executivo e obtida a devida aprovação.\n§ 2o A instalação e a manutenção dos equipamentos de que trata esta Lei serão de responsabilidade exclusiva dos interessados, não gerando qualquer ônus ao Município.\n§ 3o Poderão ser formados grupos entre entidades, empresas e moradores para a instalação de totens e câmeras que poderão integrar a rede de compartilhamento prevista nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o O compartilhamento das imagens será precedido da garantia de confidencialidade e sigilo, respeitando a inviolabilidade da intimidade, da vida privada, da honra e da imagem das pessoas, bem como a preservação dos demais direitos e garantias constitucionais, em conformidade com a Lei Geral de Proteção de Dados - LGPD.\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=0ba76bfc-8972-40fd-b6e1-1eca0e45c49a Documento Código: 0ba76bfc-8972-40fd-b6e1-1eca0e45c49a - consulta à autenticidade em .../Lei no 5.694 - fl. 02\nParágrafo único. É vedada a utilização das imagens para finalidade diversa da prevista no art. 1o desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o O uso indevido das imagens compartilhadas será passível de apuração e, caso comprovado, o responsável poderá ser sujeito a sanções administrativas, cíveis e penais, conforme legislação vigente.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "Art. 7o A adesão ao compartilhamento de que trata esta Lei poderá ser encerrada a qualquer tempo por vontade de qualquer das partes, sem qualquer prejuízo ou ressarcimento.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8o",
+       "kind": "article",
+       "text": "Art. 8o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 4 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.694, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05693",
+   "short": "Lei 5693/2026",
+   "title": "Lei nº 5.693, de 4 de maio de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3924",
+   "first_law": "lei-2026-05693",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3924/5693_e_5693_partes_vetadas.pdf",
+     "sha256": "26d2539158ae8953afe8167c96fc51aa690fc889e9a6f68bc852eed0a9213fd6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.693, DE 4 DE MAIO DE 2026.\nDispõe sobre as diretrizes para a instituição, no âmbito do Município de Foz do Iguaçu, do Programa de Atendimento Integral e do Cadastro Municipal para Pessoas com Doença de Alzheimer, Doença de Parkinson e Outras Demências, e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído o Programa Municipal de Assistência Integral às Pessoas com doença de Alzheimer, doença de Parkinson e outras demências, com a finalidade de promover atenção integral, acolhimento e dignidade aos pacientes, familiares e cuidadores, podendo atuar em parceria com outras secretarias e instituições correlatas.\nParágrafo único. O programa instituído deverá observar as seguintes Legislações Federais:\nI - Lei Federal no 14.878, de 4 de junho de 2024, que institui a Política Nacional de Cuidado Integral às Pessoas com Doença de Alzheimer e Outras Demências;\nII - Lei Federal no 14.606, de 20 de junho de 2023, que estabelece diretrizes para a Política de Atenção Integral às Pessoas com Doença de Parkinson no âmbito do Sistema Único de Saúde (SUS).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O programa de que trata esta Lei terá como diretrizes e objetivos a serem buscados:\nI - incentivar e orientar a população, por meio de campanhas educativas, sobre as doenças de Alzheimer, Parkinson e outras demências, com ênfase na detecção precoce;\nII - fomentar a implementação de métodos de diagnóstico e tratamento precoce nas unidades da Rede Municipal de Saúde, observadas as competências dos entes federativos;\nIII - possibilitar a criação de serviço de referência para assistência integral, diagnóstico, tratamento e acompanhamento dos pacientes;\nIV - favorecer o acesso, conforme protocolos do SUS, aos medicamentos indicados ao tratamento; e\nV - promover a participação da sociedade civil organizada, especialmente de entidades representativas dos portadores dessas doenças, na formulação e avaliação das ações.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Fica instituído o Cadastro Municipal de Pessoas com Doença de Alzheimer, Doença de Parkinson e Outras Demências, com a finalidade de:\nI - identificar e mapear os casos existentes no Município;\nII - subsidiar o planejamento e a organização da oferta de serviços de saúde e assistência;\nIII - facilitar o acompanhamento contínuo e a integração dos atendimentos prestados;\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=00500560-3895-42fd-b793-3674b8029929 .../Lei no 5.693 - fl. 02\nIV - apoiar a formulação, execução e avaliação de políticas públicas específicas.\nParágrafo único. Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o No desenvolvimento das ações previstas nesta Lei, deverão ser observados os protocolos clínicos e as diretrizes terapêuticas estabelecidos pelo Ministério da Saúde, respeitando-se as particularidades locais e os princípios do Sistema Único de Saúde (SUS).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o A implementação do programa e do cadastro poderá ser realizada com base na estrutura já existente na Rede Municipal de Saúde, com o apoio técnico das Secretarias Municipais competentes, observando-se os princípios da economicidade e da legalidade.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 4 de maio de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Fábio de Mello Responsável pela Secretaria Municipal da Saúde P r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=00500560-3895-42fd-b793-3674b8029929 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.693/2026 Assunto: DISPÕE SOBRE AS DIRETRIZES PARA A INSTITUIÇÃO, NO ÂMBITO DO MUNICÍPIO DE FOZ DO IGUAÇU, DO PROGRAMA DE ATENDIMENTO INTEGRAL E DO CADASTRO MUNICIPAL PARA PESSOAS COM DOENÇA DE ALZHEIMER, DOENÇA DE PARKINSON E OUTRAS DEMÊNCIAS, E DÁ OUTRAS PROVIDÊNCIAS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=00500560-3895-42fd-b793-3674b8029929 Hash do Documento Código para verificação:\nFDE2F858C03FFA81F1165A977C4D7BA8A24122EE59C169C08AB16C2A20779704 Anexos PL 294-2025 - PROFESSORA MÁRCIA BACHIXTE.pdf - 0de5ad43-d4f8-4f32-bab4-61f46817bbf9 5693 - CADASTRO ALZHEIMER - PL 294-2025 - MÁRCIA BACHIXTE.pdf - 8d183657-4e4b-4dd6-b6ac-16ecda11558f LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 04/05/2026 15:32:14 - OK Tipo: Assinatura Digital FABIO DE MELLO (Signatário) - CPF: ***34638984** em 05/05/2026 8:31:07 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 05/05/2026 9:06:24 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 06/05/2026 é(são) :\nPublicado no Diário Oficial Edição: 5463 - Data: 05/05/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\nLEI Nº 4536 , DE 4 DE SETEMBRO DE 2017.\nAutoriza a utilização do meio eletrônico para a gestão dos processos administrativos e de documentos de arquivo , produzidos nos termos das Leis nºs 3.971, de 17 de abril de 2012 e 4.057, de 19 de dezembro de 2012, no âmbito dos órgãos da Administração Pública Direta, Autárquica e Fundacional do Município de Foz do Iguaçu.\nTravessa Oscar Muxfeldt, nº 81 - Centro - Foz do Iguaçu/PR - 85.851-490 - Telefone (45) 3521-8100 LEI Nº 5.693, DE 04 DE MAIO DE 2026.\nPartes vetadas pelo Prefeito Municipal e mantidas ao texto pela Câmara Municipal, do projeto que se transformou na Lei nº 5.693, de 04 de maio de 2026, que \"Dispõe sobre as diretrizes para a instituição, no âmbito do Município de Foz do Iguaçu, do Programa de Atendimento Integral e do Cadastro Municipal para Pessoas com Doença de Alzheimer, Doença de Parkinson e Outras Demências, e dá outras providências.\"\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, manteve, e eu Presidente, promulgo nos termos do § 8º do artigo 49 da Lei Orgânica do Município, os seguintes dispositivos da Lei 5.693, de 04 de maio de 2026:\n...\nArt. 3º...\n...\nParágrafo único. O cadastro dos pacientes deverá ser atualizado periodicamente, para garantir o acompanhamento contínuo, e deverá observar integralmente a legislação de proteção de dados pessoais, especialmente a Lei Geral de Proteção de Dados (LGPD).\n...\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 11 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.693, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05691",
+   "short": "Lei 5691/2026",
+   "title": "Lei nº 5.691, de 28 de abril de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3916",
+   "first_law": "lei-2026-05691",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-30",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3916/5691.pdf",
+     "sha256": "86f3b99270f26550cd99b4483b05da4f0a88c25b45f9dd8b895b6708c84bc420",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.691, DE 28 DE ABRIL DE 2026.\nInstitui e inclui o evento \"MegaRock\" no Calendário Oficial de Eventos do Município de Foz do Iguaçu e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído e incluído no Calendário Oficial de Eventos de Foz do Iguaçu o evento denominado \"MegaRock\", a ser realizado, preferencialmente, anualmente, no mês de julho, com local e programação definidos pela organização do evento, em parceria com o Poder Público Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O evento \"MegaRock\" tem por objetivo promover a cultura musical e artística, fomentar o turismo cultural, incentivar bandas locais e regionais de rock e estilos correlatos, bem como fortalecer o setor cultural e econômico do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O evento \"MegaRock\" tem como objetivos:\nI - promover a cultura musical no Município de Foz do Iguaçu, valorizando o gênero rock e suas expressões contemporâneas;\nII - incentivar e divulgar artistas e bandas locais e regionais, estimulando a produção musical independente;\nIII - fomentar o turismo cultural, contribuindo para o desenvolvimento econômico e social do Município;\nIV - fortalecer a cadeia produtiva da música, integrando artistas, produtores e empreendedores culturais;\nV - democratizar o acesso à cultura, promovendo eventos gratuitos ou de caráter público;\nVI - estimular a economia criativa, gerando oportunidades de trabalho e renda;\nVII - valorizar os espaços públicos como locais de convivência, arte e cidadania;\nVIII - promover a imagem de Foz do Iguaçu como cidade plural, criativa e culturalmente ativa;\nIX - fomentar a integração social e o protagonismo juvenil por meio da música e da cultura alternativa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o O evento poderá ser realizado em parceria com entidades culturais, produtores independentes, associações artísticas e empresas privadas, com vistas à valorização da cena musical independente e à integração de artistas locais.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nP r e f e i t u r a d e F o z d o I g u a ç u https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=fcefec68-f9bc-4aa2-9af3-bd9f36d78de2 Documento Código: fcefec68-f9bc-4aa2-9af3-bd9f36d78de2 - consulta à autenticidade em .../Lei no 5.691 - fl. 02 Gabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 28 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.691, de 28 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05690",
+   "short": "Lei 5690/2026",
+   "title": "Lei nº 5.690, de 24 de abril de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3912",
+   "first_law": "lei-2026-05690",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-27",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3912/5690.pdf",
+     "sha256": "006b8c747e2949de4420f56af5271ecd406374008c5e2d85e103aa536a02bf78",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.690, DE 24 DE ABRIL DE 2026.\nDeclara de Utilidade Pública o Instituto Cultural Três Fronteiras.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, o Instituto Cultural Três Fronteiras.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de Utilidade Pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 24 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.690, de 24 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05689",
+   "short": "Lei 5689/2026",
+   "title": "Lei nº 5.689, de 24 de abril de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3911",
+   "first_law": "lei-2026-05689",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-27",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3911/5689.pdf",
+     "sha256": "b20cad5e4bf3b3096d91e675329d6c37602b2e6154742df6b66ebdc19542af11",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.689, DE 24 DE ABRIL DE 2026.\nDeclara de Utilidade Pública a ONG Risoterapia.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a ONG Risoterapia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de Utilidade Pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 24 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.689, de 24 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00460",
+   "short": "LC 460/2026",
+   "title": "Lei Complementar nº 460, de 24 de abril de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3910",
+   "first_law": "lc-2026-00460",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-27",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3910/460.pdf",
+     "sha256": "2e8180a38d7da8074ebf0b95bf5d32e13bb5ce95255608663ebb3083ca503677",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR No 460, DE 24 DE ABRIL DE 2026.\nAltera a Lei Complementar no 414, de 20 de dezembro de 2023, que \"Institui o regime jurídico dos servidores da Câmara Municipal de Foz do Iguaçu e dá outras providências\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam alterados o caput e o § 1o do art. 106 e o inciso IV do art. 122 constantes na Lei Complementar no 414, de 20 de dezembro de 2023, que passam a ter a seguinte redação:\n\"Art. 106. Será concedida licença-maternidade às servidoras gestantes pelo período de 180 (cento e oitenta) dias, com a apresentação de registro civil da criança, sem prejuízo de remuneração, tendo como termo inicial a data da alta hospitalar da mãe ou do recém-nascido, prevalecendo o evento que ocorrer por último.\n§ 1o Mediante atestado médico, a servidora poderá iniciar a licença entre o 28o (vigésimo oitavo) dia anterior à data provável do parto e a data da internação hospitalar que anteceder o nascimento, hipótese em que o período restante será contado a partir da alta hospitalar, conforme previsto no caput deste artigo.\n[...]\" (NR) \"Art. 122 [...] [...]\nIV - luto por falecimento de cônjuge ou companheiro, filho ou enteado, pai ou padrasto, mãe ou madrasta, irmão, avós, netos, sogros, cunhados, ou pessoa que declaradamente viva sob sua dependência econômica, por 8 (oito) dias consecutivos, contados a partir da data do óbito;\n[...]\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei Complementar entrará em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 24 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 460, de 24 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05688",
+   "short": "Lei 5688/2026",
+   "title": "Lei nº 5.688, de 23 de abril de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3909",
+   "first_law": "lei-2026-05688",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-23",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3909/5688.pdf",
+     "sha256": "ed3d629c8ac9d4a3eab52b7b1bf8a0d62c6f8917a101d6f41a56748f2038fa7c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.688, DE 23 DE ABRIL DE 2026.\nAltera a Lei no 3.534, de 4 de junho de 2009, que Dispõe sobre a inclusão no calendário oficial de eventos, o Natal das Cataratas do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o A Lei no 3.534, de 4 de junho de 2009, passa a vigorar com as seguintes alterações:\n\"Art. 1o-A [...]\n§ 1o [...] [...]\nXII - Fundação Cultural de Foz do Iguaçu.\n[...]\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 23 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.688, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05687",
+   "short": "Lei 5687/2026",
+   "title": "Lei nº 5.687, de 17 de abril de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3902",
+   "first_law": "lei-2026-05687",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-22",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3902/5687.pdf",
+     "sha256": "68c1883d6e9a803c82d74972eb2fa8151fd0288bd6b54f25a490a0fd62cf0d5d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.687, DE 17 DE ABRIL DE 2026.\nAltera a Lei no 4.553, de 18 de outubro 2017, que \"Estabelece a obrigatoriedade dos estabelecimentos de saúde fixarem, em lugar visível, a lista dos médicos, odontólogos, enfermeiros, gerentes ou gestores e demais servidores que estejam lotados nas unidades e que devam prestar atendimento à população\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica alterado o caput do art. 1o e acrescido o inciso V ao parágrafo único do art. 1o da Lei no 4.553, de 18 de outubro 2017, com a seguinte redação:\n\"Art. 1o Ficam os hospitais públicos ou conveniados à rede pública municipal de saúde e privados, prontos-socorros, Unidades Básicas de Saúde - UBS e ambulatórios sediados no Município, obrigados a divulgar em local visível, nas entradas principais e de acesso ao público, a lista dos médicos e odontólogos plantonistas e, inclusive os com sobreaviso, com o tempo máximo previsto para o deslocamento até o estabelecimento, enfermeiros, gerente ou gestor responsável e outros servidores lotados naquela unidade e que devam prestar atendimento à população, sendo obrigatória a identificação individual através de crachás ou similares de cada um dos agentes acima citados.\nParágrafo único. [...] [...]\nV - tempo estimado para deslocamento até as dependências da unidade para os profissionais em sobreaviso.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 17 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.687, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05686",
+   "short": "Lei 5686/2026",
+   "title": "Lei nº 5.686, de 9 de abril de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3914",
+   "first_law": "lei-2026-05686",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-10",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3914/5686.pdf",
+     "sha256": "d60dfc0dde15218b05dfde26b3d2267f9e7bde2decf52e80000f93819a3a24be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.686, DE 9 DE ABRIL DE 2026.\nDispõe sobre a proibição de práticas que promovam a adultização de crianças no âmbito do Município e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica proibida a exposição, participação ou utilização de crianças em eventos, produções audiovisuais, publicitárias, redes sociais ou quaisquer outros meios de comunicação que incentivem, promovam ou representem a adultização infantil no âmbito do Município.\n§ 1o Para efeitos desta Lei, considera-se adultização infantil qualquer prática que:\nI - utilize crianças em contextos, vestimentas, coreografias, falas ou situações com conotação sexual ou erotizada;\nII - estimule comportamentos incompatíveis com a idade da criança, conforme normas de proteção à infância;\nIII - explore a imagem ou a sexualidade da criança com fins comerciais, de entretenimento ou autopromoção.\n§ 2o A proibição da exposição, participação ou utilização de crianças em redes sociais, referida no caput deste artigo, se dará para atos ocorridos no Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Denúncias sobre práticas de adultização infantil poderão ser encaminhadas:\nI - aos Conselhos Tutelares;\nII - à Secretaria municipal responsável pela proteção à infância;\nIII - ao Ministério Público ou delegacias especializadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei não se aplica a representações artísticas, culturais ou educacionais devidamente autorizadas por órgãos de proteção à infância, desde que respeitem os limites de faixa etária e não caracterizem exploração sexual ou adultização.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o O Poder Executivo poderá organizar fluxos de fiscalização e capacitação de agentes públicos, bem como campanhas de conscientização sobre os malefícios da adultização infantil.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 9 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.686, de 9 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05684",
+   "short": "Lei 5684/2026",
+   "title": "Lei nº 5.684, de 6 de abril de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3893",
+   "first_law": "lei-2026-05684",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-06",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3893/5684_-_promulgada.pdf",
+     "sha256": "ebeecc87379fe37a9dbe1d80403c61ba4091ba90862512b2e10a652372270379",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.684, DE 06 DE ABRIL DE 2026.\nAltera a Lei nº 5.578, de 2 de setembro de 2025, que \"Dispõe sobre a obrigatoriedade de prestação de informações pelo Poder Executivo Municipal acerca da execução de emendas parlamentares ao orçamento anual, em observância aos princípios da publicidade e transparência da administração pública, e dá outras providências\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 1º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o art. 4°-A à Lei nº 5.578, de 2 de setembro de 2025, com a seguinte redação:\n\"Art. 4º-A As informações previstas nesta Lei deverão ser disponibilizadas, além dos relatórios e painéis interativos, também em formato de dados abertos, estruturados em padrões abertos e não proprietários, conforme diretrizes da Infraestrutura Nacional de Dados Abertos (INDA) e da Lei Federal nº 12.527/2011.\n§ 1º Os dados deverão ser publicados em formatos que permitam sua extração e tratamento automatizado, como CSV, JSON ou XML, assegurando a interoperabilidade com diferentes sistemas.\n§ 2º O Poder Executivo deverá disponibilizar documentação técnica mínima para orientar a sociedade civil, órgãos de controle, imprensa e demais interessados quanto ao acesso e uso das informações.\n§ 3º A disponibilização dos dados em formato aberto não substitui a obrigação de publicação em linguagem acessível e de fácil compreensão, prevista no art.\n4º desta Lei.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 06 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.684, de 6 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05680",
+   "short": "Lei 5680/2026",
+   "title": "Lei nº 5.680, de 31 de março de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3889",
+   "first_law": "lei-2026-05680",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-01",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3889/5680.pdf",
+     "sha256": "d77d237f9a541718fcfe7617cf387ae1d58501b0b323be9bf4e4c479c146e067",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.680, DE 31 DE MARÇO DE 2026.\nDispõe sobre a instalação de Ecopontos em Foz do Iguaçu, e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica autorizado o Programa de Ecopontos no Município de Foz do Iguaçu, com o objetivo de disponibilizar à população locais adequados para o descarte seletivo e ambientalmente correto de resíduos sólidos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Os ecopontos de que trata esta Lei poderão ser instalados em áreas públicas de fácil acesso à população, determinados pelo Poder Executivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 31 de março de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Johnys Freitas Secretário Municipal de Meio Ambiente 7ff14950-c749-4831-a301-76c64695f1e3 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 01/04/2026 às 08:00:10, JOHNYS FREITAS - SECRETÁRIO MUNICIPAL DE MEIO AMBIENTE - 01/04/2026 às 08:12:24 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 01/04/2026 às 08:35:37 Documento Código: 7ff14950-c749-4831-a301-76c64695f1e3 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=7ff14950-c749-4831-a301-76c64695f1e3 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.680/2026 Assunto: DISPÕE SOBRE A INSTALAÇÃO DE ECOPONTOS EM FOZ DO IGUAÇU, E DÁ OUTRAS PROVIDÊNCIAS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=7ff14950-c749-4831-a301-76c64695f1e3 Hash do Documento Código para verificação:\n7ff14950-c749-4831-a301-76c64695f1e3 7187DB518E4E1245B5BF75033D89B9AC05363AE9585F5E0436EC55DE4D7B09D2 Anexos PL 186-2025 - BENI RODRIGUES.pdf - 17cf2684-e28d-4d4e-b0dd-a19704074670 5680 - INSTALAÇÃO DE ECOPONTOS EM FOZ DO IGUAÇU - PL 105-2025 - ANICE GAZZAOUI.pdf - 2a919dbb-2c89-4646-a447-8950517c8ff2 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 01/04/2026 8:00:10 - OK Tipo: Assinatura Digital JOHNYS FREITAS (Signatário) - CPF: ***63189920** em 01/04/2026 8:12:24 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 01/04/2026 8:35:37 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 06/04/2026 é(são) :\nPublicado no Diário Oficial Edição: 5443 - Data: 01/04/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.680, de 31 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05675",
+   "short": "Lei 5675/2026",
+   "title": "Lei nº 5.675, de 24 de março de 2026",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3731",
+   "first_law": "lei-2026-05675",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-27",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2026/3731/5675.pdf",
+     "sha256": "65f1d6f55a3baadb389f63898d33d79262ce1074849b9663d7e4ad72a5d631ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.675, DE 24 DE MARÇO DE 2026.\nDeclara as atividades do Programa Educacional de Resistência às Drogas e à Violência - PROERD - como Patrimônio Imaterial do Município.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam declaradas as atividades do Programa Educacional de Resistência às Drogas e à Violência - PROERD - como Patrimônio Imaterial do Município.\nParágrafo único. A declaração de que trata esta Lei tem por objetivo preservar, fortalecer, promover e incentivar a difusão das atividades do PROERD.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Caberá ao órgão responsável pela política municipal do Patrimônio Cultural do Município a adoção dos atos necessários ao cumprimento desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 24 de março de 2026.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Patrícia Liliana Iunovich Diretora Presidente da Fundação Cultural de Foz do Iguaçu Silvana Garcia André Secretária Municipal da Educação 2a9d27dd-6a3b-49b3-9f5a-32e62ba4da40 Autenticado com senha por Patricia Liliana Iunovich - DIRETORA PRESIDENTE DA FUNDAÇÃO CULTURAL DE FOZ DO IGUAÇU - 27/03/2026 às 08:09:25 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 26/03/2026 às 15:21:35, SILVANA GARCIA ANDRE - SECRETARIA MUNICIPAL DE EDUCAÇÃO - 27/03/2026 às 09:10:22 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 27/03/2026 às 09:36:04 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.675/2026 Assunto: DECLARA AS ATIVIDADES DO PROGRAMA EDUCACIONAL DE RESISTÊNCIA ÀS DROGAS E À VIOLÊNCIA - PROERD - COMO PATRIMÔNIO IMATERIAL DO MUNICÍPIO.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=2a9d27dd-6a3b-49b3-9f5a-32e62ba4da40 Hash do Documento Código para verificação:\n2a9d27dd-6a3b-49b3-9f5a-32e62ba4da40 EB3F8E5CEA1428D0CF5838C647B2AFBC70793489F4664407E9949ABAD1791A05 Anexos PL 143-2025 - CABO CASSOL.pdf - ee6d7035-edd3-4a6a-b848-f6091eb1a3fe MANIFESTAÇÃO PGM - MEMORANDO INTERNO- Nº 19234-2026.pdf - a9195596-f410-48fc-8035-00ff3c5b9367 MANIFESTAÇÃO SMED - MEMORANDO INTERNO- Nº 20032-2026.pdf - 724f7093-6f5b-4e21-877e-1a77bcc27b7d MANIFESTAÇÃO FUNDAÇÃO CULTURAL - OFÍCIO- Nº 124-2026.pdf - 6f42ae8f-3339-48c4-9009-9027d7961231 5675 - DECLARA ATIVIDADES DO PROERD COMO PATRIMÔNIO IMATERIAL DO MUNICÍPIO - PL 143-2025 - CABO CASSOL.pdf - 63f7552c-dbb7-4d13-9e41-e8c646f054c0 LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 26/03/2026 15:21:35 - OK Tipo: Assinatura Digital Patricia Liliana Iunovich (Signatário) - CPF: ***57085862** em 27/03/2026 8:09:25 - OK Tipo: Assinatura Eletrônica SILVANA GARCIA ANDRE (Signatário) - CPF: ***25894987** em 27/03/2026 9:10:22 - OK Tipo: Assinatura Digital JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 27/03/2026 9:36:04 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 30/03/2026 é(são) :\nPublicado no Diário Oficial Edição: 5440 - Data: 27/03/2026 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.675, de 24 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
