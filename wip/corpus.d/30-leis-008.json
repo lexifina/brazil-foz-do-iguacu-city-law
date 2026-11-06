@@ -1,0 +1,1949 @@
+{
+ "country": {
+  "code": "BR-PR-FOZ-DO-IGUACU",
+  "name": "Foz do Iguaçu",
+  "slug": "brazil-foz-do-iguacu-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Foz do Iguaçu (SAPL)",
+   "email": "sapl@fozdoiguacu.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Foz do Iguaçu, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fozdoiguacu.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Foz do Iguaçu, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Foz do Iguaçu, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fozdoiguacu.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "32 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-05449": {
+   "label": "Lei nº 5.449, de 8 de julho de 2024",
+   "title": "Institui a Carteira de Identificação da Pessoa com Fibromialgia - CIPFIBRO no âmbito do Município de Foz do Iguaçu.",
+   "kind": "law",
+   "enacted": "2024-07-08",
+   "published": "2024-07-09",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1758",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05448": {
+   "label": "Lei nº 5.448, de 5 de julho de 2024",
+   "title": "Institui o \"Festival Trinacional de Ciência, Inovação e Tecnologias\" e o \"Prêmio InovaFoz Startups\" no âmbito do Município de Foz do Iguaçu, e fixa outras providências.",
+   "kind": "law",
+   "enacted": "2024-07-05",
+   "published": "2024-07-08",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1757",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05446": {
+   "label": "Lei nº 5.446, de 4 de julho de 2024",
+   "title": "Acresce dispositivo na Lei nº 5.182, de 17 de outubro de 2022, que Institui o Auxílio-Alimentação aos servidores públicos da Administração Direta, Autárquica e Fundacional do Município de Foz do Iguaçu. Mensagem nº 50/2024",
+   "kind": "law",
+   "enacted": "2024-07-04",
+   "published": "2024-07-04",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1787",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05444": {
+   "label": "Lei nº 5.444, de 4 de julho de 2024",
+   "title": "Altera a Lei nº 5.159, de 21 de setembro de 2022, que \"Dispõe sobre os requisitos de investidura e atribuições dos cargos de provimento em comissão e das funções gratificadas da Câmara Municipal de Foz do Iguaçu\".",
+   "kind": "law",
+   "enacted": "2024-07-04",
+   "published": "2024-07-04",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1766",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05441": {
+   "label": "Lei nº 5.441, de 3 de julho de 2024",
+   "title": "Institui e inclui no Calendário Oficial de Eventos do Município o \"Dia Municipal do Surdo\".",
+   "kind": "law",
+   "enacted": "2024-07-03",
+   "published": "2024-07-04",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1765",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05440": {
+   "label": "Lei nº 5.440, de 3 de julho de 2024",
+   "title": "Inclui no Calendário Oficial de Eventos do Município o \"Dia Municipal da Língua Brasileira de Sinais (LIBRAS)\".",
+   "kind": "law",
+   "enacted": "2024-07-03",
+   "published": "2024-07-04",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1764",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05439": {
+   "label": "Lei nº 5.439, de 2 de julho de 2024",
+   "title": "Inclui no Calendário Oficial de Eventos do Município o Dia do Beach Tennis.",
+   "kind": "law",
+   "enacted": "2024-07-02",
+   "published": "2024-07-04",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1759",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05437": {
+   "label": "Lei nº 5.437, de 28 de junho de 2024",
+   "title": "Altera a denominação da Rua 01, no Loteamento Gleba Guarani, para Rua Pitanga.",
+   "kind": "law",
+   "enacted": "2024-06-28",
+   "published": "2024-07-01",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1768",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05436": {
+   "label": "Lei nº 5.436, de 28 de junho de 2024",
+   "title": "Revoga a Lei nº 5.353, de 21 de dezembro de 2023, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Cessão de Uso de imóvel de propriedade do Município de Foz do Iguaçu à Secretaria de Estado da Segurança Pública - Polícia Civil do Paraná - Divisão Policial do Interior - 6ª Subdivisão Policial de Foz do Iguaçu e o Decreto nº 32.136, de 21 de dezembro de 2023.",
+   "kind": "law",
+   "enacted": "2024-06-28",
+   "published": "2024-07-01",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1763",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00430": {
+   "label": "Lei Complementar nº 430, de 28 de junho de 2024",
+   "title": "Institui o Programa de Recuperação Fiscal de Foz do Iguaçu - REFIS 2024, na forma que específica.",
+   "kind": "law",
+   "enacted": "2024-06-28",
+   "published": "2024-06-28",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1749",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05434": {
+   "label": "Lei nº 5.434, de 27 de junho de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a doar imóvel à União Federal, representada pela Superintendência do Patrimônio da União.",
+   "kind": "law",
+   "enacted": "2024-06-27",
+   "published": "2024-06-28",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1769",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05430": {
+   "label": "Lei nº 5.430, de 18 de junho de 2024",
+   "title": "Declara de Utilidade Pública a Associação de Pais, Mestres e Funcionários - APMF - do Centro Municipal de Educação Infantil Professora Vanderli Bertacchini Moreira. Mensagem nº 072/2023.",
+   "kind": "law",
+   "enacted": "2024-06-18",
+   "published": "2024-06-21",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1726",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05428": {
+   "label": "Lei nº 5.428, de 11 de junho de 2024",
+   "title": "Dispõe sobre a proibição da redução de velocidade na internet para consumidores inadimplentes no âmbito do Município de Foz do Iguaçu.",
+   "kind": "law",
+   "enacted": "2024-06-11",
+   "published": "2024-06-12",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1715",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05427": {
+   "label": "Lei nº 5.427, de 7 de junho de 2024",
+   "title": "Dispõe sobre o atendimento prioritário aos portadores de doenças raras e estabelece diretrizes para a promoção da educação para as doenças raras e genéticas no âmbito do Município de Foz do Iguaçu e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-06-07",
+   "published": "2024-06-12",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1714",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05426": {
+   "label": "Lei nº 5.426, de 3 de junho de 2024",
+   "title": "Institui e inclui no Calendário Oficial de Eventos do Município o \"Janeiro Branco\" - Lei Dr. José Elias Aiex Neto.",
+   "kind": "law",
+   "enacted": "2024-06-03",
+   "published": "2024-06-04",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1707",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05425": {
+   "label": "Lei nº 5.425, de 3 de junho de 2024",
+   "title": "Institui a Política Municipal de Fomento e Incentivo à Economia Criativa, suas definições, princípios norteadores e objetivos.",
+   "kind": "law",
+   "enacted": "2024-06-03",
+   "published": "2024-06-04",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1706",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05424": {
+   "label": "Lei nº 5.424, de 3 de junho de 2024",
+   "title": "Altera a denominação da Rua 4, localizada no Loteamento Amauri Rainho, Bairro Polo Centro, passando a ser denominada Rua do Escolar.",
+   "kind": "law",
+   "enacted": "2024-06-03",
+   "published": "2024-06-12",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1711",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05423": {
+   "label": "Lei nº 5.423, de 3 de junho de 2024",
+   "title": "Institui no âmbito do Município de Foz do Iguaçu, o Protocolo \"Não é Não\", destinado a garantir a proteção e o atendimento das mulheres vítimas de violência e institui o Selo Mulheres Seguras, destinado à promoção do combate à violência e ao assédio sexual, nos termos em que especifica. Mensagem nº 31/2024",
+   "kind": "law",
+   "enacted": "2024-06-03",
+   "published": "2024-06-04",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1705",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05422": {
+   "label": "Lei nº 5.422, de 27 de maio de 2024",
+   "title": "Institui o Prêmio Destaque Profissionais do Turismo.",
+   "kind": "law",
+   "enacted": "2024-05-27",
+   "published": "2024-05-27",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1704",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05419": {
+   "label": "Lei nº 5.419, de 27 de maio de 2024",
+   "title": "Autoriza o Poder Executivo, em caráter emergencial e extraordinário, a doar recursos financeiros, em moeda corrente, ao Município de Eldorado do Sul, Estado do Rio Grande do Sul, em razão do estado de calamidade pública. Mensagem nº 034/2024",
+   "kind": "law",
+   "enacted": "2024-05-27",
+   "published": "2024-05-27",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1701",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05417": {
+   "label": "Lei nº 5.417, de 23 de maio de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a doar imóvel, ao Governo do Estado do Paraná, com o objetivo de edificação de uma unidade escolar para atendimento da demanda educacional do Município, e dá outras providências. Mensagem nº 32/2024",
+   "kind": "law",
+   "enacted": "2024-05-23",
+   "published": "2024-05-24",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1696",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05416": {
+   "label": "Lei nº 5.416, de 23 de maio de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a conceder reposição salarial nos vencimentos e proventos dos servidores públicos municipais. Mensagem nº 037/2024",
+   "kind": "law",
+   "enacted": "2024-05-23",
+   "published": "2024-05-23",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1695",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05415": {
+   "label": "Lei nº 5.415, de 22 de maio de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a proceder a transferência administrativa, à Fundação Cultural de Foz do Iguaçu, de imóvel de propriedade do Município, situado no Quadro Urbano - Praça Getúlio Vargas. Mensagem nº 084/2023",
+   "kind": "law",
+   "enacted": "2024-05-22",
+   "published": "2024-05-23",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1693",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05414": {
+   "label": "Lei nº 5.414, de 22 de maio de 2024",
+   "title": "Institui o Conselho Municipal de Comércio Exterior e Logística de Foz do Iguaçu - COMCEL. Mensagem nº 27/2023",
+   "kind": "law",
+   "enacted": "2024-05-22",
+   "published": "2024-05-23",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1694",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05411": {
+   "label": "Lei nº 5.411, de 16 de maio de 2024",
+   "title": "Revoga as Leis nºs 3.990, de 18 de junho de 2012, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Permissão de Uso de Imóvel de propriedade do Município de Foz do Iguaçu à Associação Internacional Vida Animal e 4.936, de 3 de dezembro de 2020, que Altera a Lei nº 3.990, de 18 de junho de 2012, e os Decretos nºs 21.389, de 18 de junho de 2012 e 28.789, de 3 de dezembro de 2020. Mensagem nº 075/2023",
+   "kind": "law",
+   "enacted": "2024-05-16",
+   "published": "2024-05-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1700",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05410": {
+   "label": "Lei nº 5.410, de 16 de maio de 2024",
+   "title": "Institui a Lei Dr. José Mauro Pinto de Souza e inclui no Calendário Oficial do Município de Foz do Iguaçu a Semana de Saúde Bucal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-05-16",
+   "published": "2024-05-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1699",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05409": {
+   "label": "Lei nº 5.409, de 16 de maio de 2024",
+   "title": "Revoga as Leis nº 3.171, de 10 de fevereiro de 2006; 3.673, de 15 de março de 2010; 3.677, 22 de março de 2010; 3.821, de 14 de junho de 2011; 3.854, de 25 de julho de 2011; 4.013, de 22 de agosto de 2012. Mensagem nº 065/2023",
+   "kind": "law",
+   "enacted": "2024-05-16",
+   "published": "2024-05-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1698",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05407": {
+   "label": "Lei nº 5.407, de 10 de maio de 2024",
+   "title": "Dispõe sobre a publicidade nos atos da Junta Administrativa de Recursos de Infrações - JARI.",
+   "kind": "law",
+   "enacted": "2024-05-10",
+   "published": "2024-05-13",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1687",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00428": {
+   "label": "Lei Complementar nº 428, de 10 de maio de 2024",
+   "title": "Altera a Lei Complementar nº 7, de 18 de novembro de 1991, que \"Dispõe sobre a utilização dos logradouros públicos no município de Foz do Iguaçu, o bem-estar, a ordem, os costumes e a segurança pública, estabelece normas de proteção e conservação do meio ambiente, observadas as normas federais e estaduais relativas à matéria, e revoga a Lei nº 1780/80\".",
+   "kind": "law",
+   "enacted": "2024-05-10",
+   "published": "2024-05-13",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1686",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05406": {
+   "label": "Lei nº 5.406, de 9 de maio de 2024",
+   "title": "Dispõe sobre a reestruturação do Fundo Municipal de Esporte e Lazer de Foz do Iguaçu - FUMEL/FI.",
+   "kind": "law",
+   "enacted": "2024-05-09",
+   "published": "2024-05-09",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1684",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05405": {
+   "label": "Lei nº 5.405, de 2 de maio de 2024",
+   "title": "SUBSTITUTIVO AO PROJETO DE LEI Nº 62/2023 Dispõe sobre o Turismo Comunitário e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-05-02",
+   "published": "2024-05-03",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1683",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05404": {
+   "label": "Lei nº 5.404, de 30 de abril de 2024",
+   "title": "Institui e inclui no Calendário Oficial de Eventos do Município a \"Semana Municipal do Trânsito\".",
+   "kind": "law",
+   "enacted": "2024-04-30",
+   "published": "2024-05-02",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1682",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-05449",
+   "short": "Lei 5449/2024",
+   "title": "Lei nº 5.449, de 8 de julho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1758",
+   "first_law": "lei-2024-05449",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-09",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1758/5449.pdf",
+     "sha256": "bb5e074ff1a515e82fbf75de4573cff648f9640aedd73c54410845bdc79b3fb5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.449, DE 8 DE JULHO DE 2024.\nInstitui a Carteira de Identificação da Pessoa com Fibromialgia CIPFIBRO no âmbito do Município de Foz do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituída, no âmbito do Município, a Carteira de Identificação da Pessoa com Fibromialgia CIPFIBRO, destinada a identificar a pessoa diagnosticada com fibromialgia, de modo a facilitar, enquanto pessoa titular de direitos especiais, o atendimento preferencial em órgãos da Administração Pública Direta e Indireta, bem como nas instituições de caráter privado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A CIPFIBRO será expedida mediante requerimento à Secretaria Municipal de Saúde, acompanhado de relatório médico, com indicação do código da Classificação Estatística Internacional de Doenças e Problemas Relacionados à Saúde CID, e deverá conter, no mínimo, as seguintes informações:\nI - nome completo;\nII - data de nascimento;\nIII - número da carteira de identidade civil;\nIV - número de inscrição no Cadastro de Pessoas Físicas CPF;\nV - fotografia no formato 3cm (três centímetros) por 4cm (quatro centímetros); e\nVI - assinatura ou impressão digital do identificado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o As pessoas com fibromialgia terão atendimento preferencial e prioritário nos estabelecimentos públicos e privados do Município de Foz do Iguaçu.\nParágrafo único. Entende-se por estabelecimentos privados:\nI - supermercados;\nII - bancos;\nIII - farmácias;\nIV - bares e restaurantes;\nV - hotéis;\nVI - lojas em geral;\nVII - cinemas;\nEste documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código a72827c9-c3b7-4dd0-a4f0-2169d3ee7a9a.\nID.: 1/2 .../Lei no 5.449 fl. 02\nVIII - teatros, clubes e casa de espetáculos;\nIX - centros comerciais e empresariais;\nX - similares.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Os estabelecimentos públicos e privados do Município de Foz do Iguaçu ficam obrigados a inserirem nas placas de atendimento preferencial e prioritário o símbolo mundial da conscientização da fibromialgia.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o A CIPFIBRO terá validade de 5 (cinco) anos, devendo ser mantidos atualizados os dados cadastrais do identificado, e deverá ser revalidada com o mesmo número, de modo a permitir a contagem das pessoas com fibromialgia.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 8 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.449, de 8 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05448",
+   "short": "Lei 5448/2024",
+   "title": "Lei nº 5.448, de 5 de julho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1757",
+   "first_law": "lei-2024-05448",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-08",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1757/5448.pdf",
+     "sha256": "fbd9a5731c21a28da3b355456856920be28b506e7659c5baad8b387674a3e297",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.448, DE 5 DE JULHO DE 2024.\nFestival Internacional de Ciência, no âmbito do Município de Foz do Iguaçu, e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o o âmbito do Município de Foz do Iguaçu, tendo como princípios as diretrizes estabelecidas pela Lei Complementar no 283/2017, que dispõe sobre medidas de incentivo à inovação e à pesquisa científica e tecnológica em ambiente produtivo no Município.\nParágrafo único. A organização e a realização dos eventos instituídos no art. 1o desta Lei poderá ser delegada a outros entes conforme necessidade, desde que respeitada a legislação vigente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o deverá ser realizado anualmente, com data a ser estipulada pelas diretrizes regulamentadoras a presente Lei, assim como o prêmio InovaFoz Startups, que deverá ser realizado da mesma forma anualmente no decorrer do Festival Internacional de Ciência, Inovação e Tecnologias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o inovação científica das startups que participarão do concurso assim como demais projetos científicos desenvolvidos em incubadoras, aceleradoras e universidades.\n§ 1o O prêmio terá como foco inicial 8 (oito) categorias:\nI - meio ambiente e sustentabilidade;\nII - energias renováveis;\nIII - biotecnologia;\nIV - sistemas educacionais;\nV - segurança;\nVI - mobilidade urbana;\nVII - turismo;\nVIII - saúde.\n§ 2o A premiação obedecerá aos critérios estabelecidos nos editais lançados anualmente pela organizadora do evento.\nEste documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 30e4d87d-d148-46ac-82e9-f6952e44db4d.\nID.: 1/2 .../Lei 5.448 fl. 02\n§ 3o A premiação terá que ser igualitária para todas as categorias, sem a discriminação ou vantagem específica para determinada categoria.\n§ 4o Todos os projetos devem apresentar no ato do registro de participação 3 (três) modelos financeiros para implementação ou expansão do mesmo, observando os valores destinados aos prêmios do 1o, 2o e 3o lugar de cada categoria.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 5 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.448, de 5 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05446",
+   "short": "Lei 5446/2024",
+   "title": "Lei nº 5.446, de 4 de julho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1787",
+   "first_law": "lei-2024-05446",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-04",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1787/5446.pdf",
+     "sha256": "36f6ac15915f602cb46eaf1bd1a85e89597e12bc2c7784ee8e6ecd9f586b1034",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.446, DE 4 DE JULHO DE 2024.\nAcresce dispositivo na Lei no 5.182, de 17 de outubro de 2022, que Institui o Auxílio-Alimentação aos servidores públicos da Administração Direta, Autárquica e Fundacional do Município de Foz do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica acrescido dispositivo na Lei no 5.182, de 17 outubro de 2022, que passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o [...] [...]\n§ 6o A partir da competência de junho de 2024, o auxílio-alimentação no valor de R$ 500,00 (quinhentos reais) será pago também aos ocupantes de cargos em comissão vinculados a Administração Direta, Autárquica e Fundacional do Poder Executivo\nArt. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 4 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.446, de 4 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05444",
+   "short": "Lei 5444/2024",
+   "title": "Lei nº 5.444, de 4 de julho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1766",
+   "first_law": "lei-2024-05444",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-04",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1766/5444.pdf",
+     "sha256": "58203398bfd6ea2d040b5fb0175a39f063219c49834f99ba9ebec80872d89af6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.444, DE 4 DE JULHO DE 2024.\nAltera a Lei no 5.159, de 21 de setembro de investidura e atribuições dos cargos de provimento em comissão e das funções gratificadas da Câmara Municipal de Foz do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica revogado o inciso XII do art. 8o, ficam alterados o caput do art. 20 e do art. 21, o II do art. 20, todos da Lei no 5.159, de 21 de setembro de 2022, que passam a ter a seguinte redação:\no [...] [...]\nXII - Revogado;\n[...]\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "## Subseção X Da Diretoria de Tecnologia\nArt. 20. São atribuições do Diretor de Tecnologia:\nI - [...] [...]\nc) organizar e supervisionar os serviços de segurança e vigilância das dependências da Câmara Municipal;\nd) propor e supervisionar a implantação de novos recursos de segurança, bem como dar melhor eficiência aos já existentes;\ne) planejar, coordenar, controlar, fiscalizar e sistematizar os procedimentos, ações e serviços de segurança institucional no âmbito da Câmara Municipal de Foz do Iguaçu, bem como proceder a estudos visando a adequá-los periodicamente às novas necessidades;\nf) interagir com instituições públicas ou privadas, nacionais ou internacionais, que atuem em atividades relativas à segurança e de interesse na área de segurança institucional;\ng) participar ativamente da elaboração do Plano Diretor de Tecnologia da Informação PDTI;\nh) participar ativamente da elaboração do Plano Anual de Contratações;\ni) formular e implementar políticas de segurança da informação;\nj) controlar o funcionamento do sistema de som em Plenário e nas Comissões, fiscalizando seu uso e determinando manutenção e revisão periódicas dos equipamentos de áudio e vídeo;\nk) supervisionar, manter e propor atualizações na segurança da rede lógica de computadores e outros sistemas digitais utilizados pela Câmara Municipal;\nl) exercer outras atribuições afins.\nII - [...] [...]\ne) propor, em articulação com a Mesa Diretora e a Direção Geral, meios e formas de efetivar os fluxos internos de informação;\nf) propor e supervisionar a execução da política de informatização;\ng) supervisionar a estrutura física da rede lógica de computadores, solicitando e providenciando os reparos e melhorias que se fizerem necessários;\nh) gerenciar os recursos de informática e zelar pela garantia da manutenção e do bom funcionamento dos equipamentos e sistemas de informática;\ni) efetuar o planejamento e a gestão de capacidade dos elementos de infraestrutura necessários ao funcionamento dos serviços e soluções de Tecnologia da Informação e Comunicação TIC;\nj) analisar alternativas, propor melhorias em contratos de serviços inerentes à atribuição desta Diretoria;\nk) administrar a disponibilização de acesso e publicação de sistemas, aplicativos, softwares e demais serviços inerentes à tecnologia da informação;\nl) gerenciar a manutenção e prover sustentação da infraestrutura computacional (Datacenter), local ou em nuvem, assegurando melhor performance e disponibilidade;\nm) realizar o planejamento de melhorias na infraestrutura computacional (Datacenter), áreas de armazenamento e processamento;\nn) exercer outras atribuições afins.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Constitui requisito mínimo para a nomeação ao cargo de Diretor de Tecnologia a comprovação de conclusão de curso superior na área de (NR)\nArt. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 4 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.444, de 4 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05441",
+   "short": "Lei 5441/2024",
+   "title": "Lei nº 5.441, de 3 de julho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1765",
+   "first_law": "lei-2024-05441",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-04",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1765/5441.pdf",
+     "sha256": "953b409e62cbb0df38dabaaf292f3e14e610101610a6958322f72c3495fd9a5b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.441, DE 3 DE JULHO DE 2024.\nInstitui e inclui no Calendário Oficial de Eventos do A Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 3 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.441, de 3 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05440",
+   "short": "Lei 5440/2024",
+   "title": "Lei nº 5.440, de 3 de julho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1764",
+   "first_law": "lei-2024-05440",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-04",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1764/5440.pdf",
+     "sha256": "05fe40652a54fe5a3b5d6765a953d8f64114c83e90d25baae7aea160eebedcfe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.440, DE 3 DE JULHO DE 2024.\nInclui no Calendário Oficial de Eventos do A Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o 24 de abril.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 3 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.440, de 3 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05439",
+   "short": "Lei 5439/2024",
+   "title": "Lei nº 5.439, de 2 de julho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1759",
+   "first_law": "lei-2024-05439",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-04",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1759/5439.pdf",
+     "sha256": "1a1bcc1140802c09af0ac478e8b0fc4f2644c1ebc9e3e683b1e9a27fd2927751",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.439, DE 2 DE JULHO DE 2024.\nInclui no Calendário Oficial de Eventos do Município o Dia do Beach Tennis.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído e incluído no Calendário Oficial de Eventos do Município o Dia do Beach Tennis, a ser comemorado anualmente no dia 24 de março.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 2 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.439, de 2 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05437",
+   "short": "Lei 5437/2024",
+   "title": "Lei nº 5.437, de 28 de junho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1768",
+   "first_law": "lei-2024-05437",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-01",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1768/5437.pdf",
+     "sha256": "eed75c88631619b0866f83cb20e82c604d85fa040e4db68cfb22ef69b2fdc00a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.437, DE 28 DE JUNHO DE 2024.\nAltera a denominação da Rua 01, no Loteamento Gleba Guarani, para Rua Pitanga.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica alterada a denominação da Rua 01, no Loteamento Gleba Guarani, que passa a denominar-se Rua Pitanga.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 28 de junho de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Edson Luiz Pagnussat Secretário Municipal da Administração Andrey Bachixta Dias Secretário Municipal de Planejamento e Captação de Recursos Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 69509596-c081-4199-8e93-01bef16660f3.\nID.: 1/1 Assinado digitalmente por EDSON LUIZ PAGNUSSAT CPF: (04139947918) Data: 28/06/2024 09:50 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 28/06/2024 12:45 Assinado digitalmente por ANDREY BACHIXTA DIAS:05401760957 CPF: (05401760957) Data: 28/06/2024 03:48 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.437/2024 Assunto: ALTERA A DENOMINAÇÃO DA RUA 01, NO LOTEAMENTO GLEBA GUARANI, PARA RUA PITANGA.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=69509596-c081-4199-8e93-01bef16660f3 Hash do Documento Código para verificação:\n69509596-c081-4199-8e93-01bef16660f3 9006090A1212826203C8F6E99A1709CF08416E159BFA6B16089320D4F6DE3E0E Anexos 5437 - ALTERA DENOMINAÇÃO DE RUA UM PARA RUA PITANGA - MENSAGEM 030-2024..docx - 8ad8fc42-ea03-4150-8d3a-b73b60417d82 5437 - ALTERA DENOMINAÇÃO DE RUA UM PARA RUA PITANGA - MENSAGEM 030-2024.pdf - 1a43c4c8-3441-4a29-8fb5-4c2a29bd4e72 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 28/06/2024 12:46:04 - OK Tipo: Assinatura Digital EDSON LUIZ PAGNUSSAT (Signatário) - CPF: ***39947918** em 28/06/2024 9:50:46 - OK Tipo: Assinatura Digital ANDREY BACHIXTA DIAS (Signatário) - CPF: ***01760957** em 28/06/2024 15:49:03 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 02/07/2024 é(são) :\nPublicado no Diário Oficial Edição: 4987 - Data: 01/07/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.437, de 28 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05436",
+   "short": "Lei 5436/2024",
+   "title": "Lei nº 5.436, de 28 de junho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1763",
+   "first_law": "lei-2024-05436",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-01",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1763/5436.pdf",
+     "sha256": "8e3861c85f418d45ee970ddea3688767c6118ea706a4eb3fce6ce1dd97fd1faa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.436, DE 28 DE JUNHO DE 2024.\nRevoga a Lei no 5.353, de 21 de dezembro de 2023, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Cessão de Uso de imóvel de propriedade do Município de Foz do Iguaçu à Secretaria de Estado da Segurança Pública - Polícia Civil do Paraná - Divisão Policial do Interior - 6a Subdivisão Policial de Foz do Iguaçu e o Decreto no 32.136, de 21 de dezembro de 2023.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam revogados a Lei e o respectivo Decreto, a seguir descritos:\nI - Lei no 5.353, de 21 de dezembro de 2023, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Cessão de Uso de imóvel de propriedade do Município de Foz do Iguaçu à Secretaria de Estado da Segurança Pública - Polícia Civil do Paraná - Divisão Policial do Interior - 6a Subdivisão Policial de Foz do Iguaçu, do Lote no (10.3.07.12) 0074, situado no Jardim Eliza I, nesta cidade, com superfície de 420,00m2 (quatrocentos e vinte metros quadrados), contendo como benfeitorias uma construção em alvenaria com 154,27m2 (cento e cinquenta e quatro metros e vinte e sete decímetros quadrados), objeto da Matrícula no 10.222, do 2o Ofício do Cartório de Registro de Imóveis, de propriedade do Município de Foz do Iguaçu, de acordo com a Planta e Memorial Descritivo, devidamente arquivados;\nII - Decreto no 32.136, de 21 de dezembro de 2023, que Outorga Cessão de Uso de imóvel de propriedade do Município de Foz do Iguaçu à Secretaria de Estado da Segurança Pública - Polícia Civil do Paraná - Divisão Policial do Interior - 6a Subdivisão Policial de Foz do Iguaçu.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 28 de junho de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Edson Luiz Pagnussat Secretário Municipal da Administração Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 79642d33-680a-4502-a736-5dca9eb2a0b8.\nID.: 1/1 Assinado digitalmente por EDSON LUIZ PAGNUSSAT CPF: (04139947918) Data: 28/06/2024 09:51 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 28/06/2024 01:45 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.436/2024 Assunto: REVOGA A LEI Nº 5.353, DE 21 DE DEZEMBRO DE 2023, QUE AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A OUTORGAR CESSÃO DE USO DE IMÓVEL DE PROPRIEDADE DO MUNICÍPIO DE FOZ DO IGUAÇU À SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA - POLÍCIA CIVIL DO PARANÁ - DIVISÃO POLICIAL DO INTERIOR - 6ª SUBDIVISÃO POLICIAL DE FOZ DO IGUAÇU E O DECRETO Nº 32.136, DE 21 DE DEZEMBRO DE 2023.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=79642d33-680a-4502-a736-5dca9eb2a0b8 Hash do Documento Código para verificação:\n79642d33-680a-4502-a736-5dca9eb2a0b8 76F0CA7E4F030E20E492C9F7816AF3E95F4A85AEBCC77CF0C6CC3A12C2EACF62 Anexos 5436 - REVOGA LEI 5353 - CESSÃO DE USO SESP - MENSAGEM 024-2024..docx - 69b5960f-25ba-45d3-ae08-f8d959797a18 5436 - REVOGA LEI 5353 - CESSÃO DE USO SESP - MENSAGEM 024-2024.pdf - 2babb13e-8417-4138-a91e-f42e5d071f85 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 28/06/2024 13:45:52 - OK Tipo: Assinatura Digital EDSON LUIZ PAGNUSSAT (Signatário) - CPF: ***39947918** em 28/06/2024 9:51:25 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 02/07/2024 é(são) :\nPublicado no Diário Oficial Edição: 4987 - Data: 01/07/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.436, de 28 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00430",
+   "short": "LC 430/2024",
+   "title": "Lei Complementar nº 430, de 28 de junho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1749",
+   "first_law": "lc-2024-00430",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-28",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1749/430.pdf",
+     "sha256": "4ae7cae55fa5b4ff5a4e360655b2bacada311d002014286dfa29f6f0552739a7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR No 430, DE 28 DE JUNHO DE 2024.\nInstitui o Programa de Recuperação Fiscal de Foz do Iguaçu - REFIS 2024, na forma que específica.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído o Programa de Recuperação Fiscal de Foz do Iguaçu - REFIS 2024, com a finalidade de promover a regularização de créditos tributários e créditos não tributários das pessoas físicas e jurídicas.\nParágrafo único. O contribuinte que possuir débitos tributários ou não tributários, vencidos até 31 de dezembro de 2023, inscritos em dívida ativa, protestados ou não, ajuizados ou não, com exigibilidade suspensa ou não, poderão realizar o pagamento à vista ou parcelado, conforme definido no art. 2o desta Lei Complementar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o As pessoas físicas e jurídicas que aderirem ao Programa de Recuperação Fiscal até o dia 31 de outubro para parcelamento e até dia 20 de dezembro de 2024 para pagamento a vista, gozarão dos seguintes descontos nas multas de mora, juros de mora e multa de dívida ativa, incidentes sobre os créditos, seja para pagamento à vista ou parcelado, nos termos a seguir:\nI - pagamento à vista: 100% (cem por cento) para pagamento até o dia 20 de dezembro de 2024.\nII - pagamento parcelado:\na) até 6 (seis) parcelas com desconto de 100% (cem por cento), para parcelamentos formalizados até o dia 30 de junho de 2024;\nb) até 5 (cinco) parcelas com desconto de 100% (cem por cento), para parcelamentos formalizados até o dia 31 de julho de 2024;\nc) até 4 (quatro) parcelas com desconto de 100% (cem por cento), para parcelamentos formalizados até o dia 31 de agosto de 2024;\nd) até 3 (três) parcelas com desconto de 100% (cem por cento), para parcelamentos formalizados até o dia 30 de setembro de 2024;\ne) até 2 (duas) parcelas com desconto de 100% (cem por cento), para parcelamentos formalizados até o dia 31 de outubro de 2024.\n§ 1o O programa de incentivo fiscal para pagamento da dívida ativa municipal, não alcança débitos relativos ao Imposto sobre a Transmissão de Propriedade Inter Vivos - ITBI - nem honorários advocatícios e custas e/ou taxas inerentes ao protesto.\n§ 2o Para a concessão do beneficio previsto no inciso II deste artigo, fica excepcionalmente dispensado da aplicação do disposto no art. 166 da Lei Complementar no 82, de 24 de dezembro de 2003, relativo ao reparcelamento dos créditos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O disposto nesta Lei Complementar não autoriza a restituição ou compensação de importâncias já pagas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o A opção para pagamento à vista dos créditos tributários, se dará com a emissão do Documento de Arrecadação Municipal - DAM - junto ao Portal do Município na Internet, para pagamento até a data prevista no art. 2o desta Lei Complementar.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o A opção para pagamento parcelado dos créditos tributários, se dará com a formalização do Termo de Acordo de Parcelamento - TAP - disponível junto ao Portal do Município na Internet, observadas as condições previstas no art. 2o desta Lei Complementar.\n§ 1o O crédito tributário será consolidado na data do pedido do parcelamento, com todos os acréscimos legais vencidos previstos na legislação vigente na data dos respectivos fatos geradores da obrigação.\n§ 2o Poderão ser incluídos na consolidação os valores espontaneamente denunciados pelo contribuinte ao fisco, decorrentes de infrações relacionadas a fatos geradores ocorridos até 31 de dezembro de 2023.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o O pedido de parcelamento importa confissão irrevogável e irretratável dos débitos e expressa renúncia a qualquer defesa, recurso administrativo ou ação judicial, bem como desistência dos já interpostos, relativamente aos débitos incluídos no pedido por opção do contribuinte.\nParágrafo único. A falta de pagamento da primeira parcela, o inadimplemento de 3 (três) parcelas consecutivas ou alternadas, ou das últimas duas parcelas, implicará na rescisão imediata do parcelamento com perda de todos os benefícios, retornando o crédito tributário à sua origem para somente após serem compensados eventuais valores pagos, tornando de imediato exigível o saldo do crédito, incluindo juros, multas e correção monetária e cobrança judicial.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "Art. 7o Os créditos tributários parcelados nos termos desta Lei Complementar e os honorários advocatícios decorrentes de execução fiscal independem da apresentação de garantias, ficando mantidas quaisquer garantias já formalizadas no processo executivo e estarão sujeitos à:\nI - 1% (um por cento) de juros simples ao mês a partir do mês subsequente ao da formalização do TAP;\nII - 1% (um por cento) de juros simples ao mês ou fração, sobre o valor da parcela paga em atraso, sem prejuízo do disposto no inciso I deste artigo;\nIII - 2% (dois por cento) de multa de mora ao mês ou fração, sobre o valor da parcela, quando não quitada no vencimento.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8o",
+       "kind": "article",
+       "text": "Art. 8o O valor de cada parcela do crédito tributário não poderá ser inferior a 1 (uma) Unidade Fiscal de Foz do Iguaçu - UFFI, devendo o pagamento da primeira parcela ser efetivado até o dia 10 do mês subsequente a adesão ao parcelamento e o pagamento das demais parcelas no dia 10 dos meses subsequentes.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9o",
+       "kind": "article",
+       "text": "Art. 9o Os contribuintes optantes do Simples Nacional que possuem dívidas relativas ao Imposto Sobre Serviços de Qualquer Natureza - ISSQN, transferidas ao Município através do Convênio com a Procuradoria da Fazenda Nacional, poderão efetuar o pagamento e/ou parcelamento dos créditos com redução sobre as multas de Dívida Ativa e Multa de Mora, exceto para a SELIC que promove a correção do tributo, nos mesmos percentuais e datas previstas no art.\n2o desta Lei Complementar.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Os créditos tributários objeto de parcelamento anterior, poderão ser agraciados pelo benefício fiscal instituído por esta Lei Complementar, mediante a rescisão do Termo de Acordo de Parcelamento - TAP, que deverá ser formalmente solicitado pelo interessado.\nParágrafo único. O beneficio previsto no caput deste artigo também se aplica aos parcelamentos de créditos tributários, cuja dívida objeto da execução fiscal seja as parcelas do parcelamento, somente quanto aos acréscimos de juros e multa de mora devidos a partir do vencimento das referidas parcelas.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Nos casos em que houver necessidade de análise específica ou ainda, nos casos que envolvam rescisões de Termos de Acordo de Parcelamento, cujos procedimentos demandarem tempo de atendimento maior que o previsto, os requerimentos de pagamento à vista ou parcelamento com o benefício desta Lei Complementar, poderão ser protocolizados no Protocolo Geral do Município, disponível no Portal do Município na internet, até o dia do respectivo vencimento de cada benefício previsto nos incisos I e II do art. 2o desta Lei Complementar.\n§ 1o Os requerimentos de que trata o caput ficam condicionados à análise e autorização formal pelos atendentes da Divisão de Atendimento ao Contribuinte da Secretaria Municipal da Fazenda.\n§ 2o Ficam garantidos os benefícios previstos no art. 2o desta Lei Complementar, desde que observado o prazo do protocolo determinado no caput, até a resolução do pedido formulado no processo administrativo.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. No caso de parcelamento, a emissão de certidão positiva com efeito de negativa de débitos fica condicionada ao pagamento da primeira parcela, bem como ao adimplemento regular do parcelamento, na forma pactuada.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A certidão negativa somente será emitida após a quitação integral dos débitos parcelados no REFIS 2024.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Os valores decorrentes de custas judiciais e honorários advocatícios, bem como de custas e taxas de protesto, correrão à conta do contribuinte e deverão ser quitados junto ao Poder Judiciário e ao Cartório de Protestos de Títulos.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. A emissão da DAM, bem como a formalização do parcelamento com os benefícios previstos serão realizados no sítio eletrônico do Município - https://www5.pmfi.pr.gov.br/servicos/.\n.../Lei Complementar no 430- fl. 04\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Esta Lei Complementar entra em vigor na data da sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 28 de junho de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Edson Luiz Pagnussat Secretário Municipal da Administração Salete Aparecida de Oliveira Horst Responsável pela Secretaria Municipal da Fazenda Assinado digitalmente por EDSON LUIZ PAGNUSSAT CPF: (04139947918) Data: 28/06/2024 09:47 Assinado digitalmente por SALETE APARECIDA DE OLIVEIRA HORST:72398302920 CPF: (72398302920) Data: 28/06/2024 09:53 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 28/06/2024 10:29 PROTOCOLO DE ASSINATURA(S) Tipo: LEI COMPLEMENTAR Número: 430/2024 Assunto: INSTITUI O PROGRAMA DE RECUPERAÇÃO FISCAL DE FOZ DO IGUAÇU - REFIS 2024, NA FORMA QUE ESPECÍFICA.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=2e60f74f-03de-4b87-943c-8c030dadde82 Hash do Documento Código para verificação:\n2e60f74f-03de-4b87-943c-8c030dadde82 E474BB01BAB19D9A7D07F91DAF3546A91F19D17D13DD37C43C66DA123923DCAF Anexos 430 - SUBSTITUTIVO - REFIS 2024 - MENSAGEM 045-2024..docx - 88675982-9cab-425e-9040-2745f0d5e786 430 - SUBSTITUTIVO - REFIS 2024 - MENSAGEM 045-2024.pdf - f3cb00c9-e065-424d-855d-a7c0c4e15fb4 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 28/06/2024 10:30:02 - OK Tipo: Assinatura Digital EDSON LUIZ PAGNUSSAT (Signatário) - CPF: ***39947918** em 28/06/2024 9:47:35 - OK Tipo: Assinatura Digital SALETE APARECIDA DE OLIVEIRA HORST (Signatário) - CPF: ***98302920** em 28/06/2024 9:53:46 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 28/06/2024 é(são) :\nPublicado no Diário Oficial Edição: 4984 - Data: 28/06/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 430, de 28 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05434",
+   "short": "Lei 5434/2024",
+   "title": "Lei nº 5.434, de 27 de junho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1769",
+   "first_law": "lei-2024-05434",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-28",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1769/5434.pdf",
+     "sha256": "115e903b434fdbf9667a9e38a3c1d7bfba1a398ad97dd72726a017c610311f75",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.434, DE 27 DE JUNHO DE 2024.\nAutoriza o Chefe do Poder Executivo Municipal a doar imóvel à União Federal, representada pela Superintendência do Patrimônio da União.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o Chefe do Poder Executivo Municipal autorizado a proceder a doação onerosa à União Federal, representada pela Superintendência do Patrimônio da União, do Lote no (10.1.23.25) 0644, com superfície de 1.099,64m2 (mil e noventa e nove metros e sessenta e quatro decímetros quadrados), situado no imóvel denominado Sherloski, de propriedade do Município de Foz do Iguaçu, objeto da Matrícula no 59.551, do 2o Ofício do Cartório de Registro de Imóveis desta Comarca.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A doação de que trata o art. 1o desta Lei, será feita mediante a condição de que a área doada seja utilizada exclusivamente para fins de regularização da edificação do Fórum Eleitoral de Foz do Iguaçu.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O imóvel objeto da presente Lei, reverterá ao domínio do Município, por anulação pura e simples do documento de doação, caso o Fórum Eleitoral de Foz do Iguaçu, venha a realizar em qualquer época atividades estranhas a qual foi destinado o imóvel.\nParágrafo único. O imóvel objeto desta Lei também reverterá ao Município, por anulação pura e simples do documento de doação, caso a União Federal representada pela Superintendência do Patrimônio da União, não proceda à escrituração, conforme prevê o art. 13, da Lei Municipal no 1.289, de 24 de setembro de 1986, alterada pela Lei no 4.270, de 1o de setembro de 2014.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Fica revogada a Lei no 4.305, de 18 de dezembro de 2014.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data da publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 27 de junho de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Edson Luiz Pagnussat Secretário Municipal da Administração Andrey Bachixta Dias Secretário Municipal de Planejamento e Captação de Recursos Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 84d12d6e-4199-4e95-970b-096ba98d7823.\nID.: 1/1 Assinado digitalmente por ANDREY BACHIXTA DIAS:05401760957 CPF: (05401760957) Data: 27/06/2024 01:42 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 27/06/2024 03:42 Assinado digitalmente por EDSON LUIZ PAGNUSSAT CPF: (04139947918) Data: 28/06/2024 09:49 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.434/2024 Assunto: AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A DOAR IMÓVEL À UNIÃO FEDERAL, REPRESENTADA PELA SUPERINTENDÊNCIA DO PATRIMÔNIO DA UNIÃO.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=84d12d6e-4199-4e95-970b-096ba98d7823 Hash do Documento Código para verificação:\n84d12d6e-4199-4e95-970b-096ba98d7823 5DA41129A589BA7D1E7A05B42BDAA773FD95AF8C0811DF61E0BBBC0484320EA7 Anexos 5434 - DOAÇÃO IMÓVEL - TRE - PROCESSO 32590-2024 - MENSAGEM 043-2024..docx - d5756b4a-5a2e-4831-9361-cee3532084e1 5434 - DOAÇÃO IMÓVEL - TRE - PROCESSO 32590-2024 - MENSAGEM 043-2024.pdf - 24c6b41a-99fc-4f3f-904d-f6afb65dabb6 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 27/06/2024 15:42:29 - OK Tipo: Assinatura Digital EDSON LUIZ PAGNUSSAT (Signatário) - CPF: ***39947918** em 28/06/2024 9:49:20 - OK Tipo: Assinatura Digital ANDREY BACHIXTA DIAS (Signatário) - CPF: ***01760957** em 27/06/2024 13:42:14 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 01/07/2024 é(são) :\nPublicado no Diário Oficial Edição: 4985 - Data: 28/06/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.434, de 27 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05430",
+   "short": "Lei 5430/2024",
+   "title": "Lei nº 5.430, de 18 de junho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1726",
+   "first_law": "lei-2024-05430",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-21",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1726/5430.pdf",
+     "sha256": "5be3d3d9b3a309e6b7d9db83aedaec05e253a5b1a84c9cb16a1dba2fab48d705",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.430, DE 18 DE JUNHO DE 2024.\nDeclara de Utilidade Pública a Associação de Pais, Mestres e Funcionários - APMF - do Centro Municipal de Educação Infantil Professora Vanderli Bertacchini Moreira.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a Associação de Pais, Mestres e Funcionários - APMF - do Centro Municipal de Educação Infantil Professora Vanderli Bertacchini Moreira.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o desta Lei deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei revogando os efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 18 de junho de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Edson Luiz Pagnussat Secretário Municipal da Administração Maria Justina da Silva Responsável pela Secretaria Municipal da Educação Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 9756f462-566f-4de3-bc91-1d059de1f423.\nID.: 1/1 Assinado digitalmente por EDSON LUIZ PAGNUSSAT CPF: (04139947918) Data: 19/06/2024 03:21 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/06/2024 06:57 Assinado digitalmente por MARIA JUSTINA DA SILVA:75697742991 CPF: (75697742991) Data: 20/06/2024 10:39 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.430/2024 Assunto: DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE PAIS, MESTRES E FUNCIONÁRIOS - APMF - DO CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL PROFESSORA VANDERLI BERTACCHINI MOREIRA.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=9756f462-566f-4de3-bc91-1d059de1f423 Hash do Documento Código para verificação:\n9756f462-566f-4de3-bc91-1d059de1f423 359549FFCE04F53682EF25ADB6296969D850EF7CCD261F5AF54256E6671FC104 Anexos 5430 - UTILIDADE PUBLICA APMF PROFESSORA VANDERLI BERTACCHINI MOREIRA - MENSAGEM 072-2023.doc - dbba2722-9873-475a-bc2d-b936aa05aa3d 5430 - UTILIDADE PUBLICA APMF PROFESSORA VANDERLI BERTACCHINI MOREIRA - MENSAGEM 072-2023.pdf - 21a0a910-87f4-44bc-b446-c7563f3243f4 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 20/06/2024 6:58:03 - OK Tipo: Assinatura Digital EDSON LUIZ PAGNUSSAT (Signatário) - CPF: ***39947918** em 19/06/2024 15:21:15 - OK Tipo: Assinatura Digital Maria Justina da Silva (Signatário) - CPF: ***97742991** em 20/06/2024 22:39:39 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/06/2024 é(são) :\nPublicado no Diário Oficial Edição: 4979 - Data: 21/06/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.430, de 18 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05428",
+   "short": "Lei 5428/2024",
+   "title": "Lei nº 5.428, de 11 de junho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1715",
+   "first_law": "lei-2024-05428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-12",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1715/5428.pdf",
+     "sha256": "b9197e9edca49afed01175152aa1ce75cba88ab5708b81f2a0ba0e5bd2dd3c6e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.428, DE 11 DE JUNHO DE 2024.\nDispõe sobre a proibição da redução de velocidade na internet para consumidores inadimplentes no âmbito do Município de Foz do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, o Prefeito Municipal, nos termos do § 1º do artigo 49 da Lei Orgânica do Município sancionou, e eu, Primeiro Vice-Presidente, nos termos do § 8º do mesmo artigo, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibido aos provedores de internet no âmbito do Município de Foz do Iguaçu reduzir a velocidade da conexão de internet dos consumidores inadimplentes, nos casos em que haja incidência de juros e/ou multa pelo atraso no pagamento.\n§ 1º Fica permitido, aos provedores de internet mencionados no caput, reduzir a velocidade da internet nos casos de inadimplência, quando não houver incidência de juros e/ou multa pelo atraso no pagamento.\n§ 2º O consumidor inadimplente que tiver a velocidade da internet reduzida conforme estabelecido no § 1º, terá desconto proporcional a sua redução na fatura do mês em questão.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As empresas provedoras de internet que descumprirem esta Lei estarão sujeitas a multas, que serão aplicadas da seguinte forma:\nI - primeira infração: multa no valor de 2 (duas) UFFIs - Unidades Fiscais de Foz do Iguaçu/mês por consumidor;\nII - reincidência: multa no valor de 4 (quatro) UFFIs - Unidades Fiscais de Foz do Iguaçu/mês por consumidor.\nParágrafo único. As multas previstas neste artigo serão aplicadas pelo órgão competente do Município responsável pela Coordenadoria de Proteção e Defesa do Consumidor - Procon de Foz do Iguaçu.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Primeiro Vice-Presidente da Câmara Municipal de Foz do Iguaçu, 11 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.428, de 11 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05427",
+   "short": "Lei 5427/2024",
+   "title": "Lei nº 5.427, de 7 de junho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1714",
+   "first_law": "lei-2024-05427",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-12",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1714/5427.pdf",
+     "sha256": "8a27907f97e30608ecdb2c1f7e8af41b1b2cb8aa27b311d386a44cc5e5b8f536",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.427, DE 7 DE JUNHO DE 2024.\nDispõe sobre o atendimento prioritário aos portadores de doenças raras e estabelece diretrizes para a promoção da educação para as doenças raras e genéticas no âmbito do Município de Foz do Iguaçu e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, o Prefeito Municipal, nos termos do § 1º do artigo 49 da Lei Orgânica do Município sancionou, e eu, Presidente, nos termos do\n§ 8º do mesmo artigo, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As pessoas portadoras de doenças raras no âmbito do Município de Foz do Iguaçu terão para si estendidos os direitos elencados na legislação vigente que dispõe sobre o atendimento prioritário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica assegurada a prioridade no agendamento de consultas psicológicas, psiquiátricas e de qualquer especialidade, bem como a realização de exames às pessoas portadoras de doenças raras no âmbito do Município de Foz do Iguaçu.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para os efeitos desta Lei, considera-se portador de doença rara o indivíduo assim diagnosticado por laudo médico.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Na adoção de medidas para a promoção da educação para as doenças raras e genéticas serão observadas as seguintes diretrizes:\nI - combate ao preconceito e promoção da cidadania e da inclusão social das pessoas com doenças raras e genéticas;\nII - estímulo à realização de estudos, análises e discussões sobre questões relativas a doenças raras e genéticas;\nIII - divulgação de informações, estudos e experiências nas áreas da saúde, educação e cidadania relacionadas com o assunto, visando à qualificação e ao planejamento de ações de combate ao preconceito e defesa da cidadania da população com doenças raras e genéticas;\nIV - articulação entre as ações e os serviços voltados para as pessoas com doenças raras e genéticas, com vistas a garantir-lhes o desenvolvimento integral e a inclusão social;\nV - integração entre os órgãos e as entidades relacionados com o tema, visando à qualificação dos profissionais que lidam com pessoas com doenças raras e genéticas e orientação dos familiares;\nVI - controle social da execução das ações e dos projetos relacionados com o tema.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica instituído o último dia do mês de março como o Dia Municipal de Atenção às Doenças Raras.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica instituída a Semana Municipal de Atenção às Doenças Raras, a ser realizada, anualmente, na última semana do mês de março.\n§ 1º A Semana instituída por esta Lei tem por finalidade proporcionar a reflexão e a conscientização sobre o tema, ampliando o nível de informação, divulgação, superação de preconceitos e atuação afirmativa do Município e da sociedade civil sobre esta problemática.\n§ 2º A Semana Municipal de Apoio às Pessoas com Doenças Raras servirá como um espaço para tornar público e potencializar os estudos que já existem sobre estas doenças, auxiliando em seu diagnóstico e tratamento.\n§ 3º A Semana Municipal de Apoio às Pessoas com Doenças Raras servirá, igualmente, para estimular a capacitação de profissionais, em nível de excelência na área, e aprofundar o conhecimento do cenário atualizado de doenças raras no Município de Foz do Iguaçu.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 7 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.427, de 7 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05426",
+   "short": "Lei 5426/2024",
+   "title": "Lei nº 5.426, de 3 de junho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1707",
+   "first_law": "lei-2024-05426",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-04",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1707/5426.pdf",
+     "sha256": "8bb59d0424aa3bdc5ece194b7400ef33e79d8bb38986ea1fbdd078031ae22fd7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.426, DE 3 DE JUNHO DE 2024.\nInstitui e inclui no Calendário Oficial de Eventos do Município o \"Janeiro Branco\" - Lei Dr. José Elias Aiex Neto.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica incluído no Calendário Oficial de Eventos do Município o \"Janeiro Branco\", celebrado anualmente no mês de janeiro, dedicado à realização de ações que promovam e estimulem os cuidados e a conscientização da saúde mental e emocional no Município de Foz do Iguaçu.\nParágrafo único. As atividades de que trata esta Lei poderão ser realizadas durante todo o ano, sendo intensificadas no mês de janeiro, como forma de fomentar a campanha \"Janeiro Branco\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A campanha \"Janeiro Branco\" tem por objetivos:\nI - investir em qualidade de vida das pessoas;\nII - esclarecer a sociedade sobre a importância da saúde mental e emocional;\nIII - combater o crescimento de transtornos de ansiedade, transtornos depressivos, suicídios e uso de álcool e outras drogas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o As atividades da campanha \"Janeiro Branco\" serão realizadas mediante organização e participação voluntária de profissionais da saúde, comunicadores, artistas e de outros interessados, englobando:\nI - divulgação da importância da reflexão sobre a saúde mental e a saúde emocional de cada cidadão, sobre sua qualidade de vida e sobre a qualidade emocional das suas relações, estimulando a discussão a respeito da saúde mental;\nII - promover discussões, palestras, debates e iniciativas, convocando toda a sociedade a exercitar a cidadania em prol das questões relativas à saúde mental;\nIII - incluir nos eventos, ações e atividades que forem realizadas no decorrer do mês da campanha, informações e mensagens de conscientização e prevenção ao adoecimento psíquico, para que o indivíduo possa identificar possíveis sofrimentos emocionais e/ou psíquicos e buscar o devido tratamento o mais breve possível;\nIV - incentivo a ações que destaquem o uso simbólico da cor branca, para referenciar a campanha.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o O Poder Executivo poderá estabelecer parcerias com instituições públicas e privadas, visando ampliar e fortalecer as ações da campanha \"Janeiro Branco\".\nEste documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código ae01ae86-5f4a-4986-846a-79aa63032dda.\nID.: 1/2 .../Lei no 5.426 - fl. 02\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 3 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.426, de 3 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05425",
+   "short": "Lei 5425/2024",
+   "title": "Lei nº 5.425, de 3 de junho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1706",
+   "first_law": "lei-2024-05425",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-04",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1706/5425.pdf",
+     "sha256": "62f0a5ba572b18c0239016731ecc62237e8f110fa6f41d98a1b35d8312510189",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.425, DE 3 DE JUNHO DE 2024.\nInstitui a Política Municipal de Fomento e Incentivo à Economia Criativa, suas definições, princípios norteadores e objetivos.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Esta Lei institui a Política Municipal de Incentivo à Economia Criativa, suas definições, princípios norteadores e objetivos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para efeitos desta Lei, consideram-se economia criativa os ciclos de produção, individual ou coletiva, de distribuição, circulação, consumo e fruição de bens e serviços oriundos dos setores cujas atividades produtivas visem exclusivamente à criação de produtos, bens ou serviços de valor intelectual, social artístico e cultural.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Consideram-se setores de empreendimento da economia criativa os seguintes ramos:\nI - setor tecnológico: desenvolvimento de softwares, aplicativos, jogos eletrônicos e animação;\nII - setor do audiovisual, incluindo rádio e televisão, cinema e vídeo, publicações e mídias impressas e digitais;\nIII - setor das artes visuais, incluindo pintura, escultura, fotografia, artes digitais, instalações, entre outras manifestações;\nIV - setor das artes de espetáculo: música, teatro, dança, circo, ópera, musicais, entre outras manifestações;\nV - setor das criações funcionais, tais como artesanato, cultura digital, design, moda, gastronomia e arquitetura;\nVI - setor da literatura, incluindo livro, leitura, escrita, literatura, contação de histórias;\nVII - infraestrutura cultural, patrimônio material e imaterial cultural histórico e artístico, arquivos e demais acervos;\nVIII - setor das expressões culturais: culturas populares, tradicionais, regionais, culturas indígenas, culturas afro-brasileiras;\nIX - outras formas de linguagem e de expressão cultural e artística.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o São princípios norteadores da Política Municipal de Incentivo à Economia Criativa:\nI - inovação criativa;\nII - desenvolvimento sustentável;\nIII - sustentabilidade socioeconômica e socioambiental;\nIV - melhoria da gestão de resíduos;\nV - diversidade cultural;\nVI - inclusão social.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o O Poder Executivo, na forma a ser estabelecida em decreto regulamentador, deve promover a Política Municipal de Incentivo à Economia Criativa mediante a adoção das seguintes ações:\nI - criação e adequação de marco legal para a economia criativa;\nII - institucionalização da economia criativa;\nIII - fomento aos empreendimentos criativos;\nIV - produção de informação, conhecimento e ampla divulgação sobre a economia criativa;\nV - formação de profissionais, técnicos, artistas, produtores, empreendedores criativos e demais profissionais incluídos na cadeia produtiva de cada setor da economia criativa.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o São instrumentos da Política Municipal de Incentivo à Economia Criativa:\nI - o crédito para produção e comercialização;\nII - a pesquisa e o desenvolvimento tecnológico;\nIII - a assistência técnica;\nIV - a capacitação gerencial e a formação de mão de obra qualificada;\nV - o associativismo, o cooperativismo, os arranjos produtivos locais e os sistemas produtivos e as redes de economia criativa;\nVI - as certificações de origem social e regional e de qualidade dos produtos;\nVII - as informações de mercado;\nVIII - os fóruns, as câmaras e os conselhos setoriais, públicos e privados.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "Art. 7o Na formulação e execução da Política de que trata esta Lei, o Poder Público deve:\nI - incentivar parcerias com entidades públicas do setor criativo e dos consumidores;\nII - considerar as reivindicações e sugestões do setor criativo e dos consumidores e realizar a cada 3 anos uma conferência municipal da economia criativa, envolvendo todos os setores da sociedade envolvidos com o tema;\nIII - apoiar o comércio interno dos produtos da economia criativa e da economia circular;\nIV - estimular investimentos produtivos direcionados ao atendimento das demandas do mercado criativo e que valorizem a extensão do ciclo de vida dos produtos;\nV - fomentar a pesquisa e o desenvolvimento de tecnologias de produção que visem à elevação da qualidade e ecoeficiência dos produtos e serviços;\nVI - incentivar e apoiar a organização dos empreendedores vinculados à economia criativa e à economia circular;\nVII - ofertar linhas de crédito e de financiamento para produção e comercialização em condições adequadas de taxas de juros e prazos de pagamento;\nVIII - fomentar programas de apoio a exportações de produtos e serviços, no país e no exterior;\nIX - fomentar a promoção, difusão e intercâmbio da economia criativa, apoiando pessoas físicas ou jurídicas, com ou sem fins lucrativos, para receber recursos para a difusão e participação em eventos estratégicos de interesse do sistema da economia criativa do Município.\nParágrafo único. Têm prioridade de acesso ao crédito e financiamento de que trata o art.\n7o, VII, os empreendedores criativos:\nI - de micro, pequeno e médio porte;\nII - capacitados para a produção e comercialização de produtos e serviços criativos;\nIII - organizados em associações, cooperativas, arranjos produtivos locais e sistemas produtivos e redes de economia criativa;\nIV - detentores de certificações de qualidade, de origem, de produção ou, ainda, por meio de selos sociais ou de comércio justo.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8o",
+       "kind": "article",
+       "text": "Art. 8o O Poder Executivo, na forma a ser estabelecida em decreto regulamentador, pode celebrar parcerias com organizações sociais, a fim de planejar e desenvolver as atividades relacionadas ao disposto nesta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9o",
+       "kind": "article",
+       "text": "Art. 9o Esta Lei define o mínimo de especificações e funcionalidades da Política, de forma que o Poder Executivo deve regulamentar a presente Lei e estabelecer os critérios para sua implementação e cumprimento.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 3 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.425, de 3 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05424",
+   "short": "Lei 5424/2024",
+   "title": "Lei nº 5.424, de 3 de junho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1711",
+   "first_law": "lei-2024-05424",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-12",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1711/5424.pdf",
+     "sha256": "bddbe86f21418a6c0adba2128ce5d3027eef7593ff07c1798f8b600460fdcb1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.424, DE 3 DE JUNHO DE 2024.\nAltera a denominação da Rua 4, localizada no Loteamento Amauri Rainho, Bairro Polo Centro, passando a ser denominada Rua do Escolar.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica alterada a denominação da Rua 4, localizada no Loteamento Amauri Rainho, Bairro Polo Centro, passando a ser denominada Rua do Escolar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 3 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.424, de 3 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05423",
+   "short": "Lei 5423/2024",
+   "title": "Lei nº 5.423, de 3 de junho de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1705",
+   "first_law": "lei-2024-05423",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-04",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1705/5423.pdf",
+     "sha256": "f53ae3e56463c58b256b4cb95c7df3bfd0e4745df9db23c1102ae2a8264f4a7e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.423, DE 3 DE JUNHO DE 2024.\nInstitui no âmbito do Município de Foz do Iguaçu, o Protocolo \"Não é Não\", destinado a garantir a proteção e o atendimento das mulheres vítimas de violência e institui o Selo Mulheres Seguras, destinado à promoção do combate à violência e ao assédio sexual, nos termos em que especifica.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído no âmbito do Município de Foz do Iguaçu, o Protocolo \"Não é Não\", destinado a garantir a proteção e o atendimento às mulheres vítimas de violência e assédio sexual em bares, restaurantes, discotecas, estabelecimentos noturnos e empresas promotoras de eventos festivos e esportivos, tais como bailes, espetáculos, shows, ou qualquer outro estabelecimento com venda e consumo de bebidas alcoólicas, com grande circulação de pessoas.\n§ 1o Para fins desta Lei, violência sexual e assédio, assim como as diretrizes de atendimento das vítimas, são as condutas previstas pela legislação federal.\n§ 2o O disposto nesta Lei não se aplica a cultos nem a outros eventos de natureza religiosa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O Protocolo \"Não é Não\" é constituído por práticas de segurança para as mulheres, especialmente na prevenção aos crimes contra a dignidade sexual e crime de perseguição, previstos em Lei, e tem como prioridade o melhor atendimento à vítima, com a finalidade de preservar sua dignidade, saúde e integridade física e psicológica, garantindo à mulher vítima de violência ou assédio sexual, as seguintes condutas:\nI - respeito ao relato da vítima acerca do constrangimento ou da violência sofrida;\nII - preservação da dignidade, da honra, da intimidade e da integridade física e psicológica da vítima;\nIII - o pronto-atendimento por funcionárias e funcionários do estabelecimento para o relato da agressão, resguardo de provas ou qualquer evidência que possa servir à responsabilização do agressor;\nIV - a imediata proteção diante do agressor;\nV - o auxílio para o acionamento dos órgãos de segurança pública competentes;\nVI - o atendimento sem preconceito; e\nVII - o encaminhamento para atendimento por estabelecimento de saúde ou segurança pública, quando for o caso.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Os estabelecimentos referidos no caput do art. 1o desta Lei que adotarem o Protocolo \"Não é Não\", observarão os seguintes procedimentos:\nI - manter pelo menos 4 (quatro) funcionários ou funcionárias qualificados/capacitados para agir em caso de denúncia de violência ou assédio sexual;\nII - manter serviço de filmagem interna e externa do estabelecimento ou evento, quando possível, preservando as filmagens que tenham flagrado a violência para disponibilizar aos órgãos de segurança pública competentes;\nIII - aderir ao código SignalForHelp para que as mulheres e outras pessoas possam alertar as funcionárias e os funcionários sobre a situação de violência para que possam tomar as providências necessárias sem conhecimento do agressor;\nIV - manter em locais visíveis, nas áreas principais e nos sanitários, informações sobre o Selo instituído por esta Lei, com telefones e outras informações para acesso imediato pelas vítimas;\nV - adaptar um ambiente ou espaço, quando possível, onde a denunciante possa ficar protegida e afastada do agressor, inclusive visualmente.\nVI - conduzir a denunciante a local tranquilo e procurar amigos presentes no local para que possam acompanhá-la;\nVII - preservar prova que possa contribuir para a identificação e responsabilização do agressor; e\nVIII - adotar outras medidas que julgar cabíveis para preservar a dignidade da denunciante.\n§ 1o Os procedimentos definidos neste artigo deverão ser estendidos aos profissionais e prestadores de serviços dos respectivos estabelecimentos no exercício de suas atividades laborais.\n§ 2o A qualificação/capacitação de que trata o inciso I deste artigo, será ofertada pelo Poder Público ao funcionário do estabelecimento, com carga horária de 20 (vinte) horas, com certificação pessoal e intransferível, a ser renovada anualmente.\n§ 3o Considera-se código SignalForHel de que trata o inciso III deste artigo, o gesto em 3 (três) etapas: levanta a mão com a palma voltada para fora, depois dobra o polegar e, por fim, fecha os outros dedos sobre ele.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Fica instituído o Selo Mulheres Seguras, destinado à promoção do combate à violência e ao assédio sexual.\nParágrafo único. O Selo instituído por esta Lei será concedido pelo Poder Público Municipal aos estabelecimentos, referidos no art. 1o desta Lei que adotarem o Protocolo \"Não é Não\".\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o A concessão do Selo Mulheres Seguras se dará por meio da adesão de empresas da iniciativa privada instaladas regularmente no Município de Foz do Iguaçu, incluindo as empresas concessionárias ou contratadas do Poder Público Municipal, que adotarem o Protocolo \"Não é Não\".\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o O Selo Mulheres Seguras poderá ser empregado pelas empresas agraciadas em campanhas publicitárias, materiais promocionais ou de divulgação, tais como sacolas e embalagens.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "Art. 7o O descumprimento do disposto nesta Lei acarretará ao responsável infrator as sanções administrativas previstas no art. 56 da Lei Federal no 8.078, de 11 de setembro de 1990 - Código de Defesa do Consumidor -, quando compatíveis, sem prejuízo das de natureza civil, penal e das definidas em normas específicas.\n§ 1o As sanções administrativas mencionadas no caput deste artigo serão aplicadas pela Ação Integrada de Fiscalização Urbana - AIFU, após regular processo administrativo no qual se assegure a ampla defesa.\n§ 2o Os recursos originários das sanções dispostas nesta Lei serão alocados ao Fundo Municipal de Políticas Públicas da Mulher - FMPPM.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8o",
+       "kind": "article",
+       "text": "Art. 8o As disposições desta Lei se aplicam de igual forma, a todas as pessoas que se identificarem como mulher.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9o",
+       "kind": "article",
+       "text": "Art. 9o Esta Lei poderá ser regulamentada, no que couber.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 3 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.423, de 3 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05422",
+   "short": "Lei 5422/2024",
+   "title": "Lei nº 5.422, de 27 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1704",
+   "first_law": "lei-2024-05422",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-27",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1704/5422.pdf",
+     "sha256": "976b733aef6623c2f8491ff3822fddbd9f777f521c6f84bb3bf1ee0f413007b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.422, DE 27 MAIO DE 2024.\nInstitui o Prêmio Destaque Profissionais do Turismo.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Institui o Prêmio Destaque Profissionais do Turismo a ser outorgado anualmente pela Câmara Municipal aos profissionais que atuam no Município de Foz do Iguaçu.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O Prêmio Destaque Profissionais do Turismo tem como objetivo homenagear profissionais na área do Turismo que se destacarem no decorrer do ano, no desenvolvimento de suas práticas profissionais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Anualmente, durante o mês de maio, os homenageados serão indicados pelos Vereadores, sendo que cada Vereador escolherá apenas 1 (um) homenageado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o A homenagem e entrega do prêmio acontecerá em Sessão Solene da Câmara Municipal de Foz do Iguaçu, preferencialmente no dia 8 de maio, data em que é comemorado o Dia Nacional do Turismo.\nParágrafo único. Não sendo possível a realização de Sessão Solene descrita no caput deste artigo, em razão de feriado ou recesso, ponto facultativo ou fim de semana, realizar-se-á no dia útil posterior.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Cada vereador(a) deverá apresentar sua indicação, devidamente justificada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o O homenageado receberá um certificado de honra ao mérito da Câmara Municipal de Foz do Iguaçu.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "Art. 7o As despesas decorrentes da realização do Prêmio Destaque Profissionais do Turismo correrão por conta de dotação orçamentária da Câmara Municipal de Foz do Iguaçu.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8o",
+       "kind": "article",
+       "text": "Art. 8o Esta Lei entrará em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 27 de maio de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Eliane Dávilla Sávio Secretária Municipal da Administração Nilton Aparecido Bobato Secretário Municipal da Transparência e Governança Andre Roberto Alliana Secretário Municipal de Turismo e Projetos Estratégicos Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 1d90a0f1-125f-4f8d-9c85-3310af27de0f.\nID.: 1/1 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 27/05/2024 12:25 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 27/05/2024 12:36 Assinado digitalmente por ELIANE DAVILLA SAVIO CPF: (78410193949) Data: 27/05/2024 01:17 Assinado digitalmente por ANDRE ROBERTO ALLIANA:88590461904 CPF: (88590461904) Data: 27/05/2024 01:31 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.422/2024 Assunto: INSTITUI O PRÊMIO DESTAQUE PROFISSIONAIS DO TURISMO.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=1d90a0f1-125f-4f8d-9c85-3310af27de0f Hash do Documento Código para verificação:\n1d90a0f1-125f-4f8d-9c85-3310af27de0f A7996FE24E4924ABE33E9A4BC82FAA1956D3D7AEF04CD18670FFFA76C5268F19 Anexos PL 129-2023 - ANICE GAZZAOUI.pdf - f93cb6c1-a26e-4ea0-b798-185a2a88f941 5422- INSTITUI O PRÊMIO DESTAQUE PROFISSIONAIS DO TURISMO - PL 129-2023 - VEREADORA ANICE GAZZAOUI.doc - 5f771d1c-b662-45d4-b4a3-8b53336215e5 5422- INSTITUI O PRÊMIO DESTAQUE PROFISSIONAIS DO TURISMO - PL 129-2023 - VEREADORA ANICE GAZZAOUI.pdf - 2704af50-5437-4d77-b581-559337c73aed Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 27/05/2024 12:37:01 - OK Tipo: Assinatura Digital ELIANE DAVILLA SAVIO (Signatário) - CPF: ***10193949** em 27/05/2024 13:17:59 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 27/05/2024 12:25:22 - OK Tipo: Assinatura Digital ANDRE ROBERTO ALLIANA (Signatário) - CPF: ***90461904** em 27/05/2024 13:31:11 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 28/05/2024 é(são) :\nPublicado no Diário Oficial Edição: 4962 - Data: 27/05/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.422, de 27 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05419",
+   "short": "Lei 5419/2024",
+   "title": "Lei nº 5.419, de 27 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1701",
+   "first_law": "lei-2024-05419",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-27",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1701/5419.pdf",
+     "sha256": "758903d4f0c58580c22c46eb43740a0667b6b5ac1ca6581c72eb2c4d8d200017",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.419, DE 27 DE MAIO DE 2024.\nAutoriza o Poder Executivo, em caráter emergencial e extraordinário, a doar recursos financeiros, em moeda corrente, ao Município de Eldorado do Sul, Estado do Rio Grande do Sul, em razão do estado de calamidade pública.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o Poder Executivo autorizado a doar, em caráter emergencial e extraordinário, recursos financeiros, em moeda corrente, no valor de R$ 1.000.000,00 (um milhão de reais) ao Município de Eldorado do Sul, Estado do Rio Grande do Sul, em razão do estado de calamidade pública, que foi atingido pelos eventos climáticos de chuvas intensas, alagamentos, granizo, inundações, enxurradas e vendavais.\n§ 1o Os recursos doados por esta Lei deverão ser aplicados em obras de infraestrutura e/ou habitação, necessários à reconstrução do Município devastado pelas chuvas.\n§ 2o Os recursos alocados serão oriundos daqueles previstos na Lei Orçamentária Anual 2024 para realização de shows musicais da FARTAL.\n§ 3o A dotação orçamentária para a execução desta Lei será estabelecida em lei específica.\n§ 4o A doação de que trata esta Lei dar-se-á mediante o compromisso do Município de Eldorado do Sul, de enviar ao Município de Foz do Iguaçu, até o final do corrente exercício, relatório da aplicação dos recursos disponibilizados.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O Poder Executivo poderá regulamentar por meio de Decreto, os procedimentos a serem observados para a efetivação da doação autorizada na forma desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 27 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.419, de 27 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05417",
+   "short": "Lei 5417/2024",
+   "title": "Lei nº 5.417, de 23 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1696",
+   "first_law": "lei-2024-05417",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-24",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1696/5417.pdf",
+     "sha256": "605c135ce6138ada1e792c596c4f13c14a1c68205b0e123d402a4e2714918ef7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.417, DE 23 DE MAIO DE 2024.\nAutoriza o Chefe do Poder Executivo Municipal a doar imóvel, ao Governo do Estado do Paraná, com o objetivo de edificação de uma unidade escolar para atendimento da demanda educacional do Município, e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o Chefe do Poder Executivo Municipal autorizado a proceder a doação onerosa ao Governo do Estado do Paraná do Lote no (10.2.51.29) 0461 - Serviços Públicos, com superfície de 8.705,53m2 (oito mil, setecentos e cinco metros e cinquenta e três decímetros quadrados), de propriedade do Município de Foz do Iguaçu, situado no Loteamento Residencial Don Miguel Osman, no Quadro Urbano desta Cidade, objeto da Matrícula no 49.750, do 2o Ofício do Cartório de Registro de Imóveis desta Comarca, de acordo com a planta e memorial descritivo, devidamente arquivados, com as dimensões e confrontações abaixo especificadas:\nRoteiro: Partindo de um ponto situado na divisa da Rua Edmundo de Barros com a Rua Laila Osman, segue no rumo 07°55'00\" SW e se mede 77,80m, confrontando-se com a Rua Laila Osman e atingindo a Rua Caieiras, onde se toma uma deflexão para o rumo 78°44'22\" NW e se mede 118,58m, onde se toma uma deflexão para a direita por linha curva com raio de 70,00m e se mede 0,74m, sempre confrontando com a Rua Caieiras e atingindo a divisa do Lote no 0501 (Bosque Natural), onde se toma uma deflexão para o rumo 07°55'00\" NE e se mede 52,57m, confrontando com o Lote no 0501 (Bosque Natural) e atingindo a divisa do Lote no 0146, onde se toma uma deflexão para o rumo 82°05'00\" SE e se mede 22,86m, confrontando-se com os Lotes nos 0146, 0156 e 0167, onde se toma uma deflexão para o rumo 07°55'00\" NE e se mede 23,89m, confrontando-se com o Lote no 0167 e atingindo a divisa da Rua Edmundo de Barros, onde se toma uma deflexão para o rumo 78°44'22\" SE e se mede 96,42m, confrontando com a Rua Edmundo de Barros e atingindo o ponto de partida esse roteiro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A presente doação fica condicionada, por parte do Governo do Estado do Paraná, a execução de edificação de uma unidade escolar para atendimento da demanda educacional do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O imóvel objeto da presente Lei, reverterá ao domínio do Município, por anulação pura e simples do documento de doação, caso o Governo do Estado do Paraná, venha a realizar em qualquer época atividades estranhas ao previsto no art. 2o desta Lei.\nParágrafo único. O imóvel objeto desta Lei também reverterá ao Município, por anulação pura e simples do documento de doação, caso o Governo do Estado do Paraná, não proceda à escrituração, conforme prevê o art. 13, da Lei Municipal no 1.289, de 24 de setembro de 1986, alterada pela Lei no 4.270, de 1o de setembro de 2014.\nEste documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 839e70df-0749-4afd-98e7-76681d90aca2.\nID.: 1/2 .../Lei no 5.417 - fl. 02\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data da sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 23 de maio de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Eliane Dávilla Sávio Secretária Municipal da Administração Nilton Aparecido Bobato Secretário Municipal da Transparência e Governança Andrey Bachixta Dias Secretário Municipal de Planejamento e Captação de Recursos Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 839e70df-0749-4afd-98e7-76681d90aca2.\nID.: 2/2 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 23/05/2024 01:04 Assinado digitalmente por ANDREY BACHIXTA DIAS:05401760957 CPF: (05401760957) Data: 23/05/2024 01:05 Assinado digitalmente por ELIANE DAVILLA SAVIO CPF: (78410193949) Data: 23/05/2024 01:37 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 24/05/2024 09:16 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.417/2024 Assunto: AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A DOAR IMÓVEL, AO GOVERNO DO ESTADO DO PARANÁ, COM O OBJETIVO DE EDIFICAÇÃO DE UMA UNIDADE ESCOLAR PARA ATENDIMENTO DA DEMANDA EDUCACIONAL DO MUNICÍPIO, E DÁ OUTRAS PROVIDÊNCIAS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=839e70df-0749-4afd-98e7-76681d90aca2 Hash do Documento Código para verificação:\n839e70df-0749-4afd-98e7-76681d90aca2 4F893360F99960786BB53358E98AC30FFA5A893B20E38262BE8DC2023E4AE821 Anexos 5417 - DOAÇÃO DE ÀREA - GOVERNO DO ESTADO - PROCESSO 18883-2024 - MENSAGEM 032-2024..docx - b557b097-d9ed-4086-a98f-e6c0e470d67d 5417 - DOAÇÃO DE ÀREA - GOVERNO DO ESTADO - PROCESSO 18883-2024 - MENSAGEM 032-2024.pdf - 79889b96-a3f4-4cdc-b93f-5b5828a897f6 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 23/05/2024 13:04:36 - OK Tipo: Assinatura Digital ELIANE DAVILLA SAVIO (Signatário) - CPF: ***10193949** em 23/05/2024 13:38:00 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 24/05/2024 9:16:50 - OK Tipo: Assinatura Digital ANDREY BACHIXTA DIAS (Signatário) - CPF: ***01760957** em 23/05/2024 13:05:39 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 27/05/2024 é(são) :\nPublicado no Diário Oficial Edição: 4960 - Data: 24/05/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.417, de 23 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05416",
+   "short": "Lei 5416/2024",
+   "title": "Lei nº 5.416, de 23 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1695",
+   "first_law": "lei-2024-05416",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-23",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1695/5416.pdf",
+     "sha256": "f157af33b8436075c5193777cff8e71bad52a8cb2e55e1f853376f0bc3428c4a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.416, DE 23 DE MAIO DE 2024.\nAutoriza o Chefe do Poder Executivo Municipal a conceder reposição salarial nos vencimentos e proventos dos servidores públicos municipais.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o Chefe do Poder Executivo Municipal autorizado a conceder reposição salarial no percentual de 3,23% (três vírgula vinte e três por cento), nas Tabelas de Vencimentos do Quadro Geral de Cargos do Plano de Carreira dos Servidores do Município, com efeitos financeiros a partir de 1o de maio de 2024, a ser implantado e pago na competência de maio/2024.\nParágrafo único. O percentual de reajuste inflacionário previsto no caput deste artigo refere-se à recomposição da perda salarial medida pelo Índice Nacional de Preços ao Consumidor - INPC/IBGE - acumulado referente ao período de maio de 2023 a abril de 2024.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O percentual de que trata o art. 1o desta Lei, aplica-se também sobre os vencimentos dos servidores ocupantes dos cargos de provimento em comissão e funções gratificadas, os servidores integrantes do Quadro em Extinção, para os funcionários regidos pela CLT, para os servidores contratados sob a égide da Lei Complementar no 331, de 5 de junho de 2020, para os professores abrangidos pela Lei no 5.213, de 8 de março de 2023, e sobre os proventos dos inativos e pensionistas amparados pelos §§ 2o e 3o do art. 27, da Lei Complementar no 107, de 19 de abril de 2006.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 23 de maio de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Eliane Dávilla Sávio Secretária Municipal da Administração Nilton Aparecido Bobato Secretário Municipal da Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 606ad7b0-a439-4ecc-bf02-ab9738a48356.\nID.: 1/1 Assinado digitalmente por ELIANE DAVILLA SAVIO CPF: (78410193949) Data: 23/05/2024 12:31 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 23/05/2024 12:36 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 23/05/2024 12:41 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.416/2024 Assunto: AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A CONCEDER REPOSIÇÃO SALARIAL NOS VENCIMENTOS E PROVENTOS DOS SERVIDORES PÚBLICOS MUNICIPAIS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=606ad7b0-a439-4ecc-bf02-ab9738a48356 Hash do Documento Código para verificação:\n606ad7b0-a439-4ecc-bf02-ab9738a48356 97977EA7174DD37C39500A4FFCD5C55D47D73F15B9FA68F1D12CB7532924A51E Anexos 5416 - REPOSIÇÃO SALARIAL-2024 - MENSAGEM 037-2024..docx - fbe2a90e-7ada-4170-9a1d-2362fd6e1c28 5416 - REPOSIÇÃO SALARIAL-2024 - MENSAGEM 037-2024.pdf - 43e9eff8-82f6-4656-a896-f4613b5e42ad Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 23/05/2024 12:36:51 - OK Tipo: Assinatura Digital ELIANE DAVILLA SAVIO (Signatário) - CPF: ***10193949** em 23/05/2024 12:31:39 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 23/05/2024 12:41:22 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 24/05/2024 é(são) :\nPublicado no Diário Oficial Edição: 4958 - Data: 23/05/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.416, de 23 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05415",
+   "short": "Lei 5415/2024",
+   "title": "Lei nº 5.415, de 22 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1693",
+   "first_law": "lei-2024-05415",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-23",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1693/5415.pdf",
+     "sha256": "82eb03d7227805188cb0e42912c5281026a81b1ffaeef6d149896156d25cdbc3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.415, DE 22 DE MAIO DE 2024.\nAutoriza o Chefe do Poder Executivo Municipal a proceder a transferência administrativa, à Fundação Cultural de Foz do Iguaçu, de imóvel de propriedade do Município, situado no Quadro Urbano - Praça Getúlio Vargas.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o Chefe do Poder Executivo Municipal autorizado a proceder a transferência administrativa, à Fundação Cultural de Foz do Iguaçu, do imóvel Lote no 0136, situado na Praça Getúlio Vargas, com área de 2.291,18 (dois mil, duzentos e noventa e um metros e dezoito decímetros quadrados), objeto da Matrícula no 101.812, do 1o Ofício do Cartório de Registro de Imóveis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A Fundação Cultural de Foz do Iguaçu utilizará o imóvel para desenvolver uma Estação Cultural na Região Central, que comporá o circuito de visitação do Patrimônio Histórico Cultural do Município.\nParágrafo único. Fica a Fundação Cultural de Foz do Iguaçu autorizada a realizar reforma e restauração do imóvel, visando a preservação do patrimônio cultural de Foz do Iguaçu.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 22 de maio de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Eliane Dávilla Sávio Secretária Municipal da Administração Nilton Aparecido Bobato Secretário Municipal da Transparência e Governança Joaquim Rodrigues da Costa Diretor Presidente da Fundação Cultural de Foz do Iguaçu Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 028d430a-f3e7-4a9f-9739-4c8a72b16d4d.\nID.: 1/1 Assinado digitalmente por ELIANE DAVILLA SAVIO CPF: (78410193949) Data: 22/05/2024 11:41 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 22/05/2024 11:42 Assinado digitalmente por JOAQUIM RODRIGUES DA COSTA:97225169904 CPF: (97225169904) Data: 22/05/2024 12:29 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 23/05/2024 08:54 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.415/2024 Assunto: AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A PROCEDER A TRANSFERÊNCIA ADMINISTRATIVA, À FUNDAÇÃO CULTURAL DE FOZ DO IGUAÇU, DE IMÓVEL DE PROPRIEDADE DO MUNICÍPIO, SITUADO NO QUADRO URBANO - PRAÇA GETÚLIO VARGAS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=028d430a-f3e7-4a9f-9739-4c8a72b16d4d Hash do Documento Código para verificação:\n028d430a-f3e7-4a9f-9739-4c8a72b16d4d CB2B0E94D21991ED0C3F565E4E362BAAFD17A44F41660FBC4B2A7CC681F417D4 Anexos 5415 - TRANSFERÊNCIA ADMINISTRATIVA IMÓVEL - FUNDAÇÃO CULTURAL - ANTIGA CÂMARA - MENSAGEM 084-2024..docx - 400ee820-7dc6-4a18-8c27-4f45b0682506 5415 - TRANSFERÊNCIA ADMINISTRATIVA IMÓVEL - FUNDAÇÃO CULTURAL - ANTIGA CÂMARA - MENSAGEM 084-2024.pdf - 33e7def1-0bca-4c11-a9ab-0f1c030353de Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 22/05/2024 11:42:29 - OK Tipo: Assinatura Digital ELIANE DAVILLA SAVIO (Signatário) - CPF: ***10193949** em 22/05/2024 11:41:38 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 23/05/2024 8:54:23 - OK Tipo: Assinatura Digital JOAQUIM RODRIGUES DA COSTA (Signatário) - CPF: ***25169904** em 22/05/2024 12:29:51 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 24/05/2024 é(são) :\nPublicado no Diário Oficial Edição: 4958 - Data: 23/05/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.415, de 22 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05414",
+   "short": "Lei 5414/2024",
+   "title": "Lei nº 5.414, de 22 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1694",
+   "first_law": "lei-2024-05414",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-23",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1694/5414.pdf",
+     "sha256": "695d9cab5da7966c09502c9d151906a93cd0fcd33d3a0d107298082b0dd5ce3e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.414, DE 22 DE MAIO DE 2024.\nInstitui o Conselho Municipal de Comércio Exterior e Logística de Foz do Iguaçu - COMCEL.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído o Conselho Municipal de Comércio Exterior e Logística de Foz do Iguaçu - COMCEL -, órgão colegiado, consultivo e deliberativo, de composição paritária especial, vinculado à Secretaria Municipal de Desenvolvimento Comercial, Industrial e Agropecuário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Compete ao COMCEL:\nI - desenvolver políticas de comércio exterior e logística e propor mudanças legislativas que incentivem a internacionalização das empresas na região, além de promover ações para que empresas que tenham interesse em operar no comércio exterior nas modalidades de importação e/ou exportação;\nII - ser o elo de comunicação com as esferas estaduais e federal, de modo a alinhar as políticas municipais no que tange o desenvolvimento da logística e comércio internacional;\nIII - auxiliar o Município e fomentar a participação da Administração Municipal em fóruns de comércio exterior, feiras internacionais e Comissões Locais de Facilitação de Comércio - COLFAC -, liderada pelo Ministério da Economia;\nIV - aumentar as atividades relacionadas à \"diplomacia internacional de comércio exterior\", atraindo investidores para a região, além de compradores internacionais para os produtos e serviços;\nV - desenvolver programas focados no desenvolvimento da qualificação profissional dos operadores locais, em parcerias com as Instituições de Ensino Técnico, Superior e os Sistemas \"S\", bem como com empresas que tenham vasta experiência e knowhow na área;\nVI - estar em comunicação com os demais Municípios da região para que os projetos de comércio exterior, logística e relações internacionais tenham coordenação e aproveitem o potencial de sinergia existente nas atividades;\nVII - assessorar e fiscalizar os projetos definidos como estratégicos;\nVIII - coordenar a centralização de assuntos para maximizar a comunicação intragovernamental, intergovernamental (regional, estadual e federal) e com as empresas que tenham interesse em se instalar no Município; e\nIX - apreciação das demandas que envolvem o comércio exterior para a busca de soluções de forma eficaz pelo correto direcionamento dos assuntos abordados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O COMCEL será composto por 16 (dezesseis) membros, representando órgãos do Poder Público e de entidades ou associações da sociedade civil, que serão nomeados por Decreto do Poder Executivo, conforme segue:\nI - 8 (oito) representantes indicados de órgãos públicos, a saber:\na) Instituto de Transporte e Trânsito de Foz do Iguaçu - FOZTRANS;\nb) Secretaria Municipal de Planejamento e Captação de Recursos;\nc) Secretaria Municipal de Desenvolvimento Comercial, Industrial e Agropecuário;\nd) Ministério da Agricultura, Pecuária e Abastecimento;\ne) Receita Federal do Brasil;\nf) Polícia Rodoviária Federal;\ng) Agência Nacional de Transportes Terrestres;\nh) Itaipu Binacional.\nII - 8 (oito) representantes indicados de entidades ou associações da sociedade civil:\na) Sindicato das Empresas de Transportes de Cargas de Foz do Iguaçu - SINDIFOZ;\nb) Associação Comercial e Industrial de Foz do Iguaçu - ACIFI;\nc) Concessionárias dos Portos Secos;\nd) Associação dos Despachantes Aduaneiros & Comercio Exterior do Paraná - COMEXPAR;\ne) Sindicato dos Trabalhadores em Transportes Rodoviários em Foz do Iguaçu - SITRO-FI;\nf) Associação Brasileira dos Transportadores Internacionais - ABTI;\ng) representante da Sociedade Civil;\nh) Federação das Indústrias do Paraná - FIEP.\n§ 1o Os representantes de que tratam o inciso I deste artigo, serão indicados pelos titulares dos respectivos órgãos dentre seus servidores.\n§ 2o Os representantes de que trata o inciso II deste artigo, serão indicados pelas entidades, dentre pessoas de comprovada atuação no âmbito das organizações a que pertencem.\n§ 3o A cada conselheiro titular corresponderá um suplente, que o substituirá em eventuais afastamentos, impedimentos ou nos casos previstos no Regimento Interno e que apenas nesta situação terá direito a voto.\n§ 4o A entidade que não se fizer representar a 3 (três) reuniões consecutivas ou 5 (cinco) alternadas poderá ser destituída do Conselho.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o A Diretoria, composta pelo Presidente, Vice-Presidente e Secretário, será eleita na primeira reunião do ano, com mandato de 1 (um) ano.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o As definições estruturais, ritos, rotinas e regras internas do COMCEL serão fixadas por meio de Regimento Interno, aprovado por seus membros.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 22 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.414, de 22 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05411",
+   "short": "Lei 5411/2024",
+   "title": "Lei nº 5.411, de 16 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1700",
+   "first_law": "lei-2024-05411",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1700/5411.pdf",
+     "sha256": "4d9ac04ffdba5f8f1aeb05ac05ccf548c7d450e13d2c2dbaefd1083dbfcabf87",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.411, DE 16 DE MAIO DE 2024.\nRevoga as Leis nos 3.990, de 18 de junho de 2012, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Permissão de Uso de Imóvel de propriedade do Município de Foz do Iguaçu à Associação Internacional Vida Animal e 4.936, de 3 de dezembro de 2020, que Altera a Lei no 3.990, de 18 de junho de 2012, e os Decretos nos 21.389, de 18 de junho de 2012 e 28.789, de 3 de dezembro de 2020.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam revogadas as seguintes Leis e Decretos:\nI - Lei no 3.990, de 18 de junho de 2012, que \"Autoriza o Chefe do Poder Executivo Municipal a outorgar Permissão de Uso de Imóvel de propriedade do Município de Foz do Iguaçu à Associação Internacional Vida Animal\", do Lote no (11.3.33.04) 1240, do Loteamento denominado Chácaras Grafel, situado nesta Cidade, Município e Comarca, com superfície de 5.000,00m² (cinco mil metros quadrados), de propriedade do Município de Foz do Iguaçu, conforme Matrícula no 49.752, do Livro 2, do 2o Ofício do Cartório do Registro de Imóveis desta Comarca;\nII - Decreto no 21.389, de 18 de junho de 2012, que \"Outorga Permissão de Uso de Imóvel de Propriedade do Município de Foz do Iguaçu à Associação Internacional Vida Animal\";\nIII - Lei no 4.936, de 3 de dezembro de 2020, que \"Altera a Lei no 3.990, de 18 de junho de 2012, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Permissão de Uso de imóvel de propriedade do Município de Foz do Iguaçu à Associação Internacional Vida Animal\";\nIV - Decreto no 28.789, de 3 de dezembro de 2020, que \"Altera o Decreto no 21.389, de 18 de junho de 2012, que Outorga Permissão de Uso de imóvel de propriedade do Município de Foz do Iguaçu à Associação Internacional Vida Animal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 16 de maio de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Eliane Dávilla Sávio Secretária Municipal da Administração Nilton Aparecido Bobato Secretário Municipal da Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 69f9127f-30b0-4189-bc11-d86e54893587.\nID.: 1/1 Assinado digitalmente por ELIANE DAVILLA SAVIO CPF: (78410193949) Data: 16/05/2024 01:10 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 16/05/2024 01:26 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 17/05/2024 03:01 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.411/2024 Assunto: REVOGA AS LEIS NºS 3.990, DE 18 DE JUNHO DE 2012, QUE AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A OUTORGAR PERMISSÃO DE USO DE IMÓVEL DE PROPRIEDADE DO MUNICÍPIO DE FOZ DO IGUAÇU À ASSOCIAÇÃO INTERNACIONAL VIDA ANIMAL E 4.936, DE 3 DE DEZEMBRO DE 2020, QUE ALTERA A LEI Nº 3.990, DE 18 DE JUNHO DE 2012, E OS DECRETOS NºS 21.389, DE 18 DE JUNHO DE 2012 E 28.789, DE 3 DE DEZEMBRO DE 2020.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=69f9127f-30b0-4189-bc11-d86e54893587 Hash do Documento Código para verificação:\n69f9127f-30b0-4189-bc11-d86e54893587 6E9880F05008D2489503A965A8231C679870B271671EFABF5ADC3317F216E529 Anexos 5411- REVOGA LEI 3990-1990 - PERMISSÃO DE USO ASSOCIAÇÃO INTERNACIONAL VIDA ANIMAL - MENSAGEM 75-2023..docx - 5bd8778e-4a4a-4cb8-ae55-9a68695ea868 5411- REVOGA LEI 3990-1990 - PERMISSÃO DE USO ASSOCIAÇÃO INTERNACIONAL VIDA ANIMAL - MENSAGEM 75-2023.pdf - f9c57b94-fb19-4084-ac0f-2b16ec61d69d Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 16/05/2024 13:26:34 - OK Tipo: Assinatura Digital ELIANE DAVILLA SAVIO (Signatário) - CPF: ***10193949** em 16/05/2024 13:10:48 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 17/05/2024 15:01:24 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 21/05/2024 é(são) :\nPublicado no Diário Oficial Edição: 4955 - Data: 20/05/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.411, de 16 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05410",
+   "short": "Lei 5410/2024",
+   "title": "Lei nº 5.410, de 16 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1699",
+   "first_law": "lei-2024-05410",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1699/5410.pdf",
+     "sha256": "6dba8ca58b8b3dd6611c1ddc6a2d4cdde1a179cbc0fbf1f1366df5096ecf9e1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.410, DE 16 DE MAIO DE 2024.\nInstitui a Lei Dr. José Mauro Pinto de Souza e inclui no Calendário Oficial do Município de Foz do Iguaçu a Semana de Saúde Bucal e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituída no Município de Foz do Iguaçu a Lei Dr. José Mauro Pinto de Souza, com o objetivo de conscientizar as diversas instituições municipais de ensino, públicas e privadas, para que juntas possam combater a falta de informação e a doença cárie, além da doença periodontal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Fica incluída no Calendário Oficial do Município de Foz do Iguaçu a Semana da Saúde Bucal, a ser comemorada na semana do dia 25 de outubro, dia do Cirurgião-Dentista, com as seguintes estratégias a serem desenvolvidas:\nI - incentivar a realização de ações e estratégias voltadas à prevenção e promoção da saúde dos dentes e estruturas adjacentes;\nII - sensibilizar as diversas instituições municipais de ensino, públicas e privadas, para que juntas possam combater a falta de informação e a doença cárie, além da doença periodontal.\nIII - capacitar e transformar o Município de Foz do Iguaçu em referência no cenário regional, estadual e nacional como cidade promotora destas práticas e portadora de bons índices de saúde bucal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o As despesas decorrentes da aplicação desta Lei, nas ações a serem desenvolvidas nas instituições de ensino público correrão por conta de dotações próprias, consignadas no orçamento vigente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Fica revogada a Lei no 2.849, de 2 de dezembro de 2003.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 16 de maio de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Eliane Dávilla Sávio Secretária Municipal da Administração Rose Meri da Rosa Secretária Municipal da Saúde Nilton Aparecido Bobato Secretário Municipal da Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código b8fb2490-5b8e-44d0-ad8d-3e808cb3ffde.\nID.: 1/1 Assinado digitalmente por ELIANE DAVILLA SAVIO CPF: (78410193949) Data: 16/05/2024 01:11 Assinado digitalmente por ROSE MERI DA ROSA:54458005049 CPF: (54458005049) Data: 16/05/2024 01:22 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 16/05/2024 01:26 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 17/05/2024 03:02 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.410/2024 Assunto: INSTITUI A LEI DR. JOSÉ MAURO PINTO DE SOUZA E INCLUI NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE FOZ DO IGUAÇU A SEMANA DE SAÚDE BUCAL E DÁ OUTRAS PROVIDÊNCIAS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=b8fb2490-5b8e-44d0-ad8d-3e808cb3ffde Hash do Documento Código para verificação:\nb8fb2490-5b8e-44d0-ad8d-3e808cb3ffde B4964EAB18A0C45D4A0C7C277A842D6E39201C76B62746CC898256C6C7618D4F Anexos 5410 - CRIA A LEI JOSÉ MAURO PINTO DE SOUZA - DIA DO CIRURGIÃO-DENTISTA E DIA DA SAÚDE BUCAL - SUBSTITUTIVO - MENSAGEM 071-2023.doc - c900c606-b106-4f52-992b-5677cb3cce02 5410 - CRIA A LEI JOSÉ MAURO PINTO DE SOUZA - DIA DO CIRURGIÃO-DENTISTA E DIA DA SAÚDE BUCAL - SUBSTITUTIVO - MENSAGEM 071-2023.pdf - d22c3e37-fa92-4256-be7d-f72fbe40ac7a Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 16/05/2024 13:27:04 - OK Tipo: Assinatura Digital ELIANE DAVILLA SAVIO (Signatário) - CPF: ***10193949** em 16/05/2024 13:11:20 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 17/05/2024 15:02:52 - OK Tipo: Assinatura Digital ROSE MERI DA ROSA (Signatário) - CPF: ***58005049** em 16/05/2024 13:22:42 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 21/05/2024 é(são) :\nPublicado no Diário Oficial Edição: 4955 - Data: 20/05/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.410, de 16 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05409",
+   "short": "Lei 5409/2024",
+   "title": "Lei nº 5.409, de 16 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1698",
+   "first_law": "lei-2024-05409",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1698/5409.pdf",
+     "sha256": "ecc58abcd4cf12f8659d8e2171d93682b758214ac29ed785cbd1174d0e5215cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.409, DE 16 DE MAIO DE 2024.\nRevoga as Leis nos 3.171, de 10 de fevereiro de 2006; 3.673, de 15 de março de 2010;\n3.677, 22 de março de 2010; 3.821, de 14 de junho de 2011; 3.854, de 25 de julho de 2011; 4.013, de 22 de agosto de 2012.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam revogadas as seguintes Leis:\nI - Lei no 3.171, de 10 de fevereiro de 2006, que Autoriza o Município de Foz do Iguaçu a Alienar o Matadouro Municipal;\nII - Lei no 3.673, de 15 de março de 2010, que Autoriza o Chefe do Poder Executivo Municipal a alienar mediante venda, imóvel de propriedade do Município, através de procedimento licitatório, conforme especifica;\nIII - Lei no 3.677, de 22 de março de 2010, que Autoriza o Poder Executivo Municipal a alienar mediante venda, imóveis de propriedade do Município, através de procedimento licitatório, conforme especifica;\nIV - Lei no 3.821, de 14 de junho de 2011, que Autoriza o Poder Executivo Municipal a alienar mediante venda, imóvel de propriedade do Município, através de procedimento licitatório, conforme especifica;\nV - Lei no 3.854, de 25 de julho de 2011, que Autoriza o Poder Executivo Municipal a alienar mediante venda, imóvel de propriedade do Município, através de procedimento licitatório, conforme especifica;\nVI - Lei no 4.013, de 22 de agosto de 2012, que Autoriza o Poder Executivo Municipal a alienar mediante venda, imóvel de propriedade do Município, através de procedimento licitatório, conforme especifica.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 16 de maio de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Eliane Dávilla Sávio Secretária Municipal da Administração Nilton Aparecido Bobato Secretário Municipal da Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código c38967db-b64f-4bd1-9216-056bde489d8d.\nID.: 1/1 Assinado digitalmente por ELIANE DAVILLA SAVIO CPF: (78410193949) Data: 16/05/2024 01:09 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/05/2024 09:31 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 20/05/2024 11:29 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.409/2024 Assunto: REVOGA AS LEIS NºS 3.171, DE 10 DE FEVEREIRO DE 2006; 3.673, DE 15 DE MARÇO DE 2010; 3.677, 22 DE MARÇO DE 2010; 3.821, DE 14 DE JUNHO DE 2011; 3.854, DE 25 DE JULHO DE 2011; 4.013, DE 22 DE AGOSTO DE 2012.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.409, de 16 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05407",
+   "short": "Lei 5407/2024",
+   "title": "Lei nº 5.407, de 10 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1687",
+   "first_law": "lei-2024-05407",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-13",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1687/5407_-_promulgada.pdf",
+     "sha256": "63c42f60b1272ece8bd5bbe749ff856b35839b60bea73d3c33ac36b795a3c42b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.407, DE 10 DE MAIO DE 2024.\nDispõe sobre a publicidade nos atos da Junta Administrativa de Recursos de Infrações - JARI.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, o Prefeito Municipal, nos termos do § 1º do artigo 49 da Lei Orgânica do Município sancionou, e eu, Presidente, nos termos do\n§ 8º do mesmo artigo, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O órgão ou a entidade a que a Junta Administrativa de Recursos de Infrações - JARI estiver vinculada deverá dar publicidade em seu sítio eletrônico, na forma do § 3º do art. 8º da Lei Federal nº 12.527, de 18 de novembro de 2011, às seguintes informações:\nI - nome e currículo profissional dos integrantes do colegiado;\nII - datas e locais de reunião;\nIII - pautas das reuniões e suas respectivas atas; e\nIV - inteiro teor das decisões administrativas.\nParágrafo único. Na publicação das pautas, atas e do inteiro teor das decisões, deverá ser utilizada a sigla do nome dos recorrentes e de outras partes da reunião, que não sejam membros ou apoio técnico, em atendimento ao direito constitucional à intimidade, além das outras hipóteses previstas no artigo 189, da Lei Federal nº 13.105, de 16 de março de 2015 (Código de Processo Civil).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 10 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.407, de 10 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00428",
+   "short": "LC 428/2024",
+   "title": "Lei Complementar nº 428, de 10 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1686",
+   "first_law": "lc-2024-00428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-13",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1686/428.pdf",
+     "sha256": "cece66586f23897dd4a18a5bd93b7227f16d0d58175e1711be414dea78eb3c5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 428, DE 10 DE MAIO DE 2024.\nAltera a Lei Complementar nº 7, de 18 de novembro de 1991, que \"Dispõe sobre a utilização dos logradouros públicos no município de Foz do Iguaçu, o bem-estar, a ordem, os costumes e a segurança pública, estabelece normas de proteção e conservação do meio ambiente, observadas as normas federais e estaduais relativas à matéria, e revoga a Lei nº 1780/80\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, o Prefeito Municipal, nos termos do § 1º do artigo 49 da Lei Orgânica do Município sancionou, e eu, Presidente, nos termos do § 8º do mesmo artigo, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o § 5º ao artigo 87-A da Lei Complementar nº 7, de 18 de novembro de 1991, que passa a ter a seguinte redação:\n\"Art. 87-A [...] [...]\n§ 5º Nos locais que for permitida a venda de animais de estimação, os animais não poderão ficar expostos em vitrines ou em condições exploratórias que lhes causem desconforto e estresse, sob pena de configuração de crime de maus-tratos a animais.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data da sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 10 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 428, de 10 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05406",
+   "short": "Lei 5406/2024",
+   "title": "Lei nº 5.406, de 9 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1684",
+   "first_law": "lei-2024-05406",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-09",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1684/5406.pdf",
+     "sha256": "7dd11b78f295a01765c822bcc67d5e5fa21beb64b4a1d9b2cd5a0c0f429e0c3d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.406, DE 9 DE MAIO DE 2024.\nDispõe sobre a reestruturação do Fundo Municipal de Esporte e Lazer de Foz do Iguaçu - FUMEL/FI.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "## CAPÍTULO I DO FUNDO MUNICIPAL DE ESPORTE E LAZER - FUMEL/FI\nArt. 1o Fica reestruturado o Fundo Municipal de Esporte e Lazer de Foz do Iguaçu, sob a sigla FUMEL/FI, instrumento de natureza contábil e financeira, que terá como finalidade captar, apoiar e aplicar recursos destinados à promoção e gestão do esporte e lazer, subsidiando financeiramente programas, projetos, estudos, capacitação, adequação de equipamentos esportivos, sistema de informação e controle com o objetivo de fomentar a Política Municipal de Esporte e Lazer de Foz do Iguaçu, instituído por meio da Lei no 4.643, de 23 de julho de 2018, passa a vigorar nos termos desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O Fundo Municipal do Esporte e Lazer de Foz do Iguaçu, estabelecido nos termos dos arts. 71 a 74 da Lei Federal no 4.320, de 17 março de 1964, institui normas peculiares de controle, prestação e tomada de contas, conforme disposição de regulamento específico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O Fundo Municipal de Esporte e Lazer de Foz do Iguaçu estará vinculado à Secretaria Municipal de Esporte e Lazer, habilitado a receber e transferir recursos mediante inscrição como entidade matriz no Cadastro Nacional de Pessoas Jurídicas - CNPJ - do Ministério da Fazenda.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA ADMINISTRAÇÃO DO FUMEL\n## Seção I Da Gestão do FUMEL\nArt. 4o O Fundo Municipal de Esporte e Lazer será administrado pela Secretaria Municipal de Esporte e Lazer, definido como órgão gestor e executor dos recursos, ouvido o Conselho Gestor do FUMEL/FI e observadas as diretrizes fixadas pelo Conselho Municipal do Esporte e Lazer - COMEL/FI.\nParágrafo único. Compete ao Conselho Municipal para o Esporte e Lazer estabelecer as diretrizes, prioridades e programas de alocação dos recursos do Fundo por meio do Plano de Ação e Aplicação, em conformidade com a Política Municipal do Esporte e Lazer de Foz do Iguaçu.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o A administração dos recursos do Fundo caberá à Secretaria Municipal de Esporte e Lazer, por meio do Secretário Municipal de Esporte e Lazer, que será o Gestor do FUMEL/FI.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "## Seção II Do Conselho Gestor do FUMEL\nArt. 6o Fica criado o Comitê Gestor do Fundo Municipal de Esporte e Lazer, composto por 7 (sete) membros, sendo:\nI - representante legal do órgão gestor de esporte e lazer do Município;\nII - representante técnico do órgão gestor de esporte e lazer;\nIII - coordenador do FUMEL;\nIV - 1 (um) conselheiro(a) do COMEL representante Governamental;\nV - 1 (um) conselheiro(a) do COMEL representante Não Governamental;\nVI - 1 (um) conselheiro(a) do COMEL representante da Comunidade e/ou usuários;\nVII - 1 (um) representante das entidades afiliadas ao COMEL.\n§ 1o O Comitê Gestor do FUMEL/FI terá como finalidade apoiar a Secretaria Municipal de Esporte e Lazer, de que trata o art. 4o na organização e funcionamento do Fundo.\n§ 2o A presidência do Comitê Gestor do FUMEL/FI caberá ao representante legal do órgão gestor de esporte e lazer do Município.\n§ 3o O FUMEL/FI terá um Coordenador, sendo servidor efetivo regularmente nomeado pelo Prefeito Municipal por meio de ato específico, indicado pelo Secretário Municipal de Esporte e Lazer e consultado o COMEL/FI, que fará jus a gratificação por encargos especiais, nos termos do Decreto no 26.544, de 18 de julho de 2018, ou outro que vier a substituí-lo.\n§ 4o Caberá ao Presidente do Comitê Gestor do FUMEL/FI auxiliado pelo Coordenador do FUMEL/FI a convocação das reuniões.\n§ 5o Caberá ao presidente do Comitê Gestor do FUMEL/FI o voto decisivo quando ocorrer empate dos membros.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "Art. 7o São atribuições do Comitê Gestor do FUMEL/FI:\nI - promover e acompanhar a sua execução orçamentária, que compreende:\na) a ordenação de despesas do Fundo;\nb) os atos de controle e liquidação dos seus recursos;\nc) o repasse de verbas que onerem recursos do Fundo.\nII - apresentar relatório das despesas do Fundo ao Conselho Municipal de Esporte e Lazer;\nIII - apresentar ao COMEL com o apoio técnico do Coordenador do FUMEL a prestação de contas anualmente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8o",
+       "kind": "article",
+       "text": "## CAPÍTULO III DOS RECURSOS E SUAS APLICAÇÕES\n## Seção I Da constituição dos Recursos\nArt. 8o Os recursos do Fundo Municipal de Esporte e Lazer serão constituídos de:\nI - dotação orçamentária própria, do Município, prevista na Lei de Diretrizes Orçamentárias (LDO);\nII - créditos especiais ou suplementares a ele destinados;\nIII - retorno e resultados de suas aplicações;\nIV - multas, correção monetária e juros, em decorrência de suas operações;\nV - doações de setores públicos ou privados, nacionais ou internacionais, e transferências Fundo a Fundo provenientes do Estado ou da União, suas autarquias e fundações, nos termos da lei vigente;\nVI - doações de pessoas físicas e jurídicas, nos termos da lei vigente;\nVII - o produto de arrecadação de taxas cobradas pela utilização de espaços próprios municipais, administrados pelo órgão gestor do esporte e lazer;\nVIII - multas aplicadas por perdas e danos a bens do Município utilizados para eventos, programas e projetos esportivos e de lazer;\nIX - taxas de inscrições para participação nos eventos esportivos e de lazer presentes no calendário municipal;\nX - os provenientes de acordos, contratos, consórcios e outros instrumentos legais;\nXI - o produto de arrecadação oriunda de patrocínios em eventos públicos esportivos e de lazer promovidos pelo Município de Foz do Iguaçu;\nXII - o produto da arrecadação resultante do aluguel de espaços destinados à publicidade comercial em espaços próprios municipais administrados pelo órgão gestor de esporte e lazer;\nXIII - valores provenientes de mecanismos de incentivos fiscais, em nível nacional, estadual e municipal, estabelecidos por leis específicas;\nXIV - recursos oriundos de exploração de loterias, de acordo com as leis específicas referentes ao esporte;\nXV - percentual do duodécimo da Câmara Municipal devolvido anualmente ao Município de Foz do Iguaçu;\nXVI - quaisquer outros recursos e incentivos fiscais previstos em lei e destinados especificamente ao FUMEL.\n§ 1o O percentual referido no inciso XV deste artigo, será definido pela Secretaria Municipal da Fazenda em conjunto com órgão gestor municipal de esporte e lazer.\n§ 2o O Município consignará em dotação própria, o valor necessário para a manutenção do Fundo Municipal de Esporte e Lazer.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9o",
+       "kind": "article",
+       "text": "Art. 9o Os recursos do FUMEL e seu patrimônio terão personalidade contábil centralizada no Poder Executivo, movimentados através de escrituração própria pela Administração Municipal, de modo que a disponibilidade de caixa, receita e despesa, fiquem identificadas de forma individualizada e transparente.\n§ 1o A destinação dos recursos do FUMEL/FI em qualquer caso dependerá de deliberação da plenária do COMEL/FI, devendo o ato administrativo equivalente que a materializar ser anexada à documentação respectiva, para fins de controle da legalidade e prestação de contas.\n§ 2o As providências administrativas necessárias à liberação dos recursos, após a deliberação do COMEL, deverão observar o princípio constitucional da prioridade absoluta ao esporte e lazer, sem prejuízo do efetivo e integral respeito às normas e princípios relativos à administração dos recursos públicos.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## Seção II Da Aplicação dos Recursos do FUMEL\nArt. 10. Os recursos do Fundo Municipal do Esporte e Lazer poderão ser aplicados em:\nI - reformas e manutenção de equipamentos e ginásios esportivos;\nII - reformas e manutenção de espaços, praças e complexos públicos esportivos;\nIII - eventos esportivos organizados e realizados pela Secretaria Municipal de Esporte e Lazer;\nIV - compor a ajuda de custo para atletas, regulamentada pela Lei do Bolsa Atleta;\nV - manutenção das modalidades oferecidas pela Secretaria Municipal de Esporte e Lazer;\nVI - investimento em qualificação dos agentes esportivos municipais, proporcionando acesso a cursos de capacitação e aperfeiçoamento em temáticas ligadas ao esporte;\nVII - aquisição de equipamentos e materiais para utilização no fomento do esporte e lazer do Município;\nVIII - estudos e pesquisas de interesse público relativos ao esporte e lazer do Município.\n§ 1o Os recursos financeiros em espécie, doados ao FUMEL/FI de forma casada, destinados à projetos ou atividades de entidades afiliadas, credenciadas no COMEL/FI, serão transferidos conforme indicados pelos doadores, devendo os recursos serem aplicados em conformidade com as disposições desta Lei, Decretos Regulamentadores e de Resoluções do COMEL/FI, sendo as demais doações feitas de forma casada, em bens móveis e imóveis, transferidas integralmente aos seus beneficiários.\n§ 2o As receitas em espécie, ocorridas por ocasião de eventos realizados pelo COMEL/FI, serão aplicadas juntamente com as demais receitas nos objetivos do FUMEL/FI.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A aplicação de recursos do FUMEL será precedida de aprovação do Plano de Ação e de Aplicação do fundo apresentado pelo órgão municipal gestor de esporte e lazer, bem como obediência às orientações administrativas, normas, controles e procedimentos de fiscalização própria da Administração Pública.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A aplicação dos recursos do Fundo, seu orçamento e contabilidade se darão de acordo com as normas estabelecidas pela Lei Federal no 4.320, de 17 de março de 1964, e legislação suplementar aplicável à matéria.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## Seção III Da Prestação de Contas\nArt. 13. O Conselho Municipal de Esporte e Lazer - COMEL/FI - será o responsável por acompanhar, orientar e fiscalizar as ações, despesas, aplicações do fundo e destinação dos recursos, solicitando ao Comitê Gestor do FUMEL/FI parecer ou relatório conforme a necessidade, primando pela descentralização, democratização e inclusão dos recursos financeiros destinados a fomentar o esporte e o lazer no Município de Foz do Iguaçu.\nParágrafo único. A prestação de contas deverá ser realizada, no mínimo, uma vez por ano.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## Seção IV Do Orçamento e da Contabilidade do FUMEL\nArt. 14. As receitas integrantes do Fundo serão depositadas em estabelecimentos oficiais de crédito, em conta(s) específica(s) sob a denominação FUMEL/FI - FUNDO MUNICIPAL DE ESPORTE E LAZER DE FOZ DO IGUAÇU.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. O orçamento do FUMEL/FI evidenciará os seus objetivos, observados, na sua elaboração, os princípios da universalidade e do equilíbrio e os padrões e normas estabelecidos na legislação pertinente, no Plano Plurianual e na Lei de Diretrizes Orçamentárias.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. O Fundo Municipal do Esporte e Lazer de Foz do Iguaçu terá contabilidade própria, vinculada à Secretaria Municipal de Esporte e Lazer, que registrará todos os atos a ele pertinentes, de modo que se possa elaborar o respectivo balanço financeiro à parte, seus recursos serão depositados em conta corrente especial vinculada exclusivamente ao atendimento de suas finalidades, a ser aberta pelo setor financeiro designado pela Secretaria Municipal da Fazenda.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. A contabilidade do FUMEL/FI será organizada de forma a permitir o exercício das suas funções de controle prévio, de informar, apropriar e apurar custos, concretizar objetivos, bem como por seus demonstrativos e relatórios, permitir a análise dos resultados obtidos.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. A realização de despesas à conta do Fundo se dará em observância às normas e princípios legais pertinentes à matéria, ademais de outras eventualmente adotadas pelo Município.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Para aplicação do Fundo deverá ser elaborado um plano de aplicação de recursos, por fonte, submetendo-se à apreciação do Comitê Gestor.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. A gestão financeira dos recursos do Fundo Municipal do Esporte e Lazer será realizada pela Secretaria Municipal da Fazenda, que aplicará os seus recursos, eventualmente disponíveis, revertendo ao próprio Fundo os seus rendimentos.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Os bens adquiridos com recursos oriundos do FUMEL/FI serão por estes contabilizados e incorporados ao patrimônio do Município, ou da entidade tomadora do recurso ficando à disposição do órgão para quem foi aprovada a utilização financeira pelo tempo em que desenvolva atividades compatíveis com os interesses manifestos na política municipal de esporte e lazer ou pelo tempo em que durar o bem e/ou ser considerado inservível.\nParágrafo único. O bem considerado inservível deve ser objeto de processo de baixa aprovado pelo Conselho Gestor.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## CAPITULO IV DAS DISPOSIÇÕES GERAIS\nArt. 22. Todas as atividades de rotina administrativa e financeira do Fundo serão providas pelas respectivas unidades de serviço da estrutura organizacional do Município, inclusive os procedimentos licitatórios para aquisição de materiais, equipamentos e contratação de serviços, sendo essas atividades acompanhadas pelo Coordenador do FUMEL/FI.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Os aspectos complementares ao disposto nesta Lei e as normas necessárias ao funcionamento do FUMEL/FI serão deliberados pelo Conselho e regulamentados por Decreto.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. As despesas para atender a execução desta Lei ocorrerão à conta de dotação orçamentária própria consignada na Lei Orçamentária Anual - LOA.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Fica o Chefe do Poder Executivo autorizado a adotar as providências necessárias para a abertura de créditos adicionais, suplementares e especiais, na forma da Lei Federal no 4.320, de 17 de março de 1964, ante a inexistência de rubrica orçamentária própria para fazer face com as despesas de execução desta Lei.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Fica revogada a Lei no 4.643, de 23 de julho de 2018.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 9 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.406, de 9 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05405",
+   "short": "Lei 5405/2024",
+   "title": "Lei nº 5.405, de 2 de maio de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1683",
+   "first_law": "lei-2024-05405",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-03",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1683/5405.pdf",
+     "sha256": "7914132c4bda1bdc4544dafb43d069ff9d1a7fd17f4e2a3d1903d58934708843",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.405, DE 2 DE MAIO DE 2024.\nDispõe sobre o Turismo Comunitário e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Esta Lei dispõe sobre o Turismo Comunitário, em consonância com a Lei Estadual nº 15.973, de 13 de novembro de 2008, que estabelece a Política de Turismo do Paraná.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para os fins do disposto nesta Lei, considera-se:\nI - turismo comunitário: aquele que incorpora valores do bem viver, do bem comum, da economia solidária e do comércio justo, orientando um processo sustentável de organização do turismo no âmbito dos territórios de povos e comunidades tradicionais do campo, da cidade, da floresta, das águas e no âmbito do município como um todo, em consonância com o desenvolvimento em escala local e regional, de modo a promover a participação dos munícipes na cadeia produtiva do turismo, por meio da valorização cultural, conservação ambiental e geração de emprego, renda e inclusão social;\nII - povos e comunidades tradicionais: grupos culturalmente diferenciados e que se reconhecem enquanto tais, com formas próprias de organização social, que ocupam e usam territórios e recursos naturais como condição para sua reprodução cultural, social, religiosa, ancestral e econômica e que utilizam conhecimentos, inovações e práticas gerados e transmitidos pela tradição.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o São objetivos desta Lei:\nI - incentivar o Turismo Comunitário fomentando um modelo de desenvolvimento turístico com o protagonismo da comunidade, de famílias ou de grupos organizados em redes, por meio do planejamento participativo, do manejo sustentável dos recursos naturais e da valorização cultural, a fim de lhes permitir melhores condições de vida, participando da cadeia produtiva do turismo;\nII - aprimorar a utilização dos recursos naturais e manter os processos ecológicos essenciais, contribuindo para a valorização e conservação da sociobiodiversidade;\nIII - respeitar a autenticidade sociocultural das comunidades anfitriãs e conservar os seus bens culturais materiais e imateriais, bem como contribuir para o aproveitamento destes como produtos turísticos que representam a história local;\nIV - assegurar atividades econômicas de longo prazo que ofereçam benefícios socioeconômicos distribuídos de modo equitativo, incluindo oportunidades estáveis de emprego e geração de renda, que contribuam para a redução da pobreza, complementando as atividades tradicionalmente desenvolvidas pela comunidade;\nV - oferecer apoio e assessoria às comunidades, de modo a possibilitar uma experiência dialógica, satisfatória e significativa para os turistas, promovendo práticas comprometidas com o turismo sustentável;\nVI - possibilitar instrumentos creditícios para viabilizar a participação da comunidade na cadeia produtiva do turismo;\nVII - apoiar a realização de parcerias com a União e o Estado do Paraná para o desenvolvimento de ações da política de que trata esta Lei;\nVIII - apoiar a realização de parcerias com organizações nacionais e internacionais de fomento para a captação de recursos, no intuito de promover negócios de turismo pela comunidade local;\nIX - proporcionar segurança, condições sanitárias adequadas, infraestrutura e serviços básicos e de apoio à visitação que atendam às necessidades dos moradores e visitantes;\nX - fomentar, por meio de parcerias com instituições públicas e privadas, pesquisas, produção de dados, mapeamento e prospecção de potenciais atrativos turísticos e encadeamentos produtivos de caráter comunitário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o São princípios do Turismo Comunitário:\nI - a promoção de alternativas de turismo ambientalmente corretas e socialmente justas e responsáveis;\nII - a comercialização de produtos e serviços turísticos de acordo com princípios éticos, de responsabilidade e transparência;\nIII - o incentivo à diversificação da produção e à comercialização direta de produtos de origem local;\nIV - a valorização e o resgate do artesanato, da culinária regional e da cultura das populações tradicionais;\nV - o uso de estratégias de manejo que possibilitem a perpetuação de práticas tradicionais vinculadas ao território;\nVI - prover infraestrutura básica e regulamentação das áreas que possuem potencial turístico ou participam do circuito do Turismo Comunitário;\nVII - o desenvolvimento do turismo de forma associativa, cooperativa e organizada coletivamente no território;\nVIII - estimular o desenvolvimento local por meio de uma atividade econômica complementar às demais atividades tradicionalmente desenvolvidas pela comunidade, de forma a contribuir para a geração de renda e para o fortalecimento e valorização dos ofícios e modos de vida local;\nIX - oportunizar as trocas de experiências, saberes e conhecimentos entre diferentes culturas e modos de vida, sempre que essas oportunidades forem de interesse da comunidade;\nX - o estímulo às atividades produtivas com enfoque no sistema agroecológico.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 2 de maio de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Eliane Dávilla Sávio Secretária Municipal da Administração Nilton Aparecido Bobato Secretário Municipal da Transparência e Governança André Roberto Alliana Secretário Municipal de Turismo e Projetos Estratégicos Vilmar Andreola Secretário Municipal de Desenvolvimento Comercial, Industrial e Agropecuário Angela Luzia Borges de Meira Secretária Municipal de Meio Ambiente Assinado digitalmente por ELIANE DAVILLA SAVIO CPF: (78410193949) Data: 02/05/2024 02:03 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 02/05/2024 02:50 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 02/05/2024 04:47 Assinado digitalmente por ANGELA LUZIA BORGES DE MEIRA:00591207974 CPF: (00591207974) Data: 03/05/2024 09:45 Assinado digitalmente por ANDRE ROBERTO ALLIANA:88590461904 CPF: (88590461904) Data: 03/05/2024 10:46 Assinado digitalmente por VILMAR ANDREOLA:06066429949 CPF: (06066429949) Data: 03/05/2024 12:18 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.405/2024 Assunto: DISPÕE SOBRE O TURISMO COMUNITÁRIO E DÁ OUTRAS PROVIDÊNCIAS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=6dd3b055-3e0d-42a3-b95e-0422e5b577ca&cpf=53736656491 Hash do Documento Código para verificação:\n6dd3b055-3e0d-42a3-b95e-0422e5b577ca 917103DAB52ED383E43D3BBDA1E89F869E13CDF228F1978578E5A844D370907D Anexos PL 62-2023 - VEREADOR EDNAN EL SAYED.pdf - 216828ba-a288-4baa-9427-cea183435971 5405 - TURISMO COMUNITÁRIO - PL 62-2023 - VEREADOR ADNAN EL SAYED..docx - 46f6c219-353a-4e9a-9cda-a1a7d51024a1 5405 - TURISMO COMUNITÁRIO - PL 62-2023 - VEREADOR ADNAN EL SAYED.pdf - e9b54532-ae32-4a3b-aa75-868c5ff3f81a Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 02/05/2024 14:50:30 - OK Tipo: Assinatura Digital ELIANE DAVILLA SAVIO (Signatário) - CPF: ***10193949** em 02/05/2024 14:03:23 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 02/05/2024 16:47:20 - OK Tipo: Assinatura Digital ANDRE ROBERTO ALLIANA (Signatário) - CPF: ***90461904** em 03/05/2024 10:46:05 - OK Tipo: Assinatura Digital VILMAR ANDREOLA (Signatário) - CPF: ***66429949** em 03/05/2024 12:18:39 - OK Tipo: Assinatura Digital ANGELA LUZIA BORGES DE MEIRA (Signatário) - CPF: ***91207974** em 03/05/2024 9:45:44 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 06/05/2024 é(são) :\nPublicado no Diário Oficial Edição: 4944 - Data: 03/05/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.405, de 2 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05404",
+   "short": "Lei 5404/2024",
+   "title": "Lei nº 5.404, de 30 de abril de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/1682",
+   "first_law": "lei-2024-05404",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-02",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/1682/5404.pdf",
+     "sha256": "ee733789b62be08caa5ad0f0938fe9c233424c81d97108977fd5daed0bfebc48",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.404, DE 30 DE ABRIL DE 2024.\nInstitui e inclui no Calendário Oficial de Eventos do Município a \"Semana Municipal do Trânsito\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituída e incluída no Calendário Oficial de Eventos do Município a \"Semana Municipal do Trânsito\", a ser realizada no mês de agosto, mais especificamente nos dias 12 a 19.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A Semana Municipal do Trânsito tem como finalidade:\nI - promover a educação para o trânsito, visando à formação de cidadãos conscientes de suas responsabilidades e direitos;\nII - conscientizar a população sobre os perigos do trânsito e as consequências dos acidentes;\nIII - incentivar ações educativas em escolas, empresas e órgãos públicos, com foco na segurança no trânsito;\nIV - realizar campanhas de conscientização sobre a importância do respeito às leis de trânsito;\nV - promover atividades culturais, esportivas e recreativas que abordem temas relacionados ao trânsito;\nVI - estimular a participação de órgãos públicos, entidades privadas e a sociedade civil na promoção da segurança no trânsito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Durante a Semana Municipal do Trânsito serão realizadas atividades como:\nI - palestras educativas sobre trânsito seguro;\nII - simulações de situações de trânsito para escolas e instituições locais;\nIII - distribuição de material educativo sobre segurança no trânsito;\nIV - campanhas de conscientização sobre o uso de equipamentos de segurança, como cinto de segurança e capacete;\nV - blitz educativas em pontos estratégicos do Município;\nVI - eventos esportivos que promovam a segurança no trânsito, como corridas e passeios de bicicleta;\nVII - exposições de veículos e equipamentos de segurança no trânsito.\nEste documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 2abd7278-3c51-44a3-a206-4b6a6be8dd20.\nID.: 1/2 .../Lei no 5.404 - fl. 02\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o O Poder Executivo poderá estabelecer parcerias com instituições públicas e privadas, visando ampliar e fortalecer as ações educativas e de conscientização durante a Semana Municipal do Trânsito.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 30 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.404, de 30 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

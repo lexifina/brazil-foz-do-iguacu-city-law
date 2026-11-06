@@ -1,13 +1,1 @@
-MISMATCH lei-2024-05447 2024-07-09: matched 16794/56228; next source: 'Art35EstaLeientraemvigornadatadesuapublicaçãoGabinetedoPrefeitoMunicipaldeFozdoI'; unplaced: ['art-0035', 'art-0067']
-MISMATCH lei-2024-05443 2024-07-04: matched 282/788; next source: 'Art1oFicamacrescidasvagasaoscargosdeEngenheiroCivilJúniorEngenheiroEletricistaJú'; unplaced: ['art-0001', 'art-0002']
-MISMATCH lei-2024-05442 2024-07-04: matched 302/1060; next source: 'Art1oFicamacrescidasvagasnasTabeladoAnexoIIIdaLeino4362de17deagostode2015quepass'; unplaced: ['art-0001', 'art-0002']
-MISMATCH lc-2024-00431 2024-07-04: matched 1134/2143; next source: 'Art2oo414de20dedezembrode2023quepassaateraseguinteredaçãoRELAÇÃODECARGOSDEPROVIM'; unplaced: ['art-0002', 'art-0003']
-MISMATCH lei-2024-05438 2024-07-01: matched 12257/27928; next source: 'Art34EstaLeientraemvigorapartirdadatadesuapublicaçãoGabinetedoPrefeitoMunicipald'; unplaced: ['art-0034']
-MISMATCH lei-2024-05435 2024-06-28: matched 743/4102; next source: 'Art3oEstaLeientraemvigornadatadesuapublicaçãoGabinetedoPrefeitoMunicipaldeFozdoI'; unplaced: ['art-0003']
-MISMATCH lei-2024-05432 2024-06-21: matched 694/4097; next source: 'Art3oEstaLeientraemvigornadatadesuapublicaçãoGabinetedoPrefeitoMunicipaldeFozdoI'; unplaced: ['art-0003']
-MISMATCH lc-2024-00429 2024-06-04: matched 404/1558; next source: 'Art1oFicamalteradasasTabelasIeIIdoAnexoIdaLeiComplementarno372de9demaiode2022que'; unplaced: ['art-0001', 'art-0002']
-MISMATCH lei-2024-05420 2024-05-27: matched 261/1280; next source: 'Art1oFicaoChefedoPoderExecutivoMunicipalautorizadoaprocederàaberturadeumCréditoA'; unplaced: ['art-0001', 'art-0002', 'art-0003']
-MISMATCH lei-2024-05418 2024-05-24: matched 1130/5765; next source: 'Art3oEstaLeientraemvigornadatadesuapublicaçãoGabinetedoPrefeitoMunicipaldeFozdoI'; unplaced: ['art-0003']
-MISMATCH lei-2024-05413 2024-05-17: matched 340/3545; next source: 'Art1oFicaoChefedoPoderExecutivoMunicipalautorizadoaprocederàaberturadeumCréditoA'; unplaced: ['art-0001', 'art-0002', 'art-0003']
-MISMATCH lei-2024-05412 2024-05-17: matched 183/3275; next source: 'Art1oFicaoChefedoPoderExecutivoMunicipalautorizadoaassunçãodedébitosdaFundaçãoMu'; unplaced: ['art-0001', 'art-0002', 'art-0003', 'art-0004', 'art-0005']
-44 versions checked, 12 mismatches
+32 versions checked, 0 mismatches
