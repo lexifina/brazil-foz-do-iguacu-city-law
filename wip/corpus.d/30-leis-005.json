@@ -1,0 +1,1409 @@
+{
+ "country": {
+  "code": "BR-PR-FOZ-DO-IGUACU",
+  "name": "Foz do Iguaçu",
+  "slug": "brazil-foz-do-iguacu-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Foz do Iguaçu (SAPL)",
+   "email": "sapl@fozdoiguacu.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Foz do Iguaçu, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fozdoiguacu.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Foz do Iguaçu, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Foz do Iguaçu, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fozdoiguacu.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "27 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2025-00445": {
+   "label": "Lei Complementar nº 445, de 12 de setembro de 2025",
+   "title": "Acresce dispositivo à Lei Complementar nº 372, de 9 de maio de 2022, que \"Dispõe sobre o Parcelamento do Solo para fins urbanos no Município de Foz do Iguaçu e fixa normas, para o Desmembramento, Loteamento, Loteamento de Acesso Controlado, Condomínio Horizontal Fechado, Denominação, Caracterização e Unificação de terrenos no Município\".",
+   "kind": "law",
+   "enacted": "2025-09-12",
+   "published": "2025-09-12",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3197",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05583": {
+   "label": "Lei nº 5.583, de 9 de setembro de 2025",
+   "title": "Declara de Utilidade Pública a \"Onças do Bem\".",
+   "kind": "law",
+   "enacted": "2025-09-09",
+   "published": "2025-09-09",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3198",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00444": {
+   "label": "Lei Complementar nº 444, de 9 de setembro de 2025",
+   "title": "Altera a Lei Complementar nº 82, de 24 de dezembro de 2003, que \"Institui o Código Tributário Municipal e estabelece normas gerais de direito tributário aplicáveis ao Município\", para ampliar o prazo de validade da isenção de IPTU concedida nos termos do inciso VI do art. 333.",
+   "kind": "law",
+   "enacted": "2025-09-09",
+   "published": "2025-09-09",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3192",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05579": {
+   "label": "Lei nº 5.579, de 4 de setembro de 2025",
+   "title": "Dispõe sobre a obrigatoriedade da disponibilização de carnês de tributos e outros documentos oficiais em sistema Braille aos contribuintes com deficiência visual, no âmbito do Município.",
+   "kind": "law",
+   "enacted": "2025-09-04",
+   "published": "2025-09-08",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3188",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05576": {
+   "label": "Lei nº 5.576, de 27 de agosto de 2025",
+   "title": "Declara de Utilidade Pública o \"Centro Comunitário Região Norte - CCRN\".",
+   "kind": "law",
+   "enacted": "2025-08-27",
+   "published": "2025-08-27",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3182",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05575": {
+   "label": "Lei nº 5.575, de 27 de agosto de 2025",
+   "title": "Declara de Utilidade Pública a \"Associação dos Proprietários de Veículos no Transporte Escolar de Foz do Iguaçu - APROVETE\".",
+   "kind": "law",
+   "enacted": "2025-08-27",
+   "published": "2025-08-27",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3181",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05574": {
+   "label": "Lei nº 5.574, de 25 de agosto de 2025",
+   "title": "Acrescenta dispositivos à Lei nº 5.357, de 27 de dezembro de 2023, que \"Cria o Programa de Gestão do Patrimônio Imobiliário de Foz do Iguaçu - PGPI/FI - e autoriza a Desafetação de Imóveis Públicos Dominicais para fins de alienação\".",
+   "kind": "law",
+   "enacted": "2025-08-25",
+   "published": "2025-08-25",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3180",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05572": {
+   "label": "Lei nº 5.572, de 18 de agosto de 2025",
+   "title": "Revoga a Lei nº 5.371, de 28 de dezembro de 2023, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Permissão de Uso de imóvel de propriedade do Município de Foz do Iguaçu à Associação de Produtores Rurais Familiar de Foz do Iguaçu - APROFFOZ e o Decreto no 32.153, de 28 de dezembro de 2023. Mensagem nº 029/2025.",
+   "kind": "law",
+   "enacted": "2025-08-18",
+   "published": "2025-08-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3178",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05571": {
+   "label": "Lei nº 5.571, de 18 de agosto de 2025",
+   "title": "Revoga a Lei no 5.365, de 28 de dezembro de 2023, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Permissão de Uso de imóvel de propriedade do Município de Foz do Iguaçu ao Sindicato de Guias de Turismo de Foz do Iguaçu - SINGTUR-FOZ e à Agência de Desenvolvimento Cultural e Turístico da Região Cataratas do Iguaçu e Caminhos ao Lago de Itaipu - ADETUR, para uso compartilhado e o Decreto no 32.148, de 28 de dezembro de 2023. Mensagem nº 22/2025.",
+   "kind": "law",
+   "enacted": "2025-08-18",
+   "published": "2025-08-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3177",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05570": {
+   "label": "Lei nº 5.570, de 18 de agosto de 2025",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a conceder reajuste salarial nos vencimentos e proventos dos servidores públicos do Quadro Próprio do Magistério constante na Lei nº 4.362, de 17 de agosto de 2015 e Lei Complementar nº 331, de 5 de junho de 2020. Mensagem nº 040/2025.",
+   "kind": "law",
+   "enacted": "2025-08-18",
+   "published": "2025-08-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3176",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05567": {
+   "label": "Lei nº 5.567, de 1 de agosto de 2025",
+   "title": "Dispõe sobre a obrigatoriedade de implantação de mapas táteis em Braille nos estabelecimentos de grande circulação de pessoas no Município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-08-01",
+   "published": "2025-08-01",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3155",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05566": {
+   "label": "Lei nº 5.566, de 29 de julho de 2025",
+   "title": "Institui e inclui no calendário de Eventos Oficiais do Município a 'Semana Municipal de conscientização contra o aborto ilegal e reafirmação do direito à vida.'",
+   "kind": "law",
+   "enacted": "2025-07-29",
+   "published": "2025-07-30",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3124",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05563": {
+   "label": "Lei nº 5.563, de 23 de julho de 2025",
+   "title": "Dispõe acerca da implantação de código QR em todas as placas de obras públicas municipais para leitura e fiscalização eletrônica.",
+   "kind": "law",
+   "enacted": "2025-07-23",
+   "published": "2025-07-25",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3072",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05562": {
+   "label": "Lei nº 5.562, de 23 de julho de 2025",
+   "title": "Estabelece que o laudo médico que atesta o Diabetes Mellitus tipo 1 (DM1) tenha prazo de validade indeterminado no âmbito do Município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-07-23",
+   "published": "2025-07-24",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3011",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05557": {
+   "label": "Lei nº 5.557, de 14 de julho de 2025",
+   "title": "Altera a Lei nº 2.262, de 25 de novembro de 1999, que Institui os \"Corredores Turísticos\" como Elemento de Estruturação e de Padronização do Espaço Turístico de Foz do Iguaçu. Mensagem nº 013/2025",
+   "kind": "law",
+   "enacted": "2025-07-14",
+   "published": "2025-07-15",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2834",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05553": {
+   "label": "Lei nº 5.553, de 7 de julho de 2025",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a proceder à abertura de um Crédito Adicional Suplementar, no valor de R$ 123.000,00 (cento e vinte três mil reais) ao Orçamento do Instituto de Habitação de Foz do Iguaçu - FOZHABITA. Mensagem nº 017/2025.",
+   "kind": "law",
+   "enacted": "2025-07-07",
+   "published": "2025-07-09",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2830",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05552": {
+   "label": "Lei nº 5.552, de 7 de julho de 2025",
+   "title": "Altera a Lei nº 5.394, de 4 de abril de 2024, que Autoriza a extinção da Fundação Municipal de Saúde e dá outras providências. Mensagem nº 30/2025.",
+   "kind": "law",
+   "enacted": "2025-07-07",
+   "published": "2025-07-09",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2829",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05551": {
+   "label": "Lei nº 5.551, de 1 de julho de 2025",
+   "title": "Declara de Utilidade Pública a \"Associação dos Moradores e Amigos do COHAPAR III\".",
+   "kind": "law",
+   "enacted": "2025-07-01",
+   "published": "2025-07-02",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2826",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05549": {
+   "label": "Lei nº 5.549, de 18 de junho de 2025",
+   "title": "Prorroga, até 31 de dezembro de 2025, a vigência do Plano Municipal de Educação de Foz do Iguaçu - PME/FI -, aprovado por meio da Lei nº 4.341, de 22 de junho de 2015. MENSAGEM Nº 018/2025.",
+   "kind": "law",
+   "enacted": "2025-06-18",
+   "published": "2025-06-18",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2782",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05548": {
+   "label": "Lei nº 5.548, de 16 de junho de 2025",
+   "title": "Declara de Utilidade Pública a \"Associação de Handebol de Foz do Iguaçu - AHANDFOZ\".",
+   "kind": "law",
+   "enacted": "2025-06-16",
+   "published": "2025-06-18",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2781",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05546": {
+   "label": "Lei nº 5.546, de 26 de maio de 2025",
+   "title": "Dispõe sobre a afixação de placas, cartazes e similares nas unidades de saúde do Município com informações referentes aos canais de ouvidoria disponíveis para reclamações, sugestões ou elogios.",
+   "kind": "law",
+   "enacted": "2025-05-26",
+   "published": "2025-05-29",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2600",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05545": {
+   "label": "Lei nº 5.545, de 26 de maio de 2025",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a conceder reposição/reajuste salarial nos vencimentos e proventos dos servidores públicos municipais e altera o valor do auxílio alimentação. Mensagem nº 025/2025.",
+   "kind": "law",
+   "enacted": "2025-05-26",
+   "published": "2025-05-26",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2554",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05542": {
+   "label": "Lei nº 5.542, de 7 de maio de 2025",
+   "title": "Altera a Lei nº 4.116, de 30 de julho de 2013, que \"Regulamenta o sistema de transporte e prestação de serviços, através de motocicletas, denominado mototáxi no Município de Foz do Iguaçu e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2025-05-07",
+   "published": "2025-05-08",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2534",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05541": {
+   "label": "Lei nº 5.541, de 23 de abril de 2025",
+   "title": "Declara de Utilidade Pública a \"ASSOCIAÇÃO PEGASUS\".",
+   "kind": "law",
+   "enacted": "2025-04-23",
+   "published": "2025-04-25",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2476",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05540": {
+   "label": "Lei nº 5.540, de 16 de abril de 2025",
+   "title": "Inclui dispositivo na Lei no 2.442, de 24 de setembro de 2001, que Dispõe sobre a organização, composição e atribuições do Conselho Municipal de Turismo",
+   "kind": "law",
+   "enacted": "2025-04-16",
+   "published": "2025-04-23",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2457",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05539": {
+   "label": "Lei nº 5.539, de 16 de abril de 2025",
+   "title": "Dispõe sobre a autorização para o pagamento de taxas federativas às Federações, Confederações e Municípios demandantes dos Jogos Oficiais do governo do Estado do Paraná e demais competições esportivas e campeonatos. Mensagem nº 010/2025",
+   "kind": "law",
+   "enacted": "2025-04-16",
+   "published": "2025-04-17",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2437",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05538": {
+   "label": "Lei nº 5.538, de 15 de abril de 2025",
+   "title": "Declara de Utilidade Pública a \"Associação Famílias Unidas pela Trissomia 21\".",
+   "kind": "law",
+   "enacted": "2025-04-15",
+   "published": "2025-04-16",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2430",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2025-00445",
+   "short": "LC 445/2025",
+   "title": "Lei Complementar nº 445, de 12 de setembro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3197",
+   "first_law": "lc-2025-00445",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-12",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3197/lei_complementar-445_assinada.pdf",
+     "sha256": "fc27bf8e01e724f902082e3d7d78f4bccf4433a971047405fa1c4de8cda149cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 445, DE 12 DE SETEMBRO DE 2025.\nAcresce dispositivo à Lei Complementar nº 372, de 9 de maio de 2022, que \"Dispõe sobre o Parcelamento do Solo para fins urbanos no Município de Foz do Iguaçu e fixa normas, para o Desmembramento, Loteamento, Loteamento de Acesso Controlado, Condomínio Horizontal Fechado, Denominação, Caracterização e Unificação de terrenos no Município\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo, nos termos dos §§ 7º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o § 20 ao art. 8º da Lei Complementar nº 372, de 9 de maio de 2022, com a seguinte redação:\n\"Art. 8º [...] [...]\n§ 20. Para as áreas de que trata o inciso III deste artigo 8º, quando a reserva técnica do loteamento envolver área pública, a escolha do local específico dentro do loteamento deverá ser deliberada em audiência pública, garantindo a participação da população interessada.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 12 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 445, de 12 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05583",
+   "short": "Lei 5583/2025",
+   "title": "Lei nº 5.583, de 9 de setembro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3198",
+   "first_law": "lei-2025-05583",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-09",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3198/lei_ordinaria_-_5583_-_assinada.pdf",
+     "sha256": "56972909f35061de7de67f914aebd679f4f8f14db90000106cf2dc18aa1eb18f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.583, DE 9 DE SETEMBRO DE 2025.\nDeclara de Utilidade Pública a \"Onças do Bem\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 1º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada a utilidade pública da \"Onças do Bem\", nos termos da Lei Municipal nº 2.643, de 3 de setembro de 2002.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade referida no art. 1º deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Será objeto de Lei a revogação dos efeitos da declaração de utilidade pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2º desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 9 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.583, de 9 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00444",
+   "short": "LC 444/2025",
+   "title": "Lei Complementar nº 444, de 9 de setembro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3192",
+   "first_law": "lc-2025-00444",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-09",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3192/444_-_promulgada.pdf",
+     "sha256": "a513988f93ee46e9f8e75161cb55bef8769e135b39cc0b138b93e661692040e8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 444, DE 9 DE SETEMBRO DE 2025.\nAltera a Lei Complementar nº 82, de 24 de dezembro de 2003, que \"Institui o Código Tributário Municipal e estabelece normas gerais de direito tributário aplicáveis ao Município\", para ampliar o prazo de validade da isenção de IPTU concedida nos termos do inciso VI do art. 333.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo, nos termos dos §§ 1º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o § 1º-A do art. 333 da Lei Complementar nº 82, de 24 de dezembro de 2003, com a seguinte redação:\n\"Art. 333 [...] [...]\n§ 1º-A A isenção concedida nos termos do inciso VI deste artigo, requerido no prazo contido no § 1º, será válida por 10 (dez) exercícios consecutivos, dispensado, neste período, novo requerimento da parte interessada e sendo exigível a visita social somente no exercício do pedido da isenção.\n[...]\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 9 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 444, de 9 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05579",
+   "short": "Lei 5579/2025",
+   "title": "Lei nº 5.579, de 4 de setembro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3188",
+   "first_law": "lei-2025-05579",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-08",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3188/5579.pdf",
+     "sha256": "2baa48bd1ab347763e237973f5fb1e466d1ea7c24597e63a8ab5fb19eba56277",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.579, DE 4 DE SETEMBRO DE 2025.\nDispõe sobre a obrigatoriedade da disponibilização de carnês de tributos e outros documentos oficiais em sistema Braille aos contribuintes com deficiência visual, no âmbito do Município.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica assegurado às pessoas com deficiência visual residentes no Município o direito de receber, em sistema Braille, os seguintes documentos oficiais, mediante solicitação expressa:\nI - carnês e boletos de tributos municipais, tais como IPTU, ISSQN fixo, taxas de coleta de lixo, taxa de publicidade e demais obrigações tributárias;\nII - notificações de lançamento, cobrança, parcelamento ou regularização fiscal;\nIII - certidões, alvarás, intimações, comunicados e demais documentos administrativos de interesse do contribuinte.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A solicitação deverá ser realizada pelo contribuinte ou seu representante legal junto ao setor competente da Prefeitura, podendo ser renovada anualmente ou conforme regulamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Os documentos emitidos em sistema Braille conterão as mesmas informações dos documentos convencionais, respeitando a confidencialidade dos dados pessoais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o A Administração Pública poderá firmar parcerias com instituições especializadas para a impressão em Braille, quando necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 4 de setembro de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Eduardo Castanheira Garrido Alves Secretário Municipal de Finanças e Orçamento 88bfa85b-2413-4141-943c-4b3250c41d84 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 05/09/2025 às 08:04:33, EDUARDO CASTANHEIRA GARRIDO ALVES - SECRETÁRIO MUNICIPAL DE FINANÇAS E ORÇAMENTO - 05/09/2025 às 08:21:34 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 08/09/2025 às 17:41:42 Documento Código: 88bfa85b-2413-4141-943c-4b3250c41d84 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=88bfa85b-2413-4141-943c-4b3250c41d84 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.579/2025 Assunto: DISPÕE SOBRE A OBRIGATORIEDADE DA DISPONIBILIZAÇÃO DE CARNÊS DE TRIBUTOS E OUTROS DOCUMENTOS OFICIAIS EM SISTEMA BRAILLE AOS CONTRIBUINTES COM DEFICIÊNCIA VISUAL, NO ÂMBITO DO MUNICÍPIO.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=88bfa85b-2413-4141-943c-4b3250c41d84 Hash do Documento Código para verificação:\n88bfa85b-2413-4141-943c-4b3250c41d84 F21D2F13069EF803BFD7E47CDC3029A1A2BE1BAC76604A805A94B51FD532C173 Anexos 5579 - CARNÊS DE TRIBUTOS E DOCUMENTOS OFICIAIS EM BRAILLE - PL 83-2025 - BALBINOT..docx - e631e352-dced-48cc-a4cd-534b43dc55bb 5579 - CARNÊS DE TRIBUTOS E DOCUMENTOS OFICIAIS EM BRAILLE - PL 83-2025 - BALBINOT.pdf - 591d2d74-0804-4025-866c-cb47081b2563 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 08/09/2025 17:41:42 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 05/09/2025 8:04:33 - OK Tipo: Assinatura Digital EDUARDO CASTANHEIRA GARRIDO ALVES (Signatário) - CPF: ***17015768** em 05/09/2025 8:21:34 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 09/09/2025 é(são) :\nPublicado no Diário Oficial Edição: 5302 - Data: 08/09/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.579, de 4 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05576",
+   "short": "Lei 5576/2025",
+   "title": "Lei nº 5.576, de 27 de agosto de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3182",
+   "first_law": "lei-2025-05576",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-27",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3182/5576.pdf",
+     "sha256": "8b06a0dc15b11a421a2fdfd336ff68f36549edf6b89f654e52ddae701545012f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.576, DE 27 DE AGOSTO DE 2025.\nDeclara de Utilidade Pública o \"Centro Comunitário Região Norte - CCRN\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, o \"Centro Comunitário Região Norte - CCRN\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 27 de agosto de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos ba14bd75-960b-4449-851a-bc8d0c608aa0 Autenticado com certificado digital por JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 27/08/2025 às 09:51:42 e LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 27/08/2025 às 10:50:19 Documento Código: ba14bd75-960b-4449-851a-bc8d0c608aa0 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=ba14bd75-960b-4449-851a-bc8d0c608aa0 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.576/2025 Assunto: DECLARA DE UTILIDADE PÚBLICA O \"CENTRO COMUNITÁRIO REGIÃO NORTE - CCRN\" O documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=ba14bd75-960b-4449-851a-bc8d0c608aa0 Hash do Documento Código para verificação:\nba14bd75-960b-4449-851a-bc8d0c608aa0 50387B7C8F1464D88B28CF090B1AFA6989D3EC30798056688E941F20A7E8C205 Anexos 5576 - UTILIDADE PÚBLICA CENTRO COMUNITÁRIO REGIÃO NORTE - PL 101-2025 - ADNAN EL SAYED..docx - e3c46616-d595-413c-b17c-07099279918f 5576 - UTILIDADE PÚBLICA CENTRO COMUNITÁRIO REGIÃO NORTE - PL 101-2025 - ADNAN EL SAYED.pdf - 8f02c5ec-fc41-491c-b6a2-1b8962a777c8 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 27/08/2025 9:51:42 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 27/08/2025 10:50:19 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 28/08/2025 é(são) :\nPublicado no Diário Oficial Edição: 5294 - Data: 27/08/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.576, de 27 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05575",
+   "short": "Lei 5575/2025",
+   "title": "Lei nº 5.575, de 27 de agosto de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3181",
+   "first_law": "lei-2025-05575",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-27",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3181/5575.pdf",
+     "sha256": "dfad43ec7477f4a24cf901b79fe85c4b26f0c43f6388a60608b66b365f90e996",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.575, DE 27 DE AGOSTO DE 2025.\nDeclara de Utilidade Pública a \"Associação dos Proprietários de Veículos no Transporte Escolar de Foz do Iguaçu - APROVETE\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação dos Proprietários de Veículos no Transporte Escolar de Foz do Iguaçu - APROVETE\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 27 de agosto de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos 9db52cd3-65f6-456a-b917-53d46c1bc330 Autenticado com certificado digital por JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 27/08/2025 às 09:51:42 e LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 27/08/2025 às 10:50:20 Documento Código: 9db52cd3-65f6-456a-b917-53d46c1bc330 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=9db52cd3-65f6-456a-b917-53d46c1bc330 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.575/2025 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO DOS PROPRIETÁRIOS DE VEÍCULOS NO TRANSPORTE ESCOLAR DE FOZ DO IGUAÇU - APROVETE\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=9db52cd3-65f6-456a-b917-53d46c1bc330 Hash do Documento Código para verificação:\n9db52cd3-65f6-456a-b917-53d46c1bc330 909439DF654B288E86363C2ACBE94F5D9F3F51BAD451FFD3926F194ABE3DB6E2 Anexos 5575 - UTILIDADE PÚBLICA ASSOCIAÇÃO PROPRIETÁRIOS VEÍCULOS TRANSPORTE ESCOLAR - APROVETE - PL 98-2025 - ADRIANO RORATO..docx - aff99004-8bee-477f-8f1d-d5cd87792239 5575 - UTILIDADE PÚBLICA ASSOCIAÇÃO PROPRIETÁRIOS VEÍCULOS TRANSPORTE ESCOLAR - APROVETE - PL 98-2025 - ADRIANO RORATO.pdf - e34aa3ba-0676-4a34-a33e-d234a3210aba JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 27/08/2025 9:51:42 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 27/08/2025 10:50:20 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 28/08/2025 é(são) :\nPublicado no Diário Oficial Edição: 5294 - Data: 27/08/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.575, de 27 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05574",
+   "short": "Lei 5574/2025",
+   "title": "Lei nº 5.574, de 25 de agosto de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3180",
+   "first_law": "lei-2025-05574",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-25",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3180/lei_ordinaria-5574-2025_do_5292.pdf",
+     "sha256": "3d9f0e7971cc2df81f7ef0187cc4047db6dfd9992d8cacd5f937b535493874af",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.574, DE 25 DE AGOSTO DE 2025.\nAcrescenta dispositivos à Lei nº 5.357, de 27 de dezembro de 2023, que \"Cria o Programa de Gestão do Patrimônio Imobiliário de Foz do Iguaçu - PGPI/FI - e autoriza a Desafetação de Imóveis Públicos Dominicais para fins de alienação\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 7º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o art. 2º-A à Lei nº 5.357, de 27 de dezembro de 2023, com a seguinte redação:\n\"Art. 2º-A Antes da realização de qualquer venda de área técnica, deverá ser realizada audiência pública, garantindo a participação da população interessada, entidades representativas do setor e órgãos competentes, para discutir os impactos da venda e garantir a transparência e o respeito aos interesses da coletividade.\n§ 1º O poder público deverá publicar, com antecedência mínima de 30 (trinta) dias, o edital de convocação da audiência pública, garantindo ampla divulgação dos temas a serem tratados, incluindo informações detalhadas sobre a área técnica em questão e os objetivos da venda.\n§ 2º O processo de audiência pública será conduzido por comissão especial designada pelo Poder Executivo, que garantirá a participação democrática e transparente da sociedade, permitindo a manifestação de todos os interessados.\n§ 3º A venda de área técnica somente poderá ser realizada após a realização da audiência pública e a análise das contribuições apresentadas durante o processo.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 25 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.574, de 25 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05572",
+   "short": "Lei 5572/2025",
+   "title": "Lei nº 5.572, de 18 de agosto de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3178",
+   "first_law": "lei-2025-05572",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3178/5572.pdf",
+     "sha256": "804fe9d2f9d675b2542f3b9b0b275afe5f95c5871a03108289abf850634f5c02",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.572, DE 18 DE AGOSTO DE 2025.\nRevoga a Lei no 5.371, de 28 de dezembro de 2023, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Permissão de Uso de imóvel de propriedade do Município de Foz do Iguaçu à Associação de Produtores Rurais Familiar de Foz do Iguaçu - APROFFOZ e o Decreto no 32.153, de 28 de dezembro de 2023.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam revogados:\nI - a Lei no 5.371, de 28 de dezembro de 2023, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Permissão de Uso de imóvel de propriedade do Município de Foz do Iguaçu à Associação de Produtores Rurais Familiar de Foz do Iguaçu - APROFFOZ; e\nII - o Decreto no 32.153, de 28 de dezembro de 2023, que Outorga Permissão de Uso de imóvel de propriedade do Município de Foz do Iguaçu à Associação de Produtores Rurais Familiar de Foz do Iguaçu - APROFFOZ.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 18 de agosto de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos e1be7d9e-a50e-4dca-a8f3-9e5a9c0bfa29 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 18/08/2025 às 16:46:00 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 20/08/2025 às 10:32:38 Documento Código: e1be7d9e-a50e-4dca-a8f3-9e5a9c0bfa29 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=e1be7d9e-a50e-4dca-a8f3-9e5a9c0bfa29 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.572/2025 Assunto: REVOGA A LEI Nº 5.371, DE 28 DE DEZEMBRO DE 2023, QUE AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A OUTORGAR PERMISSÃO DE USO DE IMÓVEL DE PROPRIEDADE DO MUNICÍPIO DE FOZ DO IGUAÇU À ASSOCIAÇÃO DE PRODUTORES RURAIS FAMILIAR DE FOZ DO IGUAÇU - APROFFOZ E O DECRETO Nº 32.153, DE 28 DE DEZEMBRO DE 2023.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=e1be7d9e-a50e-4dca-a8f3-9e5a9c0bfa29 Hash do Documento Código para verificação:\ne1be7d9e-a50e-4dca-a8f3-9e5a9c0bfa29 824E8250AFA913C660897A4749A6FDDE7B7E28F4663C42BCA41BE68304CA05C0 Anexos 5572 - REVOGA A LEI 5371-2023 - APROFFOZ - MENSAGEM 029-2025.doc - 3571fd28-42a4-4c44-826f-8cc90bedfb94 5572 - REVOGA A LEI 5371-2023 - APROFFOZ - MENSAGEM 029-2025.pdf - 021c6e96-eef3-49b9-b07f-6fa6e418058f JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 20/08/2025 10:32:38 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 18/08/2025 16:46:00 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 21/08/2025 é(são) :\nPublicado no Diário Oficial Edição: 5289 - Data: 20/08/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.572, de 18 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05571",
+   "short": "Lei 5571/2025",
+   "title": "Lei nº 5.571, de 18 de agosto de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3177",
+   "first_law": "lei-2025-05571",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3177/5571.pdf",
+     "sha256": "f4fa5f8403a843e5844a255d225f918b092fabf29312dfb4eb99f6f58dabb075",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.571, DE 18 DE AGOSTO DE 2025.\nRevoga a Lei no 5.365, de 28 de dezembro de 2023, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Permissão de Uso de imóvel de propriedade do Município de Foz do Iguaçu ao Sindicato de Guias de Turismo de Foz do Iguaçu - SINGTUR-FOZ e à Agência de Desenvolvimento Cultural e Turístico da Região Cataratas do Iguaçu e Caminhos ao Lago de Itaipu - ADETUR, para uso compartilhado e o Decreto no 32.148, de 28 de dezembro de 2023.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam revogados:\nI - a Lei no 5.365, de 28 de dezembro de 2023, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Permissão de Uso de imóvel de propriedade do Município de Foz do Iguaçu ao Sindicato de Guias de Turismo de Foz do Iguaçu - SINGTUR-FOZ e à Agência de Desenvolvimento Cultural e Turístico da Região Cataratas do Iguaçu e Caminhos ao Lago de Itaipu - ADETUR, para uso compartilhado, de uma sala anexa ao Centro de Atendimento ao Turista - CAT, localizada na Avenida das Cataratas, edificada no imóvel objeto da Matrícula no 55.836, do 2o Ofício do Cartório de Registro de Imóveis, nesta cidade, Município e Comarca, de propriedade do Município de Foz do Iguaçu; e\nII - o Decreto no 32.148, de 28 de dezembro de 2023, que Outorga Permissão de Uso de imóvel de propriedade do Município de Foz do Iguaçu ao Sindicato de Guias de Turismo de Foz do Iguaçu - SINGTUR-FOZ e à Agência de Desenvolvimento Cultural e Turístico da Região Cataratas do Iguaçu e Caminhos ao Lago de Itaipu - ADETUR, para uso compartilhado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 18 de agosto de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos 6869da95-b207-418d-92f1-91c986ccb2c9 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 18/08/2025 às 16:46:00 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 20/08/2025 às 10:32:41 Documento Código: 6869da95-b207-418d-92f1-91c986ccb2c9 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=6869da95-b207-418d-92f1-91c986ccb2c9 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.571/2025 Assunto: REVOGA A LEI Nº 5.365, DE 28 DE DEZEMBRO DE 2023, QUE AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A OUTORGAR PERMISSÃO DE USO DE IMÓVEL DE PROPRIEDADE DO MUNICÍPIO DE FOZ DO IGUAÇU AO SINDICATO DE GUIAS DE TURISMO DE FOZ DO IGUAÇU - SINGTUR-FOZ E À AGÊNCIA DE DESENVOLVIMENTO CULTURAL E TURÍSTICO DA REGIÃO CATARATAS DO IGUAÇU E CAMINHOS AO LAGO DE ITAIPU - ADETUR, PARA USO COMPARTILHADO E O DECRETO Nº 32.148, DE 28 DE DEZEMBRO DE 2023.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=6869da95-b207-418d-92f1-91c986ccb2c9 Hash do Documento Código para verificação:\n6869da95-b207-418d-92f1-91c986ccb2c9 96B86F62E2E3BB259622777910FA3E076C3084CC8ECEB222DB4AF8D6DF4F40E4 Anexos 5571 - REVOGA A LEI Nº 5365-2023 - PERMISSÃO DE USO SINGTUR E ADETUR - MI 21407-2025 - MENSAGEM 022-2025..docx - 76c72515-6294-45c2-97a3-e1aa47ffd9c1 5571 - REVOGA A LEI Nº 5365-2023 - PERMISSÃO DE USO SINGTUR E ADETUR - MI 21407-2025 - MENSAGEM 022-2025.pdf - eb4a6458-f67a-46cf-9920-fed66348e618 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 20/08/2025 10:32:41 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 18/08/2025 16:46:00 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 21/08/2025 é(são) :\nPublicado no Diário Oficial Edição: 5289 - Data: 20/08/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.571, de 18 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05570",
+   "short": "Lei 5570/2025",
+   "title": "Lei nº 5.570, de 18 de agosto de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3176",
+   "first_law": "lei-2025-05570",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3176/5570.pdf",
+     "sha256": "b5fd8789950294b4b99266d2488b4784a8339a4c8fb8cea497a6286fb6156836",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.570, DE 18 DE AGOSTO DE 2025.\nAutoriza o Chefe do Poder Executivo Municipal a conceder reajuste salarial nos vencimentos e proventos dos servidores públicos do Quadro Próprio do Magistério constante na Lei no 4.362, de 17 de agosto de 2015 e Lei Complementar no 331, de 5 de junho de 2020.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o Chefe do Poder Executivo Municipal autorizado a conceder, com efeitos financeiros a partir de 1o de setembro de 2025, reajuste salarial no percentual de 0,95% (zero vírgula noventa e cinco por cento), na Tabela de Vencimentos do Quadro de Referências e Vencimentos do Quadro Próprio do Magistério constante no Anexo I da Lei no 4.362, de 17 de agosto de 2015 e aos Professores contratados sob a égide da Lei Complementar no 331, de 5 de junho de 2020.\n§ 1o O percentual previsto no caput deste artigo corresponde à diferença apurada da reposição da perda salarial de 5,32% (cinco vírgula trinta e dois por cento), medida pelo Índice Nacional de Preços ao Consumidor - INPC - divulgado pelo Instituto Brasileiro de Geografia e Estatística - IBGE - acumulado referente ao período de maio de 2024 a abril de 2025, concedido pela Lei no 5.545, de 26 de maio de 2025 e o percentual de 6,27% (seis vírgula vinte e sete por cento) do Piso Nacional do Magistério reajustado pela Portaria MEC no 77, de 29 de janeiro de 2025, do Ministério da Educação.\n§ 2o O percentual de que trata o caput deste artigo aplica-se também sobre os proventos dos inativos e pensionistas amparados pela Lei Complementar no 393, de 30 de março de 2023 (paritários).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O percentual de que trata o art. 1o desta Lei não será cumulativo, tendo por base de cálculo a tabela do Quadro Financeiro de Referências e Vencimentos do Quadro Próprio do Magistério Público Municipal vigente na competência abril/2025, imediatamente anterior à aplicação do reajuste de 5,32% (cinco vírgula trinta e dois por cento), concedido pela Lei no 5.545, de 26 de maio de 2025.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 18 de agosto de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Silvana Garcia André Secretária Municipal da Educação b1a2b987-713b-4b09-ae88-7a492a16789a Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 18/08/2025 às 16:46:00, SILVANA GARCIA ANDRE - SECRETÁRIA MUNICIPAL DE EDUCAÇÃO - 18/08/2025 às 17:52:38 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 20/08/2025 às 10:32:41 Documento Código: b1a2b987-713b-4b09-ae88-7a492a16789a - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=b1a2b987-713b-4b09-ae88-7a492a16789a P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.570/2025 Assunto: AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A CONCEDER REAJUSTE SALARIAL NOS VENCIMENTOS E PROVENTOS DOS SERVIDORES PÚBLICOS DO QUADRO PRÓPRIO DO MAGISTÉRIO CONSTANTE NA LEI Nº 4.362, DE 17 DE AGOSTO DE 2015 E LEI COMPLEMENTAR Nº 331, DE 5 DE JUNHO DE 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.570, de 18 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05567",
+   "short": "Lei 5567/2025",
+   "title": "Lei nº 5.567, de 1 de agosto de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3155",
+   "first_law": "lei-2025-05567",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-01",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3155/5567.pdf",
+     "sha256": "963fe14df6267d71c5f27ef3c7d6f5777dfc97eba9765589cae116edd923761f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.567, DE 1° DE AGOSTO DE 2025.\nDispõe sobre a obrigatoriedade de implantação de mapas táteis em Braille nos estabelecimentos de grande circulação de pessoas no Município e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 1º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica obrigatória a instalação de mapas táteis em Braille nos estabelecimentos de grande circulação de pessoas no Município de Foz do Iguaçu, com o objetivo de promover a acessibilidade e autonomia das pessoas com deficiência visual.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Consideram-se estabelecimentos de grande circulação de pessoas, para os fins desta Lei:\nI - shoppings centers;\nII - supermercados;\nIII - hospitais e unidades de saúde;\nIV - terminais de transporte público;\nV - órgãos públicos municipais;\nVI - pontos turísticos e culturais, como as Cataratas do Iguaçu, o Marco das Três Fronteiras e a Usina Hidrelétrica de Itaipu;\nVII - Aeroporto Internacional de Foz do Iguaçu;\nVIII - instituições de ensino superior e técnico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os mapas táteis deverão conter, de maneira clara e acessível:\nI - localização de sanitários;\nII - setores e departamentos;\nIII - lojas e estabelecimentos comerciais;\nIV - balcões de atendimento;\nV - saídas de emergência;\nVI - informações relevantes à orientação do público;\nVII - indicação de rotas acessíveis em pontos turísticos e culturais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Além dos mapas táteis em Braille, os estabelecimentos abrangidos por esta Lei deverão implementar sistemas de sinalização sonora e vibratória em áreas críticas de orientação, como terminais de transporte público e pontos turísticos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Município, em parceria com entidades representativas das pessoas com deficiência visual, promoverá programas de capacitação para funcionários públicos e profissionais do setor privado, focados em acessibilidade e atendimento inclusivo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os estabelecimentos abrangidos por esta Lei poderão usufruir de incentivos fiscais, como redução de alíquotas de IPTU e ISSQN, caso realizem adaptações além das exigidas por esta legislação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os estabelecimentos mencionados terão o prazo de 180 (cento e oitenta) dias a partir da publicação desta Lei para se adequarem às exigências.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O descumprimento das disposições desta Lei sujeitará o infrator às seguintes penalidades:\nI - advertência por escrito, concedendo novo prazo de 30 (trinta) dias para adequação;\nII - multa de 4 (quatro) Unidades Fiscais de Foz do Iguaçu - UFFI por dia de descumprimento;\nIII - em caso de reincidência, a multa será elevada a até 25 (vinte e cinco) Unidades Fiscais de Foz do Iguaçu - UFFI\nIV - cassação do alvará de funcionamento em caso de persistência da infração.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 1° de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.567, de 1 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05566",
+   "short": "Lei 5566/2025",
+   "title": "Lei nº 5.566, de 29 de julho de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3124",
+   "first_law": "lei-2025-05566",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-30",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3124/5566.pdf",
+     "sha256": "621357f6ae8a7bb703f1b420f206efc3e0fc7bc22b11e359549dd85537b6ecd6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.566, DE 29 DE JULHO DE 2025.\nInstitui e inclui no Calendário de Eventos Oficiais do Município a \"Semana Municipal de conscientização contra o aborto ilegal e reafirmação do direito à vida\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituída e incluída no Calendário Oficial de Eventos do Município a \"Semana Municipal de conscientização contra o aborto ilegal e reafirmação do direito à vida\", que será realizada, anualmente, na primeira semana do mês de outubro, encerrando-se no dia 8 de outubro, data essa em que é celebrado o Dia Nacional do Direito à Vida.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A Administração Municipal promoverá eventos alusivos à data, com a participação da coletividade e da sociedade civil organizada, com o objetivo de valorizar e defender o direito à vida e propiciar o debate e a formação de uma consciência social sobre os impactos físicos, mentais e sociais que o aborto gera na sociedade como um todo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Trinta dias antes da data prevista no art. 1o, no mínimo, o Chefe do Poder Executivo constituirá comissão para elaborar e coordenar a programação da Semana Municipal criada por esta Lei, que integrará o Calendário Oficial do Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o O Chefe do Poder Executivo fica autorizado a celebrar os convênios que se fizerem necessários à execução desta Lei, em especial com entidades públicas e privadas que atuam na defesa da vida e dos direitos fundamentais da pessoa, para a promoção dos eventos comemorativos da Semana Municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o As despesas decorrentes da execução desta Lei correrão a conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6o",
+       "kind": "article",
+       "text": "Art. 6o O Chefe do Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias contados de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7o",
+       "kind": "article",
+       "text": "Art. 7o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 29 de julho de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos João Eduardo de Lira Zisman Secretário Municipal de Comunicação e Relações Institucionais Fábio de Mello Responsável pela Secretaria Municipal da Saúde 57374365-71b3-459c-bd8c-acf333aeac97 Autenticado com certificado digital por JOAO EDUARDO DE LIRA ZISMAN - SECRETÁRIO MUNICIPAL DE COMUNICAÇÃO E RELAÇÕES INSTITUCIONAIS - 29/07/2025 às 14:39:30, FABIO DE MELLO - RESPONSÁVEL PELA SECRETARIA MUNICIPAL DA SAÚDE - 29/07/2025 às 15:36:43, LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 29/07/2025 às 16:06:37 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 30/07/2025 às 12:38:48 Documento Código: 57374365-71b3-459c-bd8c-acf333aeac97 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=57374365-71b3-459c-bd8c-acf333aeac97 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.566/2025 Assunto: INSTITUI E INCLUI NO CALENDÁRIO DE EVENTOS OFICIAIS DO MUNICÍPIO A \"SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO CONTRA O ABORTO ILEGAL E REAFIRMAÇÃO DO DIREITO À VIDA\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=57374365-71b3-459c-bd8c-acf333aeac97 Hash do Documento Código para verificação:\n57374365-71b3-459c-bd8c-acf333aeac97 7984E2C338A881472ED482C978A28BD2AF4358D4559533296A98D8E30F681C7E Anexos 5566 - SEMANA DE CONSCIENTIZAÇÃO DO ABORTO ILEGAL - PL 131-2023 - CABO CASSOL..docx - 2ed540df-e6d4-4645-bfcb-9d0283693433 PL 131-2023 - CABO CASSOL.pdf - 9e24b284-bc19-4933-a35c-a6358ba6a6bb 5566 - SEMANA DE CONSCIENTIZAÇÃO DO ABORTO ILEGAL - PL 131-2023 - CABO CASSOL.pdf - dfb0acca-74a5-495c-a195-3fda5a2e42ee DESPACHO SMAD - MEMORANDO INTERNO- Nº 49870-2025.pdf - c5b0ec1e-ba30-412a-8ac9-5c277eca69f9 MANIFESTAÇÃO SMSA - MEMORANDO INTERNO- Nº 52169-2025.pdf - ea46705e-bbed-41dc-997f-e9311c70f20d MANIFESTAÇÃO SMCI - MEMORANDO INTERNO- Nº 54198-2025.pdf - 3cff0295-8867-4987-9400-54b0f0b9cf90 MANIFESTAÇÃO PGM - MEMORANDO INTERNO- Nº 52124-2025.pdf - 99610893-bed3-40ea-80f2-13ba86c31ea8 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 30/07/2025 12:38:48 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 29/07/2025 16:06:37 - OK Tipo: Assinatura Digital JOAO EDUARDO DE LIRA ZISMAN (Signatário) - CPF: ***75775404** em 29/07/2025 14:39:30 - OK Tipo: Assinatura Digital FABIO DE MELLO (Signatário) - CPF: ***34638984** em 29/07/2025 15:36:43 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 31/07/2025 é(são) :\nPublicado no Diário Oficial Edição: 5274 - Data: 30/07/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.566, de 29 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05563",
+   "short": "Lei 5563/2025",
+   "title": "Lei nº 5.563, de 23 de julho de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3072",
+   "first_law": "lei-2025-05563",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-25",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3072/5563.pdf",
+     "sha256": "2ff7b4396f7de129f76b00576bb692100f3d3b06ddcd0e69d8a90372c9a80193",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.563, DE 23 DE JULHO DE 2025.\nDispõe acerca da implantação de código QR em todas as placas de obras públicas municipais para leitura e fiscalização eletrônica.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituída a implantação de Código de Barras Bidimensional - Código QR (Quick Response) em cada placa de obra pública municipal, que será disponibilizada eletronicamente, mediante acesso vinculado à página oficial da Prefeitura.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Durante o acesso à base de dados deverão constar, para fins de fiscalização e transparência pública, os empenhos, as notas fiscais e eventuais aditivos contratuais, sem prejuízo das seguintes informações sobre as obras:\nI - valor previsto da obra;\nII - população atendida;\nIII - nome da(s) empresa(s) executante(s) do contrato;\nIV - projeto arquitetônico com descrição das imagens;\nV - eventuais aditivos contratuais, com informações claras e precisas descrevendo a necessidade do aditivo;\nVI - data de previsão da conclusão da obra;\nVII - nome e matrícula do agente público responsável pela fiscalização da obra e do gestor do contrato.\nParágrafo único. O órgão municipal responsável pela fiscalização da obra deverá disponibilizar para consulta relatórios mensais sobre a execução e avanço da obra.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 23 de julho de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Luiz Ninoff Teixeira Secretário Municipal de Tecnologia, Inovação e Modernização Digital Thais Ramos Ribeiro Escobar Secretária Municipal de Obras 493f32b5-8eb6-42b3-bfcb-21e950016d9b Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 23/07/2025 às 17:25:04, JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 24/07/2025 às 07:17:11, THAIS RAMOS RIBEIRO ESCOBAR - SECRETÁRIA MUNICIPAL DE OBRAS - 24/07/2025 às 16:40:26 e LUIZ NINOFF TEIXEIRA - SECRETÁRIO MUNICIPAL DE TECNOLOGIA, INOVAÇÃO E MODERNIZAÇÃO DIGITAL (STIM) - 25/07/2025 às 08:26:48 Documento Código: 493f32b5-8eb6-42b3-bfcb-21e950016d9b - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=493f32b5-8eb6-42b3-bfcb-21e950016d9b P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.563/2025 Assunto: DISPÕE ACERCA DA IMPLANTAÇÃO DE CÓDIGO QR EM TODAS AS PLACAS DE OBRAS PÚBLICAS MUNICIPAIS PARA LEITURA E FISCALIZAÇÃO ELETRÔNICA.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=493f32b5-8eb6-42b3-bfcb-21e950016d9b Hash do Documento Código para verificação:\n493f32b5-8eb6-42b3-bfcb-21e950016d9b 03B7D257ED47993C0D7510C00E714A6BD26A31E754D4F84FA35BCCE39CF3F5F6 Anexos 5563 - CÓDIGO QR CODE NAS PLACAS DE OBRAS PÚBLICAS - PL 74-2025 - EVANDRO FERREIRA..docx - 9fb9f3eb-dff8-46fa-b003-2fb5c98e8db4 PL 74-2025 - EVANDRO FERREIRA.pdf - 60994b6b-a959-4bc1-9de7-e8ad3dcc1553 5563 - CÓDIGO QR CODE NAS PLACAS DE OBRAS PÚBLICAS - PL 74-2025 - EVANDRO FERREIRA.pdf - 4ed7eb57-a6fa-4f3e-a096-16cdb73b9ba5 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 24/07/2025 7:17:11 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 23/07/2025 17:25:04 - OK Tipo: Assinatura Digital THAIS RAMOS RIBEIRO ESCOBAR (Signatário) - CPF: ***80918959** em 24/07/2025 16:40:26 - OK Tipo: Assinatura Digital LUIZ NINOFF TEIXEIRA (Signatário) - CPF: ***39480662** em 25/07/2025 8:26:48 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 28/07/2025 é(são) :\nPublicado no Diário Oficial Edição: 5270 - Data: 25/07/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.563, de 23 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05562",
+   "short": "Lei 5562/2025",
+   "title": "Lei nº 5.562, de 23 de julho de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/3011",
+   "first_law": "lei-2025-05562",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-24",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/3011/5562.pdf",
+     "sha256": "c993631cfea9b654e75e59752fb3f4cfc6f03846fe2afa1fc1d0691305fb35b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.562, DE 23 DE JULHO DE 2025.\nEstabelece que o laudo médico que atesta o Diabetes Mellitus tipo 1 (DM1) tenha prazo de validade indeterminado no âmbito do Município e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica estabelecido que o laudo médico que atesta o diabetes mellitus tipo 1 (DM1) passa a ter prazo de validade indeterminado para todos os efeitos legais.\n§ 1o O laudo de que trata esta Lei poderá ser emitido por profissional da rede de saúde pública ou privada, observados os demais requisitos para a sua emissão estabelecidos na legislação pertinente.\n§ 2o O laudo de que trata esta Lei poderá ser apresentado às autoridades competentes por meio de cópia simples, desde que acompanhada do seu original, observado o disposto na Lei Federal no 13.726, de 8 de outubro de 2018.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 23 de julho de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Fábio de Mello Responsável pela Secretaria Municipal da Saúde ccc59fa1-79db-47cc-9036-7c97f212611b Autenticado com certificado digital por FABIO DE MELLO - SECRETARIO MUNICIPAL DA SAUDE E BEM ESTAR - 23/07/2025 às 17:22:37, LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 23/07/2025 às 17:23:22 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 24/07/2025 às 07:17:11 Documento Código: ccc59fa1-79db-47cc-9036-7c97f212611b - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=ccc59fa1-79db-47cc-9036-7c97f212611b P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.562/2025 Assunto: ESTABELECE QUE O LAUDO MÉDICO QUE ATESTA O DIABETES MELLITUS TIPO 1 (DM1) TENHA PRAZO DE VALIDADE INDETERMINADO NO ÂMBITO DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=ccc59fa1-79db-47cc-9036-7c97f212611b Hash do Documento Código para verificação:\nccc59fa1-79db-47cc-9036-7c97f212611b AFF23FE43F4902A96D867D3EF9196D2487F4054A83B984288EB018B78DD52A2D Anexos 5562 - LAUDO MÉDICO INDETERMINADO PARA DIABETES - PL 69-2025 - CABO CASSOL..docx - 1f4ef4c1-78df-4e70-9d62-b29dddc70788 PL 69-2023 - CABO CASSOL.pdf - 3247ae10-75fd-4f39-bffe-4c523b920687 5562 - LAUDO MÉDICO INDETERMINADO PARA DIABETES - PL 69-2025 - CABO CASSOL.pdf - f597d86a-d73d-4ddf-b9b7-b9716031b011 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 24/07/2025 7:17:11 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 23/07/2025 17:23:22 - OK Tipo: Assinatura Digital FABIO DE MELLO (Signatário) - CPF: ***34638984** em 23/07/2025 17:22:37 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/07/2025 é(são) :\nPublicado no Diário Oficial Edição: 5269 - Data: 24/07/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.562, de 23 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05557",
+   "short": "Lei 5557/2025",
+   "title": "Lei nº 5.557, de 14 de julho de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2834",
+   "first_law": "lei-2025-05557",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-15",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2834/5557.pdf",
+     "sha256": "d1ea43719793286960fb6f17209950b0793e813fd4e3827db592509543c751b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.557, DE 14 DE JULHO DE 2025.\nAltera a Lei no 2.262, de 25 de novembro de 1999, que Institui os \"Corredores Turísticos\" como Elemento de Estruturação e de Padronização do Espaço Turístico de Foz do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o A Lei no 2.262, de 25 de novembro de 1999, passa a vigorar com as seguintes alterações:\n\"Art. 2o [...] [...]\nXXX - o encontro da Avenida Tancredo Neves com a Avenida Araucária, no lado direito da via, até a interseção com a Rua Suindara. \" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 14 de julho de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Jin Bruno da Rosa Petrycoski Secretário Municipal de Turismo 99cc2f73-1c30-48ca-8fcf-2daaa8ac2bab Autenticado com certificado digital por JIN BRUNO DA ROSA PETRYCOSKI - SECRETÁRIO MUNICIPAL DE TURISMO - 14/07/2025 às 14:18:42, LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 14/07/2025 às 14:21:54 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 14/07/2025 às 16:08:47 Documento Código: 99cc2f73-1c30-48ca-8fcf-2daaa8ac2bab - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=99cc2f73-1c30-48ca-8fcf-2daaa8ac2bab P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.557/2025 Assunto: ALTERA A LEI Nº 2.262, DE 25 DE NOVEMBRO DE 1999, QUE INSTITUI OS \"CORREDORES TURÍSTICOS\" COMO ELEMENTO DE ESTRUTURAÇÃO E DE PADRONIZAÇÃO DO ESPAÇO TURÍSTICO DE FOZ DO IGUAÇU.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=99cc2f73-1c30-48ca-8fcf-2daaa8ac2bab Hash do Documento Código para verificação:\n99cc2f73-1c30-48ca-8fcf-2daaa8ac2bab 1D1E0CC50CA756D82794CB37AF6FC627C9BA799D1855D69BC748A2993D73AFAE Anexos 5557 - ALTERA LEI 2262-1999 - INCLUSÃO DO MERCADO MUNICIPAL - MI 72718-2024 - 11.04.25 - MENSAGEM 013-2025.doc - 975025fa-7e35-472d-bcf0-20a32ed4644e 5557 - ALTERA LEI 2262-1999 - INCLUSÃO DO MERCADO MUNICIPAL - MI 72718-2024 - 11.04.25 - MENSAGEM 013-2025.pdf - 2a5da4ab-aa5b-42fc-8d61-0836d6e05681 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 14/07/2025 16:08:47 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 14/07/2025 14:21:54 - OK Tipo: Assinatura Digital JIN BRUNO DA ROSA PETRYCOSKI (Signatário) - CPF: ***69725985** em 14/07/2025 14:18:42 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 16/07/2025 é(são) :\nPublicado no Diário Oficial Edição: 5262 - Data: 15/07/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.557, de 14 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05553",
+   "short": "Lei 5553/2025",
+   "title": "Lei nº 5.553, de 7 de julho de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2830",
+   "first_law": "lei-2025-05553",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-09",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2830/5553.pdf",
+     "sha256": "ac7f2d32d291dc3325b1cd63e6a09ae1b344e01506dac98c4c58e3a0180f4982",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.553, DE 7 DE JULHO DE 2025.\nAutoriza o Chefe do Poder Executivo Municipal a proceder à abertura de um Crédito Adicional Suplementar, no valor de R$ 123.000,00 (cento e vinte três mil reais) ao Orçamento do Instituto de Habitação de Foz do Iguaçu - FOZHABITA.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o Chefe do Poder Executivo Municipal autorizado a proceder à abertura de um Crédito Adicional Suplementar ao Orçamento do Instituto de Habitação de Foz do Iguaçu - FOZHABITA, no valor de R$ 123.000,00 (cento e vinte três mil reais), para reforço de dotações, na forma especificada no Anexo I desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Servirá de recurso para cobertura do crédito de que trata o art. 1o, na forma do art.\n43, parágrafo 1o, inciso III, da Lei Federal no 4.320, de 17 de março de 1964, os resultantes de anulação parcial ou total de dotações orçamentárias, ou de créditos adicionais, autorizados em lei, conforme Anexo II desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 7 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.553, de 7 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05552",
+   "short": "Lei 5552/2025",
+   "title": "Lei nº 5.552, de 7 de julho de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2829",
+   "first_law": "lei-2025-05552",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-09",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2829/5552.pdf",
+     "sha256": "34ba06e1c4f8dd35dc951acd67074946c79c47674748958c3081a5740eef8716",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.552, DE 7 DE JULHO DE 2025.\nAltera a Lei no 5.394, de 4 de abril de 2024, que Autoriza a extinção da Fundação Municipal de Saúde e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o A Lei no 5.394, de 4 de abril de 2024, passa a vigorar com a seguinte alteração:\n\"Art. 8o Fica estabelecido o prazo de até 365 (trezentos e sessenta e cinco) dias, a partir de 22 de junho de 2025, para a conclusão do processo de extinção da Fundação Municipal de Saúde.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 7 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.552, de 7 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05551",
+   "short": "Lei 5551/2025",
+   "title": "Lei nº 5.551, de 1 de julho de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2826",
+   "first_law": "lei-2025-05551",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-02",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2826/5551.pdf",
+     "sha256": "8b798b98ad549073b6831dea01a3cf7484e0f84d82eaee1fee63f2eb0ef58c1e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.551, DE 1o DE JULHO DE 2025.\nDeclara de Utilidade Pública a \"Associação dos Moradores e Amigos do COHAPAR III\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação dos Moradores e Amigos do COHAPAR III\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 1o de julho de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos a9ace4b7-0ea7-4115-ab54-3aa18a3c4662 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 01/07/2025 às 16:21:43 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 01/07/2025 às 16:41:06 Documento Código: a9ace4b7-0ea7-4115-ab54-3aa18a3c4662 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=a9ace4b7-0ea7-4115-ab54-3aa18a3c4662 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.551/2025 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO DOS MORADORES E AMIGOS DO COHAPAR III\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=a9ace4b7-0ea7-4115-ab54-3aa18a3c4662 Hash do Documento Código para verificação:\na9ace4b7-0ea7-4115-ab54-3aa18a3c4662 E85FB9064B08F86CFFFF46C031A94960F042C9383465C682562F1F1F82248E43 Anexos 5551 - UTILIDADE PÚBLICA ASSOCIAÇÃO DOS MORADORES E AMIGOS DO COHAPAR III - PL 53-2025 - YASMIN HACHEM..docx - ad6957e9-fb02-4729-9768-6d2e3d92f533 PL_53_2025.pdf - d0044aee-8f91-487e-9f08-610bf4ab7044 5551 - UTILIDADE PÚBLICA ASSOCIAÇÃO DOS MORADORES E AMIGOS DO COHAPAR III - PL 53-2025 - YASMIN HACHEM.pdf - b448ea69-afbd-44d5-a2dd-401313e3f7dd JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 01/07/2025 16:41:06 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 01/07/2025 16:21:43 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 03/07/2025 é(são) :\nPublicado no Diário Oficial Edição: 5253 - Data: 02/07/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.551, de 1 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05549",
+   "short": "Lei 5549/2025",
+   "title": "Lei nº 5.549, de 18 de junho de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2782",
+   "first_law": "lei-2025-05549",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-18",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2782/5549.pdf",
+     "sha256": "c122b1eef321876938e798c1d1217641f1c6915b3d18fc72c97ae975c7500235",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.549, DE 18 DE JUNHO DE 2025.\nProrroga, até 31 de dezembro de 2025, a vigência do Plano Municipal de Educação de Foz do Iguaçu - PME/FI -, aprovado por meio da Lei no 4.341, de 22 de junho de 2015.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica prorrogada, até 31 de dezembro de 2025, a vigência do Plano Municipal de Educação de Foz do Iguaçu - PME/FI -, aprovado pela Lei no 4.341, de 22 de junho de 2015.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 18 de junho de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Silvana Garcia André Secretária Municipal da Educação 20ad6f9f-8176-45a5-9d8e-f74969c92a8f Autenticado com certificado digital por SILVANA GARCIA ANDRE - SECRETÁRIA MUNICIPAL DA EDUCAÇÃO - 18/06/2025 às 15:28:48, LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 18/06/2025 às 16:00:54 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 18/06/2025 às 16:34:57 Documento Código: 20ad6f9f-8176-45a5-9d8e-f74969c92a8f - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=20ad6f9f-8176-45a5-9d8e-f74969c92a8f P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.549/2025 Assunto: PRORROGA, ATÉ 31 DE DEZEMBRO DE 2025, A VIGÊNCIA DO PLANO MUNICIPAL DE EDUCAÇÃO DE FOZ DO IGUAÇU - PME/FI -, APROVADO POR MEIO DA LEI NO 4.341, DE 22 DE JUNHO DE 2015.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=20ad6f9f-8176-45a5-9d8e-f74969c92a8f Hash do Documento Código para verificação:\n20ad6f9f-8176-45a5-9d8e-f74969c92a8f B4D9E30F8629E11CE7D44FF1AC1BE84826686AC0579212308F7438F74CCF5033 Anexos 5549 - PRORROGA PME - MI 27149-2025 - MENSAGEM 018-2025.doc - fea1809c-3c54-4779-9d8f-6dc6aadd18eb 5549 - PRORROGA PME - MI 27149-2025 - MENSAGEM 018-2025.pdf - 6a1c6663-2c1c-4ad0-91f1-7651443a5d4d JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 18/06/2025 16:34:57 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 18/06/2025 16:00:54 - OK Tipo: Assinatura Digital SILVANA GARCIA ANDRE (Signatário) - CPF: ***25894987** em 18/06/2025 15:28:48 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/06/2025 é(são) :\nPublicado no Diário Oficial Edição: 5246 - Data: 18/06/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.549, de 18 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05548",
+   "short": "Lei 5548/2025",
+   "title": "Lei nº 5.548, de 16 de junho de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2781",
+   "first_law": "lei-2025-05548",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-18",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2781/5548.pdf",
+     "sha256": "7a0a8ef90c1c90b69317e390d168baab26d2530edcbd80af4716c807c109234e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.548, DE 16 DE JUNHO DE 2025.\nDeclara de Utilidade Pública a \"Associação de Handebol de Foz do Iguaçu - AHANDFOZ\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação de Handebol de Foz do Iguaçu - AHANDFOZ\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 16 de junho de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos 49f92bfb-d1d4-491a-aeec-5a36bad55eb1 Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 17/06/2025 às 10:09:09 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 17/06/2025 às 17:53:40 Documento Código: 49f92bfb-d1d4-491a-aeec-5a36bad55eb1 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=49f92bfb-d1d4-491a-aeec-5a36bad55eb1 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.548/2025 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO DE HANDEBOL DE FOZ DO IGUAÇU - AHANDFOZ\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=49f92bfb-d1d4-491a-aeec-5a36bad55eb1 Hash do Documento Código para verificação:\n49f92bfb-d1d4-491a-aeec-5a36bad55eb1 16E7AFBADF280CD55D0B0A17F84FB376A5394C6646F3EA7E3CA03229FC250AB2 Anexos 5548 - UTILIDADE PÚBLICA ASSOCIAÇÃO DE HANDEBOL DE FOZ DO IGUAÇU - PL 37-2025 - YASMIN HACHEM..docx - 900ea70a-dc60-4b82-80af-9ddda44422d5 PL 37-2025 - YASMIN HACHEM.pdf - 01bb5567-5f61-4431-9d4b-8ce794e140e1 5548 - UTILIDADE PÚBLICA ASSOCIAÇÃO DE HANDEBOL DE FOZ DO IGUAÇU - PL 37-2025 - YASMIN HACHEM.pdf - e24ffc6a-2f33-43f7-b3b7-c0fadd4954a2 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 17/06/2025 17:53:40 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 17/06/2025 10:09:09 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/06/2025 é(são) :\nPublicado no Diário Oficial Edição: 5246 - Data: 18/06/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.548, de 16 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05546",
+   "short": "Lei 5546/2025",
+   "title": "Lei nº 5.546, de 26 de maio de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2600",
+   "first_law": "lei-2025-05546",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-29",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2600/5546.pdf",
+     "sha256": "7a000555d42854d89069631f49b91b1a95a60926739d8f0cbb552e987aff4c9e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.546, DE 26 DE MAIO DE 2025.\nDispõe sobre a afixação de placas, cartazes e similares nas unidades de saúde do Município com informações referentes aos canais de ouvidoria disponíveis para reclamações, sugestões ou elogios.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o As unidades de saúde municipais deverão afixar, em locais visíveis e de fácil acesso ao público, placas ou cartazes contendo informações claras sobre os canais de ouvidoria disponíveis, para que os cidadãos possam registrar suas manifestações relativas aos serviços prestados.\nParágrafo único. Os cartazes deverão incluir, no mínimo:\nI - o número de telefone da Ouvidoria Municipal de Saúde;\nII - o endereço eletrônico (e-mail ou site) para registro de manifestações;\nIII - o horário de funcionamento e atendimento da ouvidoria.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias, especificando:\nI - o formato, conteúdo e tamanho das placas ou cartazes;\nII - a forma de instalação em todas as unidades de saúde municipais;\nIII - os procedimentos administrativos para fiscalização do cumprimento da norma.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Os órgãos competentes da Administração Municipal serão responsáveis por fiscalizar o cumprimento desta Lei e aplicar as penalidades cabíveis em caso de descumprimento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 26 de maio de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Fábio de Mello Responsável pela Secretaria Municipal da Saúde 225a603e-e7af-488d-a1ec-6c9d79846b32 Autenticado com certificado digital por FABIO DE MELLO - RESPONSÁVEL PELA SECRETARIA MUNICIPAL DA SAÚDE - 28/05/2025 às 17:02:34, LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 28/05/2025 às 17:09:56 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 28/05/2025 às 18:12:06 Documento Código: 225a603e-e7af-488d-a1ec-6c9d79846b32 - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=225a603e-e7af-488d-a1ec-6c9d79846b32 P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.546/2025 Assunto: DISPÕE SOBRE A AFIXAÇÃO DE PLACAS, CARTAZES E SIMILARES NAS UNIDADES DE SAÚDE DO MUNICÍPIO COM INFORMAÇÕES REFERENTES AOS CANAIS DE OUVIDORIA DISPONÍVEIS PARA RECLAMAÇÕES, SUGESTÕES OU ELOGIOS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=225a603e-e7af-488d-a1ec-6c9d79846b32 Hash do Documento Código para verificação:\n225a603e-e7af-488d-a1ec-6c9d79846b32 4BE2A63A0A00B86CFCE99584044AE6E0B816B83543157C67FA7CB7FC082AB9F6 Anexos 5546 - AFIXAÇÃO DE PLACAS REFERENTES AOS CANAIS DE OUVIDORIA PARA RECLAMAÇÕES, SUGESTÕES OU ELOGIOS - PL 07-2025 - SIDNEI PRESTES..docx - 3f489d55-acd2-44b1-abd9-bcfbd4bd9b4a PL 07-2025 - SIDNEI PRESTES.pdf - 9d8c5f42-e297-4d83-aa9b-9383591e1a17 5546 - AFIXAÇÃO DE PLACAS REFERENTES AOS CANAIS DE OUVIDORIA PARA RECLAMAÇÕES, SUGESTÕES OU ELOGIOS - PL 07-2025 - SIDNEI PRESTES.pdf - d1151926-f442-4487-ab36-fd6ab4e01cb9 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 28/05/2025 18:12:06 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 28/05/2025 17:09:56 - OK Tipo: Assinatura Digital FABIO DE MELLO (Signatário) - CPF: ***34638984** em 28/05/2025 17:02:34 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 30/05/2025 é(são) :\nPublicado no Diário Oficial Edição: 5233 - Data: 29/05/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.546, de 26 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05545",
+   "short": "Lei 5545/2025",
+   "title": "Lei nº 5.545, de 26 de maio de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2554",
+   "first_law": "lei-2025-05545",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-26",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2554/5545.pdf",
+     "sha256": "04ad2bb25d21d74a99a8cbb1f0ef4d12e21c6f7687a8aaa25baf9b19439e6c7a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.545, DE 26 DE MAIO DE 2025.\nAutoriza o Chefe do Poder Executivo Municipal a conceder reposição salarial nos vencimentos e proventos dos servidores públicos municipais.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o Chefe do Poder Executivo Municipal autorizado a conceder reposição salarial no percentual de 5,32% (cinco vírgula trinta e dois por cento), nas Tabelas de Vencimentos do Quadro Geral de Cargos do Plano de Carreira dos Servidores do Município, com efeitos financeiros a partir de 1o de maio de 2025, a ser implantado e pago na competência de maio/2025.\n§ 1o O percentual de reajuste inflacionário previsto no caput deste artigo refere-se à recomposição da perda salarial medida pelo Índice Nacional de Preços ao Consumidor - INPC/IBGE - acumulado referente ao período de maio de 2024 a abril de 2025.\n§ 2o O percentual de que trata o caput deste artigo aplica-se também sobre os vencimentos dos servidores ocupantes dos cargos de provimento em comissão, funções gratificadas, aos servidores integrantes do Quadro em Extinção, para os funcionários regidos pela CLT, para os servidores contratados sob a égide da Lei Complementar no 331, de 5 de junho de 2020, servidores regidos pela Lei Complementar no 414, de 20 de dezembro de 2023, e sobre os proventos dos inativos e pensionistas amparados pela Lei Complementar no 393, de 30 de março de 2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 26 de maio de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos 236f9273-f1f5-42ea-bb67-cd8e002fdfca Autenticado com certificado digital por JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 26/05/2025 às 15:40:13 e LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 26/05/2025 às 15:55:27 Documento Código: 236f9273-f1f5-42ea-bb67-cd8e002fdfca - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=236f9273-f1f5-42ea-bb67-cd8e002fdfca P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.545/2025 Assunto: AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A CONCEDER REPOSIÇÃO SALARIAL NOS VENCIMENTOS E PROVENTOS DOS SERVIDORES PÚBLICOS MUNICIPAIS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=236f9273-f1f5-42ea-bb67-cd8e002fdfca Hash do Documento Código para verificação:\n236f9273-f1f5-42ea-bb67-cd8e002fdfca 062B0926DA6BA073D9C55788CBD7BDF016419D81E15E937A3EA863839DF3A480 Anexos 5545 - REPOSIÇÃO SALARIAL 2025 - SUBSTITUTIVO - 2 - MENSAGEM 025-2025..docx - 1e357b3b-b09b-47ec-92e1-f7c7cc989599 5545 - REPOSIÇÃO SALARIAL 2025 - SUBSTITUTIVO - 2 - MENSAGEM 025-2025.pdf - 6f148f7e-6213-4aea-8bb5-85b1ad260839 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 26/05/2025 15:40:13 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 26/05/2025 15:55:27 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 27/05/2025 é(são) :\nPublicado no Diário Oficial Edição: 5230 - Data: 26/05/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.545, de 26 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05542",
+   "short": "Lei 5542/2025",
+   "title": "Lei nº 5.542, de 7 de maio de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2534",
+   "first_law": "lei-2025-05542",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-08",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2534/5542.pdf",
+     "sha256": "a40f599b9ac1f0b3b3d2d538d72973de96acdf9e52813cf57488fce81062a04a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.542, DE 7 DE MAIO DE 2025.\nAltera a Lei no 4.116, de 30 de julho de 2013, que \"Regulamenta o sistema de transporte e prestação de serviços, através de motocicletas, denominado mototáxi no Município de Foz do Iguaçu e dá outras providências\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica alterado o § 3o do art. 19 da Lei no 4.116, de 30 de julho de 2013, que passa a ter a seguinte redação:\n\"Art. 19. [...] [...]\n§ 3o Vencido o prazo máximo da vida útil, o permissionário terá o prazo máximo de 180 (cento e oitenta) dias para substituição do veículo, com a apresentação do novo.\n[...]\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 7 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.542, de 7 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05541",
+   "short": "Lei 5541/2025",
+   "title": "Lei nº 5.541, de 23 de abril de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2476",
+   "first_law": "lei-2025-05541",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-25",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2476/5541.pdf",
+     "sha256": "0cb3638adcf80097291c35f2892a7c828953e8c6158d8f22e219a6304735393d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.541, DE 23 DE ABRIL DE 2025.\nDeclara de Utilidade Pública a \"ASSOCIAÇÃO PEGASUS\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"ASSOCIAÇÃO PEGASUS\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 23 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.541, de 23 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05540",
+   "short": "Lei 5540/2025",
+   "title": "Lei nº 5.540, de 16 de abril de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2457",
+   "first_law": "lei-2025-05540",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-23",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2457/5540.pdf",
+     "sha256": "ee98efbca4c895ab1718b5610ff33b93d03d13350948bad1a082d2cd1818977d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.540, DE 16 DE ABRIL DE 2025.\nInclui dispositivo na Lei no 2.442, de 24 de setembro de 2001, que Dispõe sobre a organização, composição e atribuições do Conselho Municipal de Turismo.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o A Lei no 2.442, de 24 de setembro de 2001, passa a vigorar acrescida da seguinte redação:\n\"Art. 4o [...] [...]\nXLV - 1 (um) representante do Sindicato de Contadores e Técnicos em Contabilidade de Foz do Iguaçu - SINCOFOZ;\n[...]\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 16 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.540, de 16 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05539",
+   "short": "Lei 5539/2025",
+   "title": "Lei nº 5.539, de 16 de abril de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2437",
+   "first_law": "lei-2025-05539",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-17",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2437/5539.pdf",
+     "sha256": "ef81142dcd171f2a07321310bde6cea65d8dea5023afecdd76f1db71179cea83",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.539, DE 16 DE ABRIL DE 2025.\nDispõe sobre a autorização para o pagamento de taxas federativas às Federações, Confederações e Municípios demandantes dos Jogos Oficiais do governo do Estado do Paraná e demais competições esportivas e campeonatos.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o Município de Foz do Iguaçu autorizado a efetuar o pagamento de despesas decorrentes da participação em modalidades esportivas às Federações, Confederações e Municípios demandantes dos Jogos Oficiais do Governo do Estado do Paraná e demais competições esportivas e campeonatos.\nParágrafo único. O disposto no caput deste artigo refere-se a taxas federativas destinadas às inscrições, transferências de atletas, filiação, registros de atletas, anuidades, taxas de arbitragem e demais despesas que viabilizam a participação dos atletas de Foz do Iguaçu em competições esportivas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para fins de cumprimento desta Lei, limita-se o valor anual a R$ 500.000,00 (quinhentos mil reais), cabendo a gestão e o controle à Secretaria Municipal de Esporte, Lazer, Juventude e Melhor Idade, podendo fazer uso de recursos do Fundo Municipal de Esporte e Lazer.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o As despesas decorrentes da aplicação desta Lei serão custeadas pelas dotações orçamentárias destinadas ao desenvolvimento do esporte no Município, conforme estabelecido na Lei Orçamentária Anual.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 16 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.539, de 16 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05538",
+   "short": "Lei 5538/2025",
+   "title": "Lei nº 5.538, de 15 de abril de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2430",
+   "first_law": "lei-2025-05538",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-16",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2430/5538.pdf",
+     "sha256": "14fa40bb47cc6d63b07ab2c2bc10dafe36d4104a7e3bf52175af52329cfee6fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.538, DE 15 DE ABRIL DE 2025.\nDeclara de Utilidade Pública a \"Associação Famílias Unidas pela Trissomia 21\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação Famílias Unidas pela Trissomia 21\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 15 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.538, de 15 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
