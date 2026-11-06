@@ -1,0 +1,1782 @@
+{
+ "country": {
+  "code": "BR-PR-FOZ-DO-IGUACU",
+  "name": "Foz do Iguaçu",
+  "slug": "brazil-foz-do-iguacu-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Foz do Iguaçu (SAPL)",
+   "email": "sapl@fozdoiguacu.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Foz do Iguaçu, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fozdoiguacu.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Foz do Iguaçu, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Foz do Iguaçu, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fozdoiguacu.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "34 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2025-00443": {
+   "label": "Lei Complementar nº 443, de 7 de abril de 2025",
+   "title": "Revoga dispositivo da Lei Complementar nº 7, de 18 de novembro de 1991, que \"Dispõe sobre a utilização dos logradouros públicos no município de Foz do Iguaçu, o bem-estar, a ordem, os costumes e a segurança pública, estabelece normas de proteção e conservação do meio ambiente, observadas as normas federais e estaduais relativas às matérias, e revoga a Lei nº 1.780/80\".",
+   "kind": "law",
+   "enacted": "2025-04-07",
+   "published": "2025-04-08",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2338",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05535": {
+   "label": "Lei nº 5.535, de 1 de abril de 2025",
+   "title": "Declara de Utilidade Pública a \"Associação Religiosa de Matriz Africana de Foz do Iguaçu - AREMAFI\".",
+   "kind": "law",
+   "enacted": "2025-04-01",
+   "published": "2025-04-03",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2327",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05533": {
+   "label": "Lei nº 5.533, de 19 de março de 2025",
+   "title": "Acresce vagas na Lei nº 4.362, de 17 de agosto de 2015, que Dispõe sobre a reestruturação do Plano de Cargos, Carreira e Remuneração dos Profissionais da Educação Básica da Rede Pública Municipal de Ensino do Município de Foz do Iguaçu. Mensagem nº 011/2025",
+   "kind": "law",
+   "enacted": "2025-03-19",
+   "published": "2025-03-19",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2297",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05530": {
+   "label": "Lei nº 5.530, de 20 de fevereiro de 2025",
+   "title": "Altera dispositivo na Lei nº 1.562, de 11 de abril de 1991, que \"Altera a legislação de transporte turístico e Foz do Iguaçu e revoga a Lei nº 1.369/87.\"",
+   "kind": "law",
+   "enacted": "2025-02-20",
+   "published": "2025-02-21",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2239",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05529": {
+   "label": "Lei nº 5.529, de 20 de fevereiro de 2025",
+   "title": "Dispõe sobre a isenção do pagamento da taxa de vistoria para veículos 0km utilizados como táxis, veículos de turismo e mototáxis no município de Foz do Iguaçu no ano de sua aquisição, conforme especifica.",
+   "kind": "law",
+   "enacted": "2025-02-20",
+   "published": "2025-02-21",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2238",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00441": {
+   "label": "Lei Complementar nº 441, de 20 de fevereiro de 2025",
+   "title": "Altera dispositivo na Lei Complementar nº 223, de 1º de setembro de 2014, que \"Dispõe sobre o serviço público de transporte por táxi, atividade de interesse público que consiste no transporte de passageiros em veículo de aluguel a taxímetro, e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2025-02-20",
+   "published": "2025-02-21",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2237",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05528": {
+   "label": "Lei nº 5.528, de 23 de janeiro de 2025",
+   "title": "Dispõe sobre a instituição de datas comemorativas.",
+   "kind": "law",
+   "enacted": "2025-01-23",
+   "published": "2025-01-24",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2236",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05526": {
+   "label": "Lei nº 5.526, de 15 de janeiro de 2025",
+   "title": "Altera a Lei nº 5.027, de 27 de setembro de 2021, que \"Dispõe sobre a reestruturação do Conselho Municipal da Juventude - CMJ\", para maior inclusão e representatividade dos jovens.",
+   "kind": "law",
+   "enacted": "2025-01-15",
+   "published": "2025-01-16",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2234",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05525": {
+   "label": "Lei nº 5.525, de 15 de janeiro de 2025",
+   "title": "Altera a Lei nº 4.331, de 14 de maio de 2015, que \"Dispõe sobre a obrigatoriedade da presença de doula durante o pré-parto, parto e pós-parto imediato, sempre que solicitada pela parturiente\".",
+   "kind": "law",
+   "enacted": "2025-01-15",
+   "published": "2025-01-16",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2233",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05524": {
+   "label": "Lei nº 5.524, de 15 de janeiro de 2025",
+   "title": "Altera a Lei nº 4.598, de 14 de março de 2018, que \"Altera a estrutura instituída pela Lei nº 3.515, de 19 de dezembro de 2008, que 'Cria a Controladoria Geral do Município de Foz do Iguaçu e dispõe sobre o Sistema de Controle Interno Municipal nos termos do art. 31, da Constituição Federal, art. 59, da Lei Complementar nº 101, de 4 de maio de 2000 e Lei Orgânica do Município'\". Mensagem nº 002/2025",
+   "kind": "law",
+   "enacted": "2025-01-15",
+   "published": "2025-01-15",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2232",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05522": {
+   "label": "Lei nº 5.522, de 9 de janeiro de 2025",
+   "title": "Altera a Lei nº 5.159, de 21 de setembro de 2022, que \"Dispõe sobre os requisitos de investidura e atribuições dos cargos de provimento em comissão e das funções gratificadas da Câmara Municipal de Foz do Iguaçu\".",
+   "kind": "law",
+   "enacted": "2025-01-09",
+   "published": "2025-01-09",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2230",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05521": {
+   "label": "Lei nº 5.521, de 9 de janeiro de 2025",
+   "title": "Altera a Lei nº 5.159, de 21 de setembro de 2022, que \"Dispõe sobre os requisitos de investidura e atribuições dos cargos de provimento em comissão e das funções gratificadas da Câmara Municipal de Foz do Iguaçu\", para reestruturar as atribuições do Ouvidor Parlamentar.",
+   "kind": "law",
+   "enacted": "2025-01-09",
+   "published": "2025-01-09",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2229",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05519": {
+   "label": "Lei nº 5.519, de 20 de dezembro de 2024",
+   "title": "Acresce dispositivo na Lei nº 5.357, de 27 de dezembro de 2023, Cria o Programa de Gestão do Patrimônio Imobiliário de Foz do Iguaçu - PGPI/FI - e autoriza a Desafetação de Imóveis Públicos Dominicais para fins de alienação. Mensagem nº 072/2024",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-23",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2227",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05517": {
+   "label": "Lei nº 5.517, de 20 de dezembro de 2024",
+   "title": "Altera a Lei nº 4.988, de 8 de junho de 2021, que \"Autoriza o Chefe do Poder Executivo Municipal a outorgar Cessão de Uso de imóveis de propriedade do Município ao 9º Grupamento de Bombeiros, da Polícia Militar do Estado do Paraná - PMPR\". Mensagem nº 075/2024",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-23",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2225",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05515": {
+   "label": "Lei nº 5.515, de 20 de dezembro de 2024",
+   "title": "Autoriza a desafetação e afetação de áreas situadas no quadro urbano do Município e Comarca de Foz do Iguaçu. Mensagem nº 040/2024",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-23",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2223",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05513": {
+   "label": "Lei nº 5.513, de 20 de dezembro de 2024",
+   "title": "Declara de Utilidade Pública a \"Associação Kashikoi de Karatê Shotokan\".",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2221",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05512": {
+   "label": "Lei nº 5.512, de 20 de dezembro de 2024",
+   "title": "Institui e inclui no Calendário Oficial de Eventos do Município a Ecoflores - Feira de Flores Ornamentais.",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2220",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05511": {
+   "label": "Lei nº 5.511, de 20 de dezembro de 2024",
+   "title": "Declara de Utilidade Pública a \"Liga das Atléticas da Fronteira\".",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2219",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05510": {
+   "label": "Lei nº 5.510, de 20 de dezembro de 2024",
+   "title": "Declara de Utilidade Pública a \"Associação Família Solidária Feliz de Foz do Iguaçu - PR\".",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2218",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05509": {
+   "label": "Lei nº 5.509, de 20 de dezembro de 2024",
+   "title": "Declara de Utilidade Pública a \"Associação Turma do João\".",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2217",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05507": {
+   "label": "Lei nº 5.507, de 20 de dezembro de 2024",
+   "title": "Declara de Utilidade Pública a \"Maestro Esporte Clube - Maestro da Bola\".",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2215",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05506": {
+   "label": "Lei nº 5.506, de 20 de dezembro de 2024",
+   "title": "Declara de Utilidade Pública a \"ONG Esportiva Alvorada\".",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2214",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05505": {
+   "label": "Lei nº 5.505, de 20 de dezembro de 2024",
+   "title": "Declara de Utilidade Pública a \"Associação Marcial Iguaçuense de Thaikido Academia Morales - AMITAM\".",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2213",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00440": {
+   "label": "Lei Complementar nº 440, de 20 de dezembro de 2024",
+   "title": "Dispõe sobre o parcelamento dos débitos relativos à contribuição previdenciária incidente sobre a verba do adicional por decênio - cota segurado - junto ao RPPS a título de ressarcimento ao Município.",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2284",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00439": {
+   "label": "Lei Complementar nº 439, de 20 de dezembro de 2024",
+   "title": "Altera dispositivos da Lei Complementar nº 107, de 19 de abril de 2006, que \"Dispõe sobre a reestruturação do Regime Próprio de Previdência do Município de Foz do Iguaçu, cria o FOZ PREVIDÊNCIA, altera dispositivos da Lei Complementar nº 17, de 30 de agosto de 1993, e dá outras providências. Mensagem nº 077/2024.",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2283",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05504": {
+   "label": "Lei nº 5.504, de 19 de dezembro de 2024",
+   "title": "Institui e inclui no Calendário Oficial de Eventos do Município de Foz do Iguaçu o \"Dia da Conscientização da Apraxia de Fala na Infância\".",
+   "kind": "law",
+   "enacted": "2024-12-19",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2212",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05503": {
+   "label": "Lei nº 5.503, de 19 de dezembro de 2024",
+   "title": "Declara de Utilidade Pública a \"Associação Mãos Vivas\".",
+   "kind": "law",
+   "enacted": "2024-12-19",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2211",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05502": {
+   "label": "Lei nº 5.502, de 19 de dezembro de 2024",
+   "title": "Declara de Utilidade Pública a \"Associação dos Moradores da Vila C Velha - Itaipu C\".",
+   "kind": "law",
+   "enacted": "2024-12-19",
+   "published": "2024-12-20",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2210",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05501": {
+   "label": "Lei nº 5.501, de 19 de dezembro de 2024",
+   "title": "Altera a Lei nº 5.275, de 3 de agosto de 2023, que \"Autoriza a exploração do serviço público de loterias no Município de Foz do Iguaçu, denominado Loteria de Foz do Iguaçu -LOTOESTE.\"",
+   "kind": "law",
+   "enacted": "2024-12-19",
+   "published": "2024-12-19",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2209",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05500": {
+   "label": "Lei nº 5.500, de 16 de dezembro de 2024",
+   "title": "Institui o uso do \"Cordão Tulipa Vermelha\" como instrumento auxiliar de orientação para identificação de pessoas com a Doença de Parkinson.",
+   "kind": "law",
+   "enacted": "2024-12-16",
+   "published": "2024-12-18",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2208",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05498": {
+   "label": "Lei nº 5.498, de 16 de dezembro de 2024",
+   "title": "Dispõe sobre a proibição de acesso ao benefício do Auxílio Aluguel no município para pessoas condenadas por maus-tratos contra animais.",
+   "kind": "law",
+   "enacted": "2024-12-16",
+   "published": "2024-12-18",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2206",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05497": {
+   "label": "Lei nº 5.497, de 13 de dezembro de 2024",
+   "title": "Declara de Utilidade Pública a \"Associação Mansão das Artes\".",
+   "kind": "law",
+   "enacted": "2024-12-13",
+   "published": "2024-12-13",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2199",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05495": {
+   "label": "Lei nº 5.495, de 4 de dezembro de 2024",
+   "title": "Institui e inclui no Calendário Oficial de Eventos do Município de Foz do Iguaçu o mês \"Foz junto com a Melhor Idade\", conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-12-04",
+   "published": "2024-12-05",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2185",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00437": {
+   "label": "Lei Complementar nº 437, de 3 de dezembro de 2024",
+   "title": "Altera a Lei Complementar nº 244, de 10 de novembro de 2015, que \"Dispõe sobre o serviço de transporte escolar privado no âmbito do município de Foz do Iguaçu\".",
+   "kind": "law",
+   "enacted": "2024-12-03",
+   "published": "2024-12-04",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2184",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2025-00443",
+   "short": "LC 443/2025",
+   "title": "Lei Complementar nº 443, de 7 de abril de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2338",
+   "first_law": "lc-2025-00443",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-08",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2338/443_-_promulgada.pdf",
+     "sha256": "7baae305e5a4bd3d076162ca3157e8f9a7f8fc2d0390cb40eba6082c3ff8ca30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 443, DE 7 DE ABRIL DE 2025.\nRevoga dispositivo da Lei Complementar nº 7, de 18 de novembro de 1991, que \"Dispõe sobre a utilização dos logradouros públicos no município de Foz do Iguaçu, o bem-estar, a ordem, os costumes e a segurança pública, estabelece normas de proteção e conservação do meio ambiente, observadas as normas federais e estaduais relativas às matérias, e revoga a Lei nº 1.780/80\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo, nos termos dos §§ 1º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica revogado o § 5º do art. 87-A da Lei Complementar nº 7, de 18 de novembro de 1991:\n\"Art. 87-A. [...] [...]\n§ 5º REVOGADO\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica revogada a Lei Complementar nº 428, de 10 de maio de 2024.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 7 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 443, de 7 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05535",
+   "short": "Lei 5535/2025",
+   "title": "Lei nº 5.535, de 1 de abril de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2327",
+   "first_law": "lei-2025-05535",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-03",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2327/5535.pdf",
+     "sha256": "93caad3736ee74cc60298ee183b6e6d6e1f96bedd218e4021ea723f72cc89901",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.535, DE 1o DE ABRIL DE 2025.\nDeclara de Utilidade Pública a \"Associação Religiosa de Matriz Africana de Foz do Iguaçu - AREMAFI\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação Religiosa de Matriz Africana de Foz do Iguaçu - AREMAFI\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 1o de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.535, de 1 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05533",
+   "short": "Lei 5533/2025",
+   "title": "Lei nº 5.533, de 19 de março de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2297",
+   "first_law": "lei-2025-05533",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-19",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2297/5533.pdf",
+     "sha256": "ea027818505bc51ca008b29102b823c45cd6c019436aa1b9b3723031e42f9384",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.533, DE 19 DE MARÇO DE 2025.\nAcresce vagas na Lei no 4.362, de 17 de agosto de 2015, que Dispõe sobre a reestruturação do Plano de Cargos, Carreira e Remuneração dos Profissionais da Educação Básica da Rede Pública Municipal de Ensino do Município de Foz do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam acrescidas 100 (cem) vagas ao cargo de Professor de Educação Infantil - Nível I, constante na Tabela \"B\" do Anexo III da Lei no 4.362 de 17 de agosto de 2015, que passa a vigorar com a seguinte redação:\n\"ANEXO III [...] TABELA \"B\" JORNADA SEMANAL DE 40 HORAS Cargo de Ingresso Referência Inicial Número de Vagas Professor de Educação Infantil - Nível I [...] 1100 [...] [...] [...] \" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 19 de março de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos 60200095-bf46-43dc-8fe6-99e3854ad51b Autenticado com certificado digital por LARISSA FERREIRA - SECRETÁRIA MUNICIPAL DA ADMINISTRAÇÃO E RECURSOS HUMANOS - 19/03/2025 às 14:57:35 e JOAQUIM SILVA E LUNA - PREFEITO MUNICIPAL - 19/03/2025 às 15:10:32 Documento Código: 60200095-bf46-43dc-8fe6-99e3854ad51b - consulta à autenticidade em https://sistemas.pmfi.pr.gov.br/RP/SIDPublico/verificar?codigo=60200095-bf46-43dc-8fe6-99e3854ad51b P r e f e i t u r a d e F o z d o I g u a ç u PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.533/2025 Assunto: ACRESCE VAGAS NA LEI Nº 4.362, DE 17 DE AGOSTO DE 2015, QUE DISPÕE SOBRE A REESTRUTURAÇÃO DO PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO BÁSICA DA REDE PÚBLICA MUNICIPAL DE ENSINO DO MUNICÍPIO DE FOZ DO IGUAÇU.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=60200095-bf46-43dc-8fe6-99e3854ad51b Hash do Documento Código para verificação:\n60200095-bf46-43dc-8fe6-99e3854ad51b 79AE3D4D226F8EE3AA7A7C0AFAEE87EA3C5C894B0F9C1E8071D8219D7A6BCE67 Anexos 5533 - ALTERA LEI 4362-2015 - AMPLIA VAGAS PROFESSOR DE EDUCAÇÃO INFANTIL - NIVEL I - MI 13288-2025 - MENSAGEM 011-2025.doc - 60ddb749-19c9-4aa5-b01e-077936bff7a7 5533 - ALTERA LEI 4362-2015 - AMPLIA VAGAS PROFESSOR DE EDUCAÇÃO INFANTIL - NIVEL I - MI 13288-2025 - MENSAGEM 011-2025.pdf - 5ee82b98-a18a-4fa5-82a4-977deb7278b3 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 19/03/2025 15:10:32 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 19/03/2025 14:57:35 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 20/03/2025 é(são) :\nPublicado no Diário Oficial Edição: 5184 - Data: 19/03/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.533, de 19 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05530",
+   "short": "Lei 5530/2025",
+   "title": "Lei nº 5.530, de 20 de fevereiro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2239",
+   "first_law": "lei-2025-05530",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-21",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2239/lei_ordinaria-5530-2025.pdf",
+     "sha256": "ec9cc57771ad4b36930900c65adfc20ab2cf3cea5d77d8d1a8fe1110ec51d4aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.530, DE 20 DE FEVEREIRO DE 2025.\nAltera dispositivo na Lei nº 1.562, de 11 de abril de 1991, que \"Altera a legislação de transporte turístico e Foz do Iguaçu e revoga a Lei nº 1.369/87.\"\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 7º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O parágrafo único do art. 19 da Lei nº 1.562, de 11 de abril de 1991, passa a vigorar com a seguinte redação:\n\"Art. 19 [...]\nParágrafo único. É vedado igualmente aos veículos desempenhar qualquer atividade com a finalidade de lucro estranha ao transporte de passageiros caracterizada por esta Lei, podendo, no entanto, serem utilizados para uso pessoal quando não estiverem prestando serviços.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 20 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.530, de 20 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05529",
+   "short": "Lei 5529/2025",
+   "title": "Lei nº 5.529, de 20 de fevereiro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2238",
+   "first_law": "lei-2025-05529",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-21",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2238/lei_ordinaria-5529-2025.pdf",
+     "sha256": "2df6db8a1464ca06220a6019736e62d3feeefbcc695c86bb4bc1392f153b8cfd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.529, DE 20 DE FEVEREIRO DE 2025.\nDispõe sobre a isenção do pagamento da taxa de vistoria para veículos 0km utilizados como táxis, veículos de turismo e mototáxis no município de Foz do Iguaçu no ano de sua aquisição, conforme especifica.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 7º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam isentos do pagamento da taxa de vistoria os veículos automotores novos (0km) adquiridos e destinados à prestação de serviço de transporte de passageiros na modalidade táxi, veículos de turismo e mototáxis no município de Foz do Iguaçu, em substituição a veículo utilizado anteriormente e sobre o qual já tenha sido recolhida a taxa de vistoria no mesmo ano.\n§ 1º A isenção prevista no caput deste artigo aplica-se exclusivamente à taxa de vistoria obrigatória para cadastramento de novo veículo em substituição a outro, sendo necessária a baixa do veículo antigo.\n§ 2º A isenção da taxa de vistoria não exime o proprietário do veículo da obrigação de realizar as vistorias nos anos seguintes, bem como o pagamento da taxa inerente a vistorias dos anos subsequentes, em conformidade com a legislação vigente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O benefício estabelecido por esta Lei será concedido mediante a apresentação de comprovante de compra do veículo 0km, emitido em nome do proprietário do veículo, junto ao órgão municipal competente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A implementação desta Lei será regulamentada pelo Poder Executivo, no que couber, para execução.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data da sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 20 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.529, de 20 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00441",
+   "short": "LC 441/2025",
+   "title": "Lei Complementar nº 441, de 20 de fevereiro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2237",
+   "first_law": "lc-2025-00441",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-21",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2237/441_-_promulgada.pdf",
+     "sha256": "998e6a67a99c935252474f5c922e3a607b8d263b019cc38f12749452691ea0e5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 441, DE 20 DE FEVEREIRO DE 2025.\nAltera dispositivo na Lei Complementar nº 223, de 1º de setembro de 2014, que \"Dispõe sobre o serviço público de transporte por táxi, atividade de interesse público que consiste no transporte de passageiros em veículo de aluguel a taxímetro, e dá outras providências\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, e eu Presidente, promulgo nos termos dos §§ 7º e 8º do artigo 49 da Lei Orgânica do Município, a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O § 5º do artigo 17 da Lei Complementar nº 223, de 1º de setembro de 2014, passa a vigorar com a seguinte redação:\n\"Art. 17. [...] [...]\n§ 5º O taxista permissionário poderá conduzir qualquer veículo vinculado a uma permissão de táxi, sem necessidade de cadastro extra, desde que esteja com sua credencial válida.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data da sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 20 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 441, de 20 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05528",
+   "short": "Lei 5528/2025",
+   "title": "Lei nº 5.528, de 23 de janeiro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2236",
+   "first_law": "lei-2025-05528",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-24",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2236/lei_ordinaria-5528-2025_assinada.pdf",
+     "sha256": "dc1b2460fe46479500facc0b42e7c968ff20416101a568ec66a470ea2c283e7f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.528, DE 23 DE JANEIRO DE 2025.\nDispõe sobre a instituição de datas comemorativas.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, o Prefeito Municipal, nos termos do § 1º do artigo 49 da Lei Orgânica do Município sancionou, e eu, Presidente, nos termos do § 8º do mesmo artigo, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A instituição de datas comemorativas e concessão de prêmios obedecerá ao critério da alta significação para a sociedade ou para segmentos profissionais, políticos, religiosos, culturais e étnicos que a compõem.\n§1º Para efeitos desta Lei, serão consideradas datas comemorativas a instituição de dia, semana, mês, ano ou similares, destinados à celebração ou à promoção de temas específicos.\n§2° Para efeitos desta Lei, serão considerados concessões de prêmios as honrarias específicas por temas e segmentos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A definição do critério de alta significação da data comemorativa, será dada quando representar interesses específicos e de toda a sociedade, devendo observar os seguintes critérios:\nI - ter organizações ou associações legalmente reconhecidas e vinculadas aos respectivos segmentos;\nII - ter realizado consulta ou reunião ampliada ou audiências públicas, devidamente documentadas, com profissionais, estudiosos ou especialistas no tema sobre o qual se refere, além de próprio segmento interessado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Qualquer criação de nova concessão de Prêmio somente poderá ser feita desde que seja precedido por consulta popular e subscrita por no mínimo 0,5% do eleitorado municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data da sua publicação.\nGabinete do Presidente da Câmara Municipal de Foz do Iguaçu, 23 de janeiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.528, de 23 de janeiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05526",
+   "short": "Lei 5526/2025",
+   "title": "Lei nº 5.526, de 15 de janeiro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2234",
+   "first_law": "lei-2025-05526",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-16",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2234/5526.pdf",
+     "sha256": "254bfc8b1a19dc5369d805d8d1e27c648a5ae40e53c3aa80394be4f03770c9ca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.526, DE 15 DE JANEIRO DE 2025.\nAltera a Lei no 5.027, de 27 de setembro de 2021, que \"Dispõe sobre a reestruturação do Conselho Municipal da Juventude - CMJ\", para maior inclusão e representatividade dos jovens.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o O art. 6o da Lei no 5.027/2021 passa a vigorar com a seguinte redação e acrescido dos seguintes incisos IV e V:\n\"Art. 6o As vagas das organizações da sociedade civil serão destinadas para jovens de 15 à 29 anos, nas seguintes categorias de representação:\nI - entidades estudantis;\nII - organizações da sociedade civil;\nIII - organizações classistas;\nIV - órgãos de classe;\nV - juventude livre, que não esteja representando organizações na referida vaga.\n[...]\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O art. 10 da Lei no 5.027/2021 passa a vigorar acrescido do seguinte parágrafo único:\n\"Art. 10. [...]\nParágrafo único. Comprovada a inércia total do Conselho em vigor, a sociedade civil organizada poderá, por meio de uma conferência livre, instituir e eleger a nova composição do Conselho Municipal de Juventude - CMJ.\" (NR)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O art. 16 da Lei no 5.027/2021 passa a vigorar com a seguinte redação no § 3o e acrescido do seguinte § 4o:\n\"Art. 16. [...] [...] Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código b3245883-253d-48d8-b6a0-0a59278881d8.\nID.: 1/2 .../Lei no 5.526 - fl. 02\n§ 3o A função de Presidente, no primeiro ano do mandato do Conselho Municipal da Juventude - CMJ, será exercida por representante eleito e, a partir de então, haverá a alternância supracitada.\n§ 4o Em caso de empate no processo eleitoral no primeiro ano, será conferida a vantagem à representação da sociedade civil. Nos demais casos, o desempate será pelo voto de minerva do presidente eleito.\"(NR)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Revoga-se o art. 7o da Lei no 5.027/2021.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 15 de janeiro de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Antonio Aparecido Sapia Antonio Secretário Municipal de Esporte, Lazer, Juventude e Melhor Idade Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código b3245883-253d-48d8-b6a0-0a59278881d8.\nID.: 2/2 Assinado digitalmente por LARISSA FERREIRA:02569692212 CPF: (02569692212) Data: 15/01/2025 02:31 Assinado digitalmente por ANTONIO APARECIDO SAPIA:04387761865 CPF: (04387761865) Data: 16/01/2025 07:34 Assinado digitalmente por JOAQUIM SILVA E LUNA:33486476734 CPF: (33486476734) Data: 16/01/2025 02:48 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.526/2025 Assunto: ALTERA A LEI NO 5.027, DE 27 DE SETEMBRO DE 2021, QUE \"DISPÕE SOBRE A REESTRUTURAÇÃO DO CONSELHO MUNICIPAL DA JUVENTUDE - CMJ\", PARA MAIOR INCLUSÃO E REPRESENTATIVIDADE DOS JOVENS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=b3245883-253d-48d8-b6a0-0a59278881d8 Hash do Documento Código para verificação:\nb3245883-253d-48d8-b6a0-0a59278881d8 A3F7E886659C9C49E6EEDBCA577FFABB3D423B2B38CAFEE4AC3252D16D33DB61 Anexos 5526 - ALTERA LEI 5.027-2021 REESTRUTURAÇÃO DO CONSELHO MUNICIPAL DA JUVENTUDE (CMJ) - PL 142-2024 - VEREADORA YASMIN HACHEM..docx - e9be21f2-f141-4d20-aa4c-2a0403135c29 PL 142-2024 - YASMIN HACHEM.pdf - b66eace6-ba58-421a-97ef-8d1fd27afb9b MANIFESTAÇÃO SMEL - MEMORANDO INTERNO- Nº 1901-2025.pdf - 5c9380e3-6b73-460e-95ca-7ba6b853ca5b MANIFESTAÇÃO PGM - MEMORANDO INTERNO- Nº 1212-2025.pdf - 4ed76725-8c96-43fb-8cae-dea7c8cd82ee 5526 - ALTERA LEI 5.027-2021 REESTRUTURAÇÃO DO CONSELHO MUNICIPAL DA JUVENTUDE (CMJ) - PL 142-2024 - VEREADORA YASMIN HACHEM.pdf - 8135106d-82d3-4b85-b2a7-b796c094ced7 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 16/01/2025 14:48:15 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 15/01/2025 14:31:17 - OK Tipo: Assinatura Digital ANTONIO APARECIDO SAPIA (Signatário) - CPF: ***87761865** em 16/01/2025 7:34:27 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 17/01/2025 é(são) :\nPublicado no Diário Oficial Edição: 5140 - Data: 16/01/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.526, de 15 de janeiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05525",
+   "short": "Lei 5525/2025",
+   "title": "Lei nº 5.525, de 15 de janeiro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2233",
+   "first_law": "lei-2025-05525",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-16",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2233/5525.pdf",
+     "sha256": "0eaecf753316840b6b515555baea80e2b64bd89003f333705dfa0305f250ad2c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.525, DE 15 DE JANEIRO DE 2025.\nAltera a Lei no 4.331, de 14 de maio de 2015, que \"Dispõe sobre a obrigatoriedade da presença de doula durante o pré-parto, parto e pós-parto imediato, sempre que solicitada pela parturiente\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam alterados o caput e §§ 1o e 2o do art. 1o, revogado o Parágrafo único do art. 2o e acrescidos o § 3o ao art. 1o, o art. 2o-A e o art. 2o-B, à Lei no 4.331, de 14 de maio de 2015, com a seguinte redação:\n\"Art. 1o Ficam as maternidades, casas de parto e estabelecimentos hospitalares congêneres, da rede pública e privada do Município, obrigados a permitir a presença da Doula, sempre que solicitada pela parturiente, durante o trabalho de parto, parto e pós-parto imediato, independentemente da via de nascimento.\n§ 1o Para os efeitos desta Lei e em conformidade com a Classificação Brasileira de Ocupações (CBO), código 3221-35, Doulas são acompanhantes de parto escolhidas livremente pelas gestantes e parturientes, com certificação ocupacional em curso específico para essa finalidade.\n§ 2o A presença das Doulas não substitui o direito à presença do acompanhante, conforme Lei Federal no 11.108/2005.\n§ 3o A presença das Doulas será garantida mesmo que o espaço físico do centro obstétrico não atenda integralmente às especificações da Resolução RDC no 50/2002 do Ministério da Saúde, ou outra que a substitua.\" (NR) \"Art. 2o [...]\nParágrafo único. REVOGADO.\" (NR) \"Art. 2o-A A presença da Doula será autorizada mediante prévio cadastramento no estabelecimento onde será realizado o parto, com a apresentação dos seguintes documentos:\nI - carta de apresentação contendo o nome completo, endereço, número do CPF e RG, contato telefônico e endereço eletrônico da Doula, bem como a autorização da gestante para a atuação da Doula;\nII - cópia de documento oficial de identidade com foto;\nEste documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 4c26aced-3a37-4e38-9d52-492ee7302fae.\nID.: 1/2 .../Lei no 5.525 - fl. 02\nIII - cópia do certificado ocupacional de Doula;\nIV - relatório contendo a descrição das ações de apoio e conforto que serão utilizadas no trabalho de parto, parto e pós-parto imediato, e o planejamento das ações da Doula.\n§ 1o Os documentos exigidos para o cadastro da Doula deverão ser apresentados uma única vez, no ato do primeiro cadastro no estabelecimento, sem necessidade de reapresentação periódica, à exceção da autorização da gestante prevista no inciso I deste artigo.\n§ 2o O estabelecimento de saúde deverá aceitar o cadastro das Doulas a qualquer tempo, sendo vedada a limitação de período de apresentação da documentação para fins de cadastramento.\n§ 3o Caso haja atualização em sua documentação, esta poderá ser apresentada conforme necessário, sem ônus adicional ou periodicidade obrigatória estabelecida pelos estabelecimentos.\n§ 4o Os estabelecimentos de saúde poderão, a seu critério, emitir crachá de identificação para as Doulas cadastradas, visando facilitar a verificação do cadastro e identificação durante o acompanhamento das parturientes.\"\n\"Art. 2o-B Nos casos de abortamento e óbito fetal, fica garantido à gestante o direito de contar com o suporte de uma Doula, sempre que assim o desejar.\n§ 1o O apoio da Doula em tais casos deverá seguir as mesmas orientações e limitações aplicadas ao trabalho de parto e pós-parto imediato, conforme previsto nesta Lei.\n§ 2o A presença da Doula em casos de abortamento ou óbito fetal deverá ser respeitada, sem qualquer ônus para a gestante e sem restrições quanto ao espaço físico do ambiente hospitalar.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 15 de janeiro de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Fabio de Mello Secretária Municipal Secretário Municipal da Administração e Recursos Humanos da Saúde Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 4c26aced-3a37-4e38-9d52-492ee7302fae.\nID.: 2/2 Assinado digitalmente por FABIO DE MELLO:03734638984 CPF: (03734638984) Data: 15/01/2025 03:55 Assinado digitalmente por LARISSA FERREIRA:02569692212 CPF: (02569692212) Data: 16/01/2025 01:00 Assinado digitalmente por JOAQUIM SILVA E LUNA:33486476734 CPF: (33486476734) Data: 16/01/2025 02:51 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.525/2025 Assunto: ALTERA A LEI Nº 4.331, DE 14 DE MAIO DE 2015, QUE \"DISPÕE SOBRE A OBRIGATORIEDADE DA PRESENÇA DE DOULA DURANTE O PRÉ-PARTO, PARTO E PÓS-PARTO IMEDIATO, SEMPRE QUE SOLICITADA PELA PARTURIENTE\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=4c26aced-3a37-4e38-9d52-492ee7302fae Hash do Documento Código para verificação:\n4c26aced-3a37-4e38-9d52-492ee7302fae A356720EAADCDFB5D83AAA60E360FCF446B81EF669F53C89B014572573756262 Anexos PL 126-2024 - YASMIN HACHEM.pdf - 86c01278-1be8-4c6f-804e-2b6beb5c71af MANIFESTAÇÃO PGM - PARECER- Nº 5-2025.pdf - 3a445635-7f20-4746-b512-fa8dc9d42c44 MANIFESTAÇÃO SMSA - MEMORANDO INTERNO- Nº 164-2025.pdf - b5551658-f245-4a29-8859-255515ce4bb0 5525 - ALTERA LEI 4.331-2015 PRESENÇA DE DOULA NO PARTO - PL 126-2024 - VEREADORA YASMIN HACHEM..docx - 0d8c9d39-2fef-476c-a1af-b7b084711bc0 5525 - ALTERA LEI 4.331-2015 PRESENÇA DE DOULA NO PARTO - PL 126-2024 - VEREADORA YASMIN HACHEM.pdf - 88e8eb16-2505-4605-968d-1d37bd32b72b JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 16/01/2025 14:51:47 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 16/01/2025 13:00:54 - OK Tipo: Assinatura Digital FABIO DE MELLO (Signatário) - CPF: ***34638984** em 15/01/2025 15:55:56 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 17/01/2025 é(são) :\nPublicado no Diário Oficial Edição: 5140 - Data: 16/01/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.525, de 15 de janeiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05524",
+   "short": "Lei 5524/2025",
+   "title": "Lei nº 5.524, de 15 de janeiro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2232",
+   "first_law": "lei-2025-05524",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-15",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2232/5524.pdf",
+     "sha256": "f7c72c42db5f17ac7ef374221b08cd059cb00684540593124d40b83bfb4fb91b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.524, DE 15 DE JANEIRO DE 2025.\nAltera a Lei no 4.598, de 14 de março de 2018, que Altera a estrutura instituída pela Lei no 3.515, de 19 de dezembro de 2008, que \"Cria a Controladoria Geral do Município de Foz do Iguaçu e dispõe sobre o Sistema de Controle Interno Municipal nos termos do art. 31, da Constituição Federal, art. 59, da Lei Complementar no 101, de 4 de maio de 2000 e Lei Orgânica do Município\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o A Lei no 4.598, de 14 março de 2018, passa a vigorar com a seguinte redação:\n\"Art. 8o [...] [...]\nII - Diretoria de Controle de Gestão de Saúde;\n[...]\nV - Diretoria de Controle de Gestão de Compliance e Transparência.\nParágrafo único. Os servidores públicos municipais de cargo efetivo, que ocuparão os cargos de que tratam os incisos I a V, deste artigo, deverão ter formação profissional nas áreas de Direito, Contabilidade, Administração ou Economia.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 15 de janeiro de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração e Recursos Humanos Toríbio Ramão Silveira Controlador Geral do Município Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código f54bede9-db26-4adf-9617-f2d50d9040d3.\nID.: 1/1 Assinado digitalmente por TORIBIO RAMAO SILVEIRA:67218059953 CPF: (67218059953) Data: 15/01/2025 01:24 Assinado digitalmente por LARISSA FERREIRA:02569692212 CPF: (02569692212) Data: 15/01/2025 02:30 Assinado digitalmente por JOAQUIM SILVA E LUNA:33486476734 CPF: (33486476734) Data: 15/01/2025 03:49 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.524/2025 Assunto: ALTERA A LEI Nº 4.598, DE 14 DE MARÇO DE 2018, QUE ALTERA A ESTRUTURA INSTITUÍDA PELA LEI Nº 3.515, DE 19 DE DEZEMBRO DE 2008, QUE \"CRIA A CONTROLADORIA GERAL DO MUNICÍPIO DE FOZ DO IGUAÇU E DISPÕE SOBRE O SISTEMA DE CONTROLE INTERNO MUNICIPAL NOS TERMOS DO ART. 31, DA CONSTITUIÇÃO FEDERAL, ART. 59, DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000 E LEI ORGÂNICA DO MUNICÍPIO\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=f54bede9-db26-4adf-9617-f2d50d9040d3 Hash do Documento Código para verificação:\nf54bede9-db26-4adf-9617-f2d50d9040d3 6E48E24D2BFE9253F14D6959FCC52E12457B422863411817E84AB207E043F048 Anexos 5524 - ALTERA LEI 4598 - CONTROLADORIA - MI 100-2025 - MENSAGEM 002-2025.doc - 18fc2c56-def4-47dc-8440-9b81c34382a5 5524 - ALTERA LEI 4598 - CONTROLADORIA - MI 100-2025 - MENSAGEM 002-2025.pdf - b4c14c87-8e1c-4fc3-b8b9-8c909a319889 JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 15/01/2025 15:49:48 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 15/01/2025 14:30:42 - OK Tipo: Assinatura Digital TORIBIO RAMÃO SILVEIRA (Signatário) - CPF: ***18059953** em 15/01/2025 13:24:17 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 16/01/2025 é(são) :\nPublicado no Diário Oficial Edição: 5139 - Data: 15/01/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.524, de 15 de janeiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05522",
+   "short": "Lei 5522/2025",
+   "title": "Lei nº 5.522, de 9 de janeiro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2230",
+   "first_law": "lei-2025-05522",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-09",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2230/5522.pdf",
+     "sha256": "8e1f5daebef6f94dfd0d1d4db4c3e6425929aaa59e47a0c10311d4766830d80c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.522, DE 9 DE JANEIRO DE 2025.\nAltera a Lei no 5.159, de 21 de setembro de 2022, que \"Dispõe sobre os requisitos de investidura e atribuições dos cargos de provimento em comissão e das funções gratificadas da Câmara Municipal de Foz do Iguaçu\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica acrescido a Subseção IV-A e os artigos 9o-A e 9o-B, à Lei no 5.159, de 21 de setembro de 2022, com a seguinte redação:\n\"Subseção IV-A Da Diretoria de Cerimonial\n"
+      },
+      "art-0009": {
+       "label": "Art. 9o",
+       "kind": "article",
+       "text": "Art. 9o-A São atribuições do Diretor de Cerimonial:\nI - planejar, coordenar, organizar e dirigir todos os eventos oficiais da Câmara Municipal e respectivas formalidades, zelando pela imagem institucional da Câmara Municipal;\nII - organizar e executar serviços protocolares e de cerimonial nas solenidades, recepções oficiais e cerimonial de personalidades civis, militares, religiosas, nacionais e estrangeiras;\nIII - coordenar a logística dos eventos, incluindo a organização do espaço físico, organizando os serviços de recepção de autoridades, homenageados, convidados e participantes de eventos promovidos pela Câmara;\nIV - dar conhecimento prévio ao Presidente e Vereadores do programa e cerimonial das recepções a que tiverem de comparecer;\nV - acompanhar o Presidente ou representante indicado, quando solicitado, em solenidades e visitas oficiais a outros órgãos públicos ou autoridades;\nVI - elaborar e manter atualizado o cadastro de autoridades e personalidades e cadastro de empresas de eventos;\nVII - agendar solenidades e visitas oficiais a outros órgãos públicos ou autoridades;\nVIII - manter contato permanente com os serviços de cerimonial da Prefeitura e de outras esferas de governo e órgãos públicos, para troca e atualização de informações;\nIX - comunicar, com a devida antecedência, aos setores competentes da Câmara as cerimônias a serem realizadas;\nX - executar serviços de recepção da Mesa da Câmara;\nXI - participar das reuniões e prestar outros serviços de apoio, dentro de sua área de atuação;\nXII - estudar e definir os planos de trabalho da sua área de atuação;\nXIII - atuar na gestão, organização e controle das atividades realizadas no Plenário da Câmara Municipal, incluindo o controle e alimentação da agenda;\nXIV - assessorar a Mesa Diretora e os demais Vereadores em questões protocolares e de cerimonial;\nXV - manter o registro e o arquivo de documentos pertinentes de todos os eventos realizados;\nXVI - manter contato permanente com as demais Diretorias, atualizando todos os setores dos eventos, agenda e demais atividades desta Diretoria;\nXVII - participar ativamente da elaboração e execução do Plano Anual de Contratações;\nXVIII - exercer outras atribuições afins.\nArt. 9o-B Constitui requisito mínimo para a nomeação ao cargo de Diretor de Cerimonial a comprovação de conclusão de curso superiorou ensino médio completo com experiência de 2 (dois) anos na função de Cerimonialista, comprovada por meio idôneo.\"\nArt. 2o Altera o Art. 20, da Lei no 5.159, de 21 de setembro de 2022, que passa a ter a seguinte redação:\n\"Art. 20. [...]\nI - quanto as atividades de segurança digital:\na) propor, em articulação com a Mesa Diretora e a Direção Geral, meios e formas de melhoria da segurança digital da Câmara Municipal;\nb) supervisionar as ações voltadas a segurança digital das redes e equipamentos;\nc) Revogado;\nd) Revogado;\ne) Revogado.\nf) interagir com instituições públicas ou privadas, nacionais ou internacionais, que atuem em atividades relativas à segurança digital e de interesse na área de segurança institucional;\n[...]\" (NR)\nArt. 3o Fica acrescido a Subseção X-A, e os artigos 21-A e 21-B, à Lei no 5.159, de 21 de setembro de 2022, com a seguinte redação:\n\"Subseção X-A Da Diretoria de Segurança\n"
+      },
+      "art-0021-a": {
+       "label": "Art. 21-A",
+       "kind": "article",
+       "text": "Art. 21-A. São atribuições do Diretor de Segurança:\nI - propor, em articulação com a Mesa Diretora e a Direção Geral, meios e formas de melhoria da segurança física da Câmara Municipal;\nII - supervisionar as ações voltadas a segurança física das dependências, Vereadores, Servidores e de quaisquer pessoas que eventualmente estiverem na Sede da Câmara;\nIII - organizar e supervisionar os serviços de segurança e vigilância das dependências da Câmara Municipal;\nIV - propor e supervisionar a implantação de novos recursos de segurança, bem como dar melhor eficiência aos já existentes;\nV - planejar, coordenar, controlar, fiscalizar e sistematizar os procedimentos, ações e serviços de segurança institucional no âmbito da Câmara Municipal de Foz do Iguaçu, bem como proceder a estudos visando a adequá-los periodicamente às novas necessidades;\nVI - interagir com instituições públicas ou privadas, nacionais ou internacionais, que atuem em atividades relativas à segurança e de interesse na área de segurança institucional;\nVII - participar ativamente da elaboração e execução do Plano Anual de Contratações;\nVIII - analisar alternativas e propor melhorias em contratos de serviços inerentes à atribuição desta Diretoria;\nIX - promover a execução de medidas para a boa ordem das Sessões Plenárias, de acordo com o Regimento Interno;\nX - Avaliar o resultado do trabalho, detectar falhas e propor modificações;\nXI - exercer outras atribuições afins.\n"
+      },
+      "art-0021-b": {
+       "label": "Art. 21-B",
+       "kind": "article",
+       "text": "Art. 21-B. Constitui requisito mínimo para a nomeação ao cargo de Diretor de Segurança a comprovação de conclusão de curso superior.\"\nArt. 4o Fica acrescentado o Parágrafo único, ao Artigo 22 e os Artigos 27-A e 27-B, todos à Lei no 5.159, de 21 de setembro de 2022, com a seguinte redação:\n\"Art. 22. [...] [...]\nParágrafo único. Ao Assistente Técnico caberá a atuação como chefia imediata do pessoal de seu órgão ou unidade de trabalho.\"\n\"Art. 27-A. O ocupante do cargo de Direção, Assistente Técnico ou Chefia não poderá, em hipótese alguma, escusar-se de decidir em assuntos de sua competência, sob pena de responsabilização pelas consequências decorrentes de sua recusa ou omissão.\"\n\"Art. 27-B. Cumpre aos Servidores cujas atribuições não foram especificadas nesta Lei observar as prescrições legais e regulamentares, executar com zelo e presteza as tarefas que lhe forem cometidas, cumprir as ordens e determinações superiores e formular sugestões ao aperfeiçoamento do trabalho.\"\nArt. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 9 de janeiro de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração Assinado digitalmente por LARISSA FERREIRA:02569692212 CPF: (02569692212) Data: 09/01/2025 02:33 Assinado digitalmente por JOAQUIM SILVA E LUNA:33486476734 CPF: (33486476734) Data: 09/01/2025 02:35 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.522/2025 Assunto: ALTERA A LEI Nº 5.159, DE 21 DE SETEMBRO DE 2022, QUE \"DISPÕE SOBRE OS REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DE PROVIMENTO EM COMISSÃO E DAS FUNÇÕES GRATIFICADAS DA CÂMARA MUNICIPAL DE FOZ DO IGUAÇU\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=604afb42-35b7-4e64-9379-8e8da0a8d919 Hash do Documento Código para verificação:\n604afb42-35b7-4e64-9379-8e8da0a8d919 152B743741FCA780BA986F3113AEAC9D71AEC9A148CD7DA1E5F3AA49654D3719 Anexos PL 02-2025 - MESA DIRETORA.pdf - 3b550b90-f15f-447f-82a8-52238985ca67 5522 - ALTERA LEI 5.159-2022 - 02-2025 - MESA DIRETORA..docx - 6494d0af-8e7d-4f87-8b8a-6c8efe304b95 5522 - ALTERA LEI 5.159-2022 - 02-2025 - MESA DIRETORA.pdf - 5eb4a7d9-7512-455d-aff7-900342c476dc JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 09/01/2025 14:36:26 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 09/01/2025 14:34:03 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 10/01/2025 é(são) :\nPublicado no Diário Oficial Edição: 5135 - Data: 09/01/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.522, de 9 de janeiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05521",
+   "short": "Lei 5521/2025",
+   "title": "Lei nº 5.521, de 9 de janeiro de 2025",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2229",
+   "first_law": "lei-2025-05521",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-09",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2229/5521.pdf",
+     "sha256": "95c95d45854626402293a2e61477e2601ee1d37577459d5cc2b3b578e652fe68",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.521, DE 9 DE JANEIRO DE 2025.\nAltera a Lei no 5.159, de 21 de setembro de 2022, que \"Dispõe sobre os requisitos de investidura e atribuições dos cargos de provimento em comissão e das funções gratificadas da Câmara Municipal de Foz do Iguaçu\", para reestruturar as atribuições do Ouvidor Parlamentar.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o O art. 25 da Lei no 5.159/2022 passa a ter a seguinte redação, revogados os incisos XII e XIII:\n\"Art. 25. [...]\nI - receber, analisar e encaminhar às autoridades e setores competentes as manifestações enviadas pelos usuários, acompanhando o tratamento e a efetiva conclusão das manifestações, em especial aquelas sobre:\na) solicitações, reclamações, denúncias, elogios, sugestões e pedidos de informação atinentes às atividades legislativa e administrativa da Câmara Municipal;\nb) violação ou qualquer forma de discriminação atentatória dos direitos e liberdades fundamentais;\nc) ilegalidades ou abuso de poder.\nII - atender e orientar o público relativamente aos procedimentos específicos para pedidos de acesso à informação;\nIII - promover o intercâmbio de informações e manifestações com outras Ouvidorias;\nIV - facilitar o amplo acesso do usuário aos serviços da Ouvidoria, simplificando seus procedimentos e orientando os cidadãos sobre os meios de formalização das manifestações a serem encaminhadas à Ouvidoria;\nV - comunicar à Presidência condutas de agentes políticos e públicos do Poder Legislativo Municipal, que possam caracterizar a prática de ato ilícito no exercício da função pública;\nVI - exercer suas funções com autonomia e lisura, com vistas a garantir o direito de manifestação dos cidadãos;\nEste documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 3386fb4b-c7c1-4ba1-9578-1c7c1226632f.\nID.: 1/2 .../Lei no 5.521 - fl. 02\nVII - sugerir, quando cabível, a adoção de providências ou apuração de atos considerados irregulares ou ilegais;\nVIII - determinar, de forma fundamentada, o encerramento das manifestações;\nIX - solicitar informações quanto ao andamento de procedimentos iniciados por ação da Ouvidoria;\nX - na comprovação de má-fé na manifestação, notificar o fato aos órgãos competentes para as providências legais;\nXI - elaborar relatório anual das atividades da Ouvidoria para encaminhamento à Presidência.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 9 de janeiro de 2025.\nJoaquim Silva e Luna Prefeito Municipal Larissa Ferreira Secretária Municipal da Administração Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 3386fb4b-c7c1-4ba1-9578-1c7c1226632f.\nID.: 2/2 Assinado digitalmente por LARISSA FERREIRA:02569692212 CPF: (02569692212) Data: 09/01/2025 02:33 Assinado digitalmente por JOAQUIM SILVA E LUNA:33486476734 CPF: (33486476734) Data: 09/01/2025 02:35 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.521/2025 Assunto: ALTERA A LEI Nº 5.159, DE 21 DE SETEMBRO DE 2022, QUE \"DISPÕE SOBRE OS REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DE PROVIMENTO EM COMISSÃO E DAS FUNÇÕES GRATIFICADAS DA CÂMARA MUNICIPAL DE FOZ DO IGUAÇU\", PARA REESTRUTURAR AS ATRIBUIÇÕES DO OUVIDOR PARLAMENTAR.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=3386fb4b-c7c1-4ba1-9578-1c7c1226632f Hash do Documento Código para verificação:\n3386fb4b-c7c1-4ba1-9578-1c7c1226632f 7350572BDD16F75710907D32420575D0668D3EF9E78F8596A8FB1A6295517073 Anexos 5521 - ALTERA LEI 5.159-2022 - REESTRUTURA AS ATRIBUIÇOES DO OUVIDOR PARLAMENTAR PL 146-2024 - MESA DIRETORA..docx - 095e24f8-8640-44ec-9708-c1d8410d102c PL 146-2024 - MESA DIRETORA.pdf - 63c3fa69-6351-4b76-aeb2-7d5903c2ea72 5521 - ALTERA LEI 5.159-2022 - REESTRUTURA AS ATRIBUIÇOES DO OUVIDOR PARLAMENTAR PL 146-2024 - MESA DIRETORA.pdf - 30bf2270-ef44-4c29-8551-6c914085eeed JOAQUIM SILVA E LUNA (Signatário) - CPF: ***86476734** em 09/01/2025 14:35:29 - OK Tipo: Assinatura Digital LARISSA FERREIRA (Signatário) - CPF: ***69692212** em 09/01/2025 14:33:28 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 10/01/2025 é(são) :\nPublicado no Diário Oficial Edição: 5135 - Data: 09/01/2025 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.521, de 9 de janeiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05519",
+   "short": "Lei 5519/2024",
+   "title": "Lei nº 5.519, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2227",
+   "first_law": "lei-2024-05519",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-23",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2227/5519.pdf",
+     "sha256": "06244e2fbb95bd2e6a15b161b536c1a8d1ec2048e2fcce208567ae5310625fa0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.519, DE 20 DE DEZEMBRO DE 2024.\nAcresce dispositivo na Lei no 5.357, de 27 de dezembro de 2023, Cria o Programa de Gestão do Patrimônio Imobiliário de Foz do Iguaçu - PGPI/FI - e autoriza a Desafetação de Imóveis Públicos Dominicais para fins de alienação.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o A Lei no 5.357, de 27 de dezembro de 2023, passa a vigorar acrescida da seguinte redação:\n\"Art. 14. [...] [...]\n§ 4o Os créditos em precatórios vencidos do Município, poderão ser aceitos como forma de pagamento dos bens imóveis públicos, na forma no caput deste artigo, no montante de até 30% (trinta por cento), sendo o procedimento a ser regulamentado por meio de Decreto, observadas as disposições da Resolução no 303, de 18 de dezembro de 2019, do Conselho Nacional de Justiça - CNJ.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Andrey Bachixta Dias Responsável pela Secretaria Municipal de Planejamento e Captação de Recursos Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código bf905d9c-9c12-4f49-8592-be4017ddbebe.\nID.: 1/1 Assinado digitalmente por ANDREY BACHIXTA DIAS:05401760957 CPF: (05401760957) Data: 20/12/2024 05:17 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 05:45 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 21/12/2024 10:05 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 23/12/2024 11:41 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.519/2024 Assunto: ACRESCE DISPOSITIVO NA LEI NO 5.357, DE 27 DE DEZEMBRO DE 2023, CRIA O PROGRAMA DE GESTÃO DO PATRIMÔNIO IMOBILIÁRIO DE FOZ DO IGUAÇU - PGPI/FI - E AUTORIZA A DESAFETAÇÃO DE IMÓVEIS PÚBLICOS DOMINICAIS PARA FINS DE ALIENAÇÃO..\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=bf905d9c-9c12-4f49-8592-be4017ddbebe Hash do Documento Código para verificação:\nbf905d9c-9c12-4f49-8592-be4017ddbebe F6F9310FC01B4EE6B31F383F584B31C0DF31D52CC054DEC400F7CEBCDE678CEF Anexos 5519 - ALTERA LEI 5357-2023 - PGPI - MENSAGEM 072-2024 - SUBSTITUTIVO.doc - 1d5094fd-5839-42aa-a50d-d8ef2d792ed5 5519 - ALTERA LEI 5357-2023 - PGPI - MENSAGEM 072-2024 - SUBSTITUTIVO.pdf - 4ce05375-b047-4254-9b17-0cacf58e8fb3 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 23/12/2024 11:41:58 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 17:45:33 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 21/12/2024 10:06:01 - OK Tipo: Assinatura Digital ANDREY BACHIXTA DIAS (Signatário) - CPF: ***01760957** em 20/12/2024 17:17:26 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5123 - Data: 23/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.519, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05517",
+   "short": "Lei 5517/2024",
+   "title": "Lei nº 5.517, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2225",
+   "first_law": "lei-2024-05517",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-23",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2225/5517.pdf",
+     "sha256": "ea64dc2c9653630897d4b8544225b26234cdf7ae27297ea37b7eca5468b95349",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.517, DE 20 DE DEZEMBRO DE 2024.\nAltera a Lei no 4.988, de 8 de junho de 2021, que Autoriza o Chefe do Poder Executivo Municipal a outorgar Cessão de Uso de imóveis de propriedade do Município ao 9o Grupamento de Bombeiros, da Polícia Militar do Estado do Paraná - PMPR.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o A Lei no 4.988, de 8 de junho de 2021, passa a vigorar com as seguintes alterações:\n\"Art. 2o [...]\n§ 1o A cessionária poderá autorizar ao particular o uso transitório das instalações, de forma gratuita ou onerosa, cuja receita deverá ser revertida ao Fundo de Reequipamento de Bombeiros - FUNREBOM.\n§ 2o A utilização onerosa dos espaços de que trata esta Lei e demais regramentos serão estabelecidos por ato do 9o Grupamento de Bombeiros.\"\n(NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código b03acf86-44a1-4e75-ba3b-7c5800d663e5.\nID.: 1/1 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 05:08 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 21/12/2024 10:07 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 23/12/2024 11:42 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.517/2024 Assunto: ALTERA A LEI Nº 4.988, DE 8 DE JUNHO DE 2021, QUE AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A OUTORGAR CESSÃO DE USO DE IMÓVEIS DE PROPRIEDADE DO MUNICÍPIO AO 9º GRUPAMENTO DE BOMBEIROS, DA POLÍCIA MILITAR DO ESTADO DO PARANÁ - PMPR.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=b03acf86-44a1-4e75-ba3b-7c5800d663e5 Hash do Documento Código para verificação:\nb03acf86-44a1-4e75-ba3b-7c5800d663e5 FBE265FF7DE7E58468AAECB0DE62E032F9EFCA1F26738BA031214E269FD17CE3 Anexos 5517 - ALTERA LEI 4988-2021 - CESSÃO DE USO BOMBEIROS - 2ª VERSÃO - MENSAGEM 075-2024..docx - de22e2e3-4ec7-4f34-beb3-ef797431595f 5517 - ALTERA LEI 4988-2021 - CESSÃO DE USO BOMBEIROS - 2ª VERSÃO - MENSAGEM 075-2024.pdf - 4395ae4f-794e-41d6-9228-ddb8e25821d7 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 23/12/2024 11:42:42 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 17:09:01 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 21/12/2024 10:07:24 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5123 - Data: 23/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.517, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05515",
+   "short": "Lei 5515/2024",
+   "title": "Lei nº 5.515, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2223",
+   "first_law": "lei-2024-05515",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-23",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2223/5515.pdf",
+     "sha256": "afc23cd4a6a0846af394e1e647af2bbbfe6167b2ad9adecc17c17b757629f582",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.515, DE 20 DE DEZEMBRO DE 2024.\nAutoriza a alterar a destinação de áreas situadas no quadro urbano do Município e Comarca de Foz do Iguaçu.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica o chefe do Poder Executivo Municipal autorizado a promover a alteração da destinação das áreas verdes, a seguir descritas, passando estas a destinar-se como arruamento, de acordo com as Plantas e Memoriais Descritivos, devidamente arquivados, com as dimensões e confrontações a seguir especificadas:\nI - Lote no (06.5.40.40) 0076, ocupado pela Rua Lins, com superfície de 164,45m² (cento e sessenta e quatro metros e quarenta e cinco decímetros quadrados), situado no Jardim Lancaster, objeto da Matrícula no 98.065, do 1o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES AZIMUTE MEDIDAS CONFRONTAÇÕES NORTE 268°/88°50'08\" 29,68m Lote no 0115 (06.5.40.41) SUL 269°/89°24'42\" 12,46m Lote no 0173 (06.5.40.31) LESTE R:9,00m 17,20m Rua Lins OESTE R:9,00m 17,05m Rua Lins\nII - Lote no (06.6.25.07) 0257, ocupado pela Rua Lages, com superfície de 181,36m² (cento e oitenta e um metros e trinta e seis decímetros quadrados), situado no Jardim Lancaster, objeto da Matrícula no 101.826, do 1o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES AZIMUTE MEDIDAS CONFRONTAÇÕES NORTE 267°/87°21'00\" 13,03m Lote no 0166 (06.6.25.54) SUL 267°/87°21'00\" 30,00m Lote no 0180 (06.6.25.07) LESTE R:9,00m 17,20m Rua Lages OESTE R:9,00m 17,20m Rua Lages\nIII - Lote no (06.6.25.54) 0244, ocupado pela Rua Nilópolis, com superfície de 179,11m² (cento e setenta e nove metros e onze decímetros quadrados), situado no Jardim Lancaster, objeto da Matrícula no 101.824, do 1o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES AZIMUTE MEDIDAS CONFRONTAÇÕES NORTE 267°/87°21'00\" 30,00m Lote no 0083 (06.6.25.55) SUL 267°/87°21'00\" 13,03m Lote no 0166 (06.6.25.54) LESTE R:9,00m 17,20m Rua Nilópolis OESTE R:9,00m 17,20m Rua Nilópolis\nIV - Lote no (06.6.33.56) 0077, ocupado pela Rua Tapes, com superfície de 179,78m² (cento e setenta e nove metros e setenta e oito decímetros quadrados), situado no Jardim Lancaster, objeto da Matrícula no 94.430, do 1o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES RUMO MEDIDAS CONFRONTAÇÕES NORTE SW 87°17'00\" NE 30,00m Lote no 0207 (06.6.33.57) SUL SW 87°17'00\" NE 13,03m Lote no 0166 (06.6.33.55) LESTE R:9,00m 17,19m Rua Tapes OESTE R:9,00m 17,19m Rua Tapes\nV - Lote no (06.6.33.54) 0077, ocupado pela Rua Sales, com superfície de 179,78m² (cento e setenta e nove metros e setenta e oito decímetros quadrados), situado no Jardim Lancaster, objeto da Matrícula no 94.428, do 1o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES RUMO MEDIDAS CONFRONTAÇÕES NORTE SW 87°17'00\" NE 13,03m Lote no 0166 (06.6.33.55) SUL SW 87°17'00\" NE 30,00m Lote no 0180 (06.6.33.49) LESTE R:9,00m 17,19m Rua Sales OESTE R:9,00m 17,19m Rua Sales\nVI - Lote no (06.6.33.48) 0077, ocupado pela Rua Cacique, com superfície de 179,78m² (cento e setenta e nove metros e setenta e oito decímetros quadrados), situado no Jardim Lancaster, objeto da Matrícula no 94.328, do 1o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES RUMO MEDIDAS CONFRONTAÇÕES NORTE SW 87°17'00\" NE 30,00m Lote no 0180 (06.6.33.49) SUL SW 87°17'00\" NE 13,03m Lote no 0173 (06.6.33.47) LESTE R:9,00m 17,19m Rua Cacique OESTE R:9,00m 17,19m Rua Cacique\nVII - Lote no (06.6.33.50) 0077, ocupado pela Rua Olímpia, com superfície de 179,78m² (cento e setenta e nove metros e setenta e oito decímetros quadrados), situado no Jardim Lancaster, objeto da Matrícula no 94.330 do 1o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES RUMO MEDIDAS CONFRONTAÇÕES NORTE SW 87°17'00\" NE 13,03m Lote no 0166 (06.6.33.51) SUL SW 87°17'00\" NE 30,00m Lote no 0180 (06.6.33.49) LESTE R:9,00m 17,19m Rua Olímpia OESTE R:9,00m 17,19m Rua Olímpia\nVIII - Lote no (06.6.33.52) 0077, ocupado pela Rua Esteio, com superfície de 179,78m² (cento e setenta e nove metros e setenta e oito decímetros quadrados), situado no Jardim Lancaster, objeto da Matrícula no 94.431, do 1o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES RUMO MEDIDAS CONFRONTAÇÕES NORTE SW 87°17'00\" NE 30,00m Lote no 0180 (06.6.33.53) SUL SW 87°17'00\" NE 13,03m Lote no 0166 (06.6.33.51) LESTE R:9,00m 17,19m Rua Esteio OESTE R:9,00m 17,19m Rua Esteio\nIX - Lote no (06.5.32.44) 0077, ocupado pela Rua Tubarão, com superfície de 181,65m² (cento e oitenta e um metros e sessenta e cinco decímetros quadrados), situado no Jardim Lancaster, objeto da Matrícula no 98.068, 1o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES AZIMUTE MEDIDAS CONFRONTAÇÕES NORTE 288°/88°22'00\" 12,72m Lote no 0098 (06.5.32.43) SUL 288°/88°22'00\" 30,00m Lote no 0180 (06.5.40.38) LESTE R:9,00m 17,04m Rua Tubarão OESTE R:9,00m 17,04m Rua Tubarão\nX - Lote no (06.5.40.42) 0077, ocupado pela Rua Lins, com superfície de 181,65m² (cento e oitenta e um metros e sessenta e cinco decímetros quadrados), situado no Jardim Lancaster, objeto da Matrícula no 98.070, do 1o Ofício do Cartório de Registro de imóveis desta Comarca:\nLIMITES AZIMUTE MEDIDAS CONFRONTAÇÕES NORTE 268°/88°22'00\" 30,00m Lote no 0180 (06.5.40.38) SUL 268°/88°22'00\" 12,72m Lote no 0138 (06.5.40.43) LESTE R:9,00m 17,04m Rua Lins OESTE R:9,00m 17,04m Rua Lins\nXI - Lote no (10.1.06.06) 0088, ocupado pela Rua Jardel Filho, com superfície de 194,66m² (cento e noventa e quatro metros e sessenta e seis decímetros quadrados), situado no Loteamento denominado Jardim Porto Bello, objeto da Matrícula no 100.525, do 1o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES RUMO MEDIDAS CONFRONTAÇÕES NORTE NW 85°23'14\" SE 30,00m Lote nos 0045 e 0518 (10.1.06.06) SUL NW 85°23'14\" SE 31,44m Travessa no 04 (Rua Jardel Filho) LESTE R=10,00m 6,02m Alameda 2-D (Rua Jardel Filho) OESTE R=10,00m 6,02m Alameda 1-D (Rua Jardel Filho)\nXII - Lote no (10.1.06.06) 0280, ocupado por parte da Rua Alceu de Amoroso Lima, com superfície de 404,27m² (quatrocentos e quatro metros e vinte e sete decímetros quadrados), situado no Loteamento denominado Jardim Porto Bello, objeto da Matrícula no 100.526, do 1o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES RUMO MEDIDAS CONFRONTAÇÕES NORTE NW 85°23'14\" SE 50,00m Lote no 0573 (10.1.06.10) SUL NW 85°23'14\" SE 30,00m Lote no 0518 (10.1.06.06) LESTE R=10,00m 17,73m Alameda 2-E (Rua Alceu de Amoroso Lima) OESTE R=10,00m 17,73m Alameda 1-E (Rua Alceu de Amoroso Lima)\nXIII - Parte I do Lote no (10.3.15.14) 0384 ocupado pela Rua das Campânulas, com superfície de 148,90m² (cento e quarenta e oito metros e noventa decímetros quadrados), situado no Loteamento denominado Vila Adriana, objeto da Matrícula no 33.723, do 2o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES RUMO MEDIDAS CONFRONTAÇÕES NORTE R=10,00m 15,28m Rua das Campânulas SUL R=10,00m 15,28m Rua das Campânulas LESTE SW 01°07'20\" NE 9,60m Parte do Lote no 0384 (10.3.15.14) OESTE SW 01°07'20\" NE 25,00m Lote no 0419 (10.3.15.15)\nXIV - Parte II do Lote no (10.3.15.14) 0384, ocupado pela Rua Flor de Liz, com superfície de 148,90m² (cento e quarenta e oito metros e noventa decímetros quadrados), situado no Loteamento denominado Vila Adriana, objeto da Matrícula 33.723, do 2o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES RUMO MEDIDAS CONFRONTAÇÕES NORTE R=10,00m 15,28m Rua das Campânulas SUL R=10,00m 15,28m Rua das Campânulas LESTE SW 01°07'20\" NE 25,00m Lotes nos 0093 e 0108 (10.3.15.35) OESTE SW 01°07'20\" NE 9,60m Parte do Lote no 0384 (10.3.15.14)\nXV - Lote no (10.2.35.18) 0059, ocupado pela Travessa Izabel Bonini Paza, com superfície 170,00m² (cento e setenta metros quadrados), situado no Loteamento denominado Parque Residencial Morumbi I, objeto da Matrícula no 53.461, do 2o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES AZIMUTE MEDIDAS CONFRONTAÇÕES NORTE 270°/90°00'00\" 23,00 Rua Pompeu de Toledo SUL - - - LESTE R:64,25m 18,00m Travessa Izabel Bonini Paza OESTE R:64,25m 18,00m Travessa Izabel Bonini Paza\nXVI - Lote no (10.2.35.38) 0059, ocupado pela Travessa Caio Martins, com superfície 170,00m² (cento e setenta metros quadrados), situado no Loteamento denominado Parque Residencial Morumbi I, objeto da Matrícula no 53.464, do 2o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES AZIMUTE MEDIDAS CONFRONTAÇÕES NORTE - - - SUL 270°/90°00'00\" 23,00 Rua Belford Duarte LESTE R:64,25m 18,00m Travessa Caio Martins OESTE R:64,25m 18,00m Travessa Caio Martins\nXVII - Lote no (10.2.27.19) 0059, ocupado pela Rua Engenheiro Araripe, com superfície 170,00m² (cento e setenta metros quadrados), situado no Loteamento denominado Parque Residencial Morumbi I, objeto da Matrícula no 53.473, do 2o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES AZIMUTE MEDIDAS CONFRONTAÇÕES NORTE 270°/90°00'00\" 23,00 Rua Geraldo José de Almeira SUL - - - LESTE R:64,25m 18,00m Rua Engenheiro Araripe OESTE R:64,25m 18,00m Rua Engenheiro Araripe\nXVIII - Lote no (10.2.35.05) 0059, ocupado pela Travessa Alvino Zeimann, com superfície 170,00m² (cento e setenta metros quadrados), situado no Loteamento denominado Parque Residencial Morumbi I, objeto da Matrícula no 53.460, 2o Ofício do Cartório de Registro de Imóveis desta comarca:\nLIMITES AZIMUTE MEDIDAS CONFRONTAÇÕES NORTE 270°/90°00'00\" 23,00 Rua Pompeu de Toledo SUL - - - LESTE R:64,25m 18,00m Travessa Alvino Zeimann OESTE R:64,25m 18,00m Travessa Alvino Zeimann\nXIX - Lote no (10.2.27.06) 0322, ocupado pela Rua Eunápio de Queiroz e pela Travessa Caio Martins, com superfície 1.377,75m² (mil trezentos e setenta e sete metros e setenta e cinco decímetros quadrados), situado no Loteamento denominado Parque Residencial Morumbi I, objeto da Matrícula no 53.469, do 2o Ofício do Cartório de Registro de Imóveis desta Comarca:\nRoteiro: Partindo de um ponto situado no alinhamento predial da Rua José Carlos Pace com o Lote no 0510 (10.2.27.11), segue no AZ 90°00'00\" e se mede 111,50, confrontando com os Lotes 0510, 0208 e 0446 (10.2.27.11) e atingindo a Avenida Mario Filho, onde toma uma deflexão para o rumo AZ 180°00'00\" e se mede 10,41m, confrontando com a Avenida Mario Filho e atingindo o Lote no 0228, onde toma uma deflexão para o AZ 270°05'00\" e se mede 47,25m, confrontando com os Lotes nos 0228 e 0189 (10.2.27.05), onde toma uma deflexão para o AZ 180°00'00\" e se mede 52,00m, confrontando com os Lotes nos 0189, 0152, 0139, 0126 (10.2.27.05) e atingindo o Lote no 0113 (10.2.27.05), onde toma uma deflexão para a esquerda por linha curva com raio de 64,25m que se mede 100,92m, confrontando com a Travessa Caio Martins e Rua Eunápio de Queiroz, atingindo assim o ponto de partida deste roteiro.\nXX - Lote no (10.2.27.17) 0322, ocupado pela Rua Kid Jofre e pela Rua Engenheiro Araripe, com superfície 1.330,50m² (mil trezentos e trinta metros e cinquenta decímetros quadrados), situado no Loteamento denominado Parque Residencial Morumbi I, objeto da Matrícula no 53.472, do 2o Ofício do Cartório de Registro de Imóveis desta Comarca:\nRoteiro: Partindo de um ponto situado no alinhamento predial da Rua Engenheiro Araripe com o Lote no 0052 (10.2.27.18), segue no AZ 180°00'00\" e se mede 52,00m, confrontando com os Lotes nos 0052, 0039, 0026 e 0276 (10.2.27.18), onde toma uma deflexão para o AZ 90°00'00\" e se mede 47,25m, confrontando com os Lotes nos 0276 e 0353 (10.2.27.18) e atingindo a Avenida Mario Filho, onde toma uma deflexão para o AZ 180°00'00\" e se mede 9,41m, confrontando com a Avenida Mário Filho e atingindo o Lote no 0273 (10.2.27.11), onde toma uma deflexão para o AZ 270°00\"00' e se mede 111,50m, confrontando com os Lotes nos 0273, 0208 e 0510 (10.2.27.11), atingindo a Rua José Carlos Pace, onde se toma uma deflexão para a direita por linha curva de raio 64,25m e se mede 100,92m, confrontando com a Rua Kid Jofre e Rua Engenheiro Araripe, atingindo assim o ponto de partida desse roteiro.\nXXI - Parte do Lote no (10.2.35.04) 0322, ocupado pela Rua Vicente Feola, com superfície de 918,64m² (novecentos e dezoito metros e sessenta e quatro decímetros quadrados), situado no Loteamento denominado Parque Residencial Morumbi I, objeto da Matrícula no 53.459, do 2o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES AZIMUTE MEDIDAS CONFRONTAÇÕES NORTE 270°/90°00'00\" 76,35m Lotes nos 0351 (10.2.35.03), 327 (10.2.35.03) e Parte 2 - 0322 SUL 270°/90°00'00\" 111,50m - LESTE R:64,25m 36,95m Rua Vicente Feola OESTE 180°/00°00'00\" 10,41m Avenida Jules Rimet\nXXII - Lote (10.2.27.01) 0122, ocupado pela Rua Eunápio de Queiroz e pela Travessa Balbina de Souza, com superfície 400,00m² (quatrocentos metros quadrados), situado no Loteamento denominado Parque Residencial Morumbi I, objeto da Matrícula 53.465, do 2o Ofício do Cartório de Registro de Imóveis desta Comarca:\nLIMITES AZIMUTE MEDIDAS CONFRONTAÇÕES NORTE 270°/90°00'00\" 25,00 Lote no 0114 (10.2.27.37) SUL - - - LESTE R:64,25m 52,00m Travessa Balbina de Souza OESTE 180°/00°00'00\" 45,00m Lotes no 0231, 0218, 0205 e 0192\nParágrafo único. A alteração de destinação das áreas verdes de que trata este artigo, visa a regularização das áreas ocupadas por vias públicas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para fins de compensação ambiental das áreas de que tratam o art. 1o desta Lei, ficam afetadas como Áreas Verdes, as seguintes áreas:\nI - a área de 164,45m² correspondente a 1,0332% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (06.5.40.40) 0076, de que trata o inciso I do art. 1o desta Lei;\nII - a área de 181,36m², correspondente a 1,1394% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (06.6.25.07) 0257, de que trata o inciso II do art. 1o desta Lei;\nIII - a área de 179,11m², correspondente a 1,1253% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (06.6.25.54) 0244, de que trata o inciso III do art. 1o desta Lei;\nIV - a área de 179,78m², correspondente a 1,1295% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (06.6.33.56) 0077, de que trata o inciso IV do art. 1o desta Lei;\nV - a área de 179,78m², correspondente a 1,1295% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (06.6.33.54) 0077, de que trata o inciso V do art. 1o desta Lei;\nVI - a área de 179,78m², correspondente a 1,1295% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (06.6.33.48) 0077, de que trata o inciso VI do art. 1o desta Lei;\nVII - a área de 179,78m², correspondente a 1,1295% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (06.6.33.50) 0077, de que trata o inciso VII do art. 1o desta Lei;\nVIII - a área de 179,78m², correspondente a 1,1295% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (06.6.33.52) 0077, de que trata o inciso VIII do art. 1o desta Lei;\nIX - a área de 181,65m², correspondente a 1,1412% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (06.5.32.44) 0077, de que trata o inciso IX do art. 1o desta Lei;\nX - a área de 181,65m², correspondente a 1,1412% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (06.5.40.42) 0077, de que trata o inciso X do art. 1o desta Lei;\nXI - a área de 598,93m² correspondente a 3,7630% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas,objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação dos Lotes noS (10.1.06.06) 0088 e (10.1.06.06) 0280, de que tratam os incisos XI e XII do art. 1o desta Lei;\nXII - a área de 297,80m² correspondente a 1,8710% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424 (2° Ofício), como compensação de 13,1914% da desafetação do Lote no (10.3.15.14) 0384, de que tratam os incisos XIII e XIV do art.\n1o desta Lei;\nXIII - a área de 170,00m², correspondente a 1,0680% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (10.2.35.18) 0059, de que trata o inciso XV do art. 1o desta Lei;\nXIV - a área de 170,00m², correspondente a 1,0680% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (10.2.35.38) 0059, de que trata o inciso XVI do art. 1o desta Lei;\nXV - a área de 170,70m², correspondente a 1,0680% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (10.2.27.19) 0059, de que trata o inciso XVII do art. 1o desta Lei;\nXVI - a área de 170,00m², correspondente a 1,0680% do Lote no 0402 (10.4.31.02), do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (10.2.35.05) 0059, de que trata o inciso XVIII do art. 1o desta Lei;\nXVII - a área de 1.377,75m², correspondente a 98,8988% do Lote no 0712 (10.4.31.06), do Imóvel denominado Cataratas, objeto da Matrícula no 46.856, do 2o Ofício, como compensação de 100% da desafetação do Lote no (10.2.27.06) 0322, de que trata o inciso XIX do art. 1o desta Lei;\nXVIII - a área de 1.330,50m², correspondente a 8,3594% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (10.2.27.17) 0322, de que trata o inciso XX do art. 1o desta Lei;\nXIX - a área de 918,64m², correspondente a 5,7717% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 66,6768% da desafetação do Lote no (10.2.35.04) 0322, de que trata o inciso XXI do art. 1o desta Lei;\nXX - a área de 400,00m² correspondente a 2,5131% do Lote no (10.4.31.02) 0402, do Imóvel denominado Cataratas, objeto da Matrícula no 42.424, do 2o Ofício, como compensação de 100% da desafetação do Lote no (10.2.27.01) 0122, de que trata o inciso XXII do art. 1o desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Andrey Bachixta Dias Responsável pela Secretaria Municipal de Planejamento e Captação de Recursos Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 05:43 Assinado digitalmente por ANDREY BACHIXTA DIAS:05401760957 CPF: (05401760957) Data: 20/12/2024 05:46 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 21/12/2024 10:08 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 23/12/2024 11:44 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.515/2024 Assunto: AUTORIZA A ALTERAR A DESTINAÇÃO DE ÁREAS SITUADAS NO QUADRO URBANO DO MUNICÍPIO E COMARCA DE FOZ DO IGUAÇU.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=290c9e1a-4635-4795-a66f-43b90fae9b7a Hash do Documento Código para verificação:\n290c9e1a-4635-4795-a66f-43b90fae9b7a 9B9E3FAAA8E82D2FB36F547811CF636E6656FD35FE7B4654B7F1A688DCD70A51 Anexos 5515 - DESAFETAÇÃO E AFETAÇÃO DE ÁREAS - MAJESTIC - MENSAGEM 040-2024 - SUBSTITUTIVO..docx - 6b6c1c58-0b35-45b1-8463-2c1f64c023aa 5515 - DESAFETAÇÃO E AFETAÇÃO DE ÁREAS - MAJESTIC - MENSAGEM 040-2024 - SUBSTITUTIVO.pdf - 9fd8ebc9-0fd9-44b1-896f-8a907e837f08 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 23/12/2024 11:44:24 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 17:43:02 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 21/12/2024 10:08:55 - OK Tipo: Assinatura Digital ANDREY BACHIXTA DIAS (Signatário) - CPF: ***01760957** em 20/12/2024 17:46:38 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5123 - Data: 23/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.515, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05513",
+   "short": "Lei 5513/2024",
+   "title": "Lei nº 5.513, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2221",
+   "first_law": "lei-2024-05513",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2221/5513.pdf",
+     "sha256": "7ad52aa9104c08ee4cf3ea4fd72aa90dfd45e400dcd8b51b25911e6be26bf892",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.513, DE 20 DE DEZEMBRO DE 2024.\nDeclara de Utilidade Pública a \"Associação Kashikoi de Karatê Shotokan\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação Kashikoi de Karatê Shotokan\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 1844e869-0d08-46f7-8507-6b9da5263ff8.\nID.: 1/1 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 20/12/2024 03:10 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 03:13 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/12/2024 04:29 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.513/2024 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO KASHIKOI DE KARATÊ SHOTOKAN\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=1844e869-0d08-46f7-8507-6b9da5263ff8 Hash do Documento Código para verificação:\n1844e869-0d08-46f7-8507-6b9da5263ff8 329F198CC44B6F0DB22C289D27EDAF713B65975E959A123972BE94072F1B9E49 Anexos 5513 - UTILIDADE PÚBLICA ASSOCIAÇÃO KASHIKOI DE KARATÊ SHOTOKAN - PL 145-2024 - VEREADOR JOAO MORALES..docx - 2024c4b6-f164-42c4-b894-5756e3b9c12b PL 145-2024 - JOÃO MORALES.pdf - 5687bd6b-fe9b-48cb-8bfa-368b2047028c 5513 - UTILIDADE PÚBLICA ASSOCIAÇÃO KASHIKOI DE KARATÊ SHOTOKAN - PL 145-2024 - VEREADOR JOAO MORALES.pdf - 3ec11423-8bfa-40e2-b27e-3c9858b41866 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 20/12/2024 16:30:01 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 15:13:03 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 20/12/2024 15:10:49 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.513, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05512",
+   "short": "Lei 5512/2024",
+   "title": "Lei nº 5.512, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2220",
+   "first_law": "lei-2024-05512",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2220/5512.pdf",
+     "sha256": "dfa4e485fa697a04e517c2c1b8662073d4429fc54d7fa04bb08bce91c085850a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.512, DE 20 DE DEZEMBRO DE 2024.\nInstitui e inclui no Calendário Oficial de Eventos do Município a Ecoflores - Feira de Flores Ornamentais.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituída e incluída no Calendário Oficial de Eventos do Município a Feira Ecoflores - Feira de Flores Ornamentais, realizada anualmente na primeira quinzena do mês de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A Feira Ecoflores tem como objetivo promover a exposição e comercialização de flores ornamentais, além de ser um evento de caráter social e cultural, que visa apoiar e divulgar projetos assistenciais e de apoio à comunidade de Foz do Iguaçu e região, com ênfase em causas sociais desenvolvidas pelo Rotary Clube de Foz do Iguaçu - Três Fronteiras.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 10ec8716-680a-432c-978e-23eda431398a.\nID.: 1/1 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 20/12/2024 03:11 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 03:13 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/12/2024 04:29 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.512/2024 Assunto: INSTITUI E INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO A ECOFLORES - FEIRA DE FLORES ORNAMENTAIS.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=10ec8716-680a-432c-978e-23eda431398a Hash do Documento Código para verificação:\n10ec8716-680a-432c-978e-23eda431398a B453DFEAEB2545CBD8C605D0AC8D120EBD32177ADB64BCD5E4BB26C301B721A9 Anexos 5512 - INSTITUI E INCLUI NO CALENDARIO OFICIAL DE EVENTOS A ECOFLORES - PL 143-2024 - VEREADOR JOÃO MORALES..docx - 03689b6f-af17-439c-852c-c0a069c3ead3 PL 143-2024 - JOÃO MORALES.pdf - 8eff8c73-de73-441d-936d-2d46c1e0f09d 5512 - INSTITUI E INCLUI NO CALENDARIO OFICIAL DE EVENTOS A ECOFLORES - PL 143-2024 - VEREADOR JOÃO MORALES.pdf - e4c0ce1e-2dd7-4cd6-9a7e-188c5f591810 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 20/12/2024 16:29:29 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 15:13:17 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 20/12/2024 15:11:05 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.512, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05511",
+   "short": "Lei 5511/2024",
+   "title": "Lei nº 5.511, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2219",
+   "first_law": "lei-2024-05511",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2219/5511.pdf",
+     "sha256": "08089bbf73499dbf464f41b6a5cdadb3d2d75edba35f28ad4f70413e869515d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.511, DE 20 DE DEZEMBRO DE 2024.\nDeclara de Utilidade Pública a \"Liga das Atléticas da Fronteira\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Liga das Atléticas da Fronteira\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 68d32287-c56d-430a-b6ce-a785eacb8d86.\nID.: 1/1 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 20/12/2024 03:09 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 03:13 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/12/2024 04:28 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.511/2024 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"LIGA DAS ATLÉTICAS DA FRONTEIRA\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=68d32287-c56d-430a-b6ce-a785eacb8d86 Hash do Documento Código para verificação:\n68d32287-c56d-430a-b6ce-a785eacb8d86 1DC2E2FBD8477357D832147EE68D96683D3BE9739B255CC452FDF6B4F8F814CF Anexos 5511 - UTILIDADE PÚBLICA LIGA DAS ATLÉTICAS DA FRONTEIRA - PL 140-2024 - VEREADORA YASMIN HACHEM..docx - 1da33265-b41a-48e4-b396-7fa684b7734b PL 140-2024 - YASMIN HACHEM.pdf - d9618f74-0fbd-4c5f-afba-7107c4ebd47e 5511 - UTILIDADE PÚBLICA LIGA DAS ATLÉTICAS DA FRONTEIRA - PL 140-2024 - VEREADORA YASMIN HACHEM.pdf - 4c6aa7a4-7d20-4126-8033-dc7c76cc39c0 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 20/12/2024 16:28:48 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 15:13:52 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 20/12/2024 15:09:36 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.511, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05510",
+   "short": "Lei 5510/2024",
+   "title": "Lei nº 5.510, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2218",
+   "first_law": "lei-2024-05510",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2025/2218/5510.pdf",
+     "sha256": "4fb605eaeec2c5d810f1365abd121b579ebd41692a640ffea4dc4605e65d4644",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.510, DE 20 DE DEZEMBRO DE 2024.\nDeclara de Utilidade Pública a \"Associação Família Solidária Feliz de Foz do Iguaçu - PR\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação Família Solidária Feliz de Foz do Iguaçu - PR\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código cc11e28c-2135-4b5f-a095-ff88effe3f47.\nID.: 1/1 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 20/12/2024 03:05 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 03:14 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/12/2024 04:27 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.510/2024 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO FAMÍLIA SOLIDÁRIA FELIZ DE FOZ DO IGUAÇU - PR\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=cc11e28c-2135-4b5f-a095-ff88effe3f47 Hash do Documento Código para verificação:\ncc11e28c-2135-4b5f-a095-ff88effe3f47 6D0B63A4D9CA058548CC43C431EE73279C9F985C1C76D9D66AD53400C475EF09 Anexos 5510 - UTILIDADE PÚBLICA ASSOCIAÇÃO FAMÍLIA SOLIDÁRIA FELIZ DE FOZ DO IGUAÇU - PR - PL 138-2024 - VEREADOR NEY PATRÍCIO..docx - 5f59bd25-8c06-431f-92b8-d88de7c6e99a PL 138-2024 - NEY PATRÍCIO.pdf - e6cea0a6-bd1f-443e-a37d-be4380296ebd 5510 - UTILIDADE PÚBLICA ASSOCIAÇÃO FAMÍLIA SOLIDÁRIA FELIZ DE FOZ DO IGUAÇU - PR - PL 138-2024 - VEREADOR NEY PATRÍCIO.pdf - b99ba17a-e12a-4564-b585-b91cf7be575c Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 20/12/2024 16:27:28 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 15:14:31 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 20/12/2024 15:05:12 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.510, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05509",
+   "short": "Lei 5509/2024",
+   "title": "Lei nº 5.509, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2217",
+   "first_law": "lei-2024-05509",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2217/5509.pdf",
+     "sha256": "c9d90c2faefe2405f66207a7492a8b2bffe9dd28e5ba9a4fd92a52605a269e8d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.509, DE 20 DE DEZEMBRO DE 2024.\nDeclara de Utilidade Pública a \"Associação Turma do João\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação Turma do João\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 64ada0ca-71e2-4588-afc2-6baa49dad9e6.\nID.: 1/1 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 20/12/2024 03:11 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 03:14 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/12/2024 04:25 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.509/2024 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO TURMA DO JOÃO\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=64ada0ca-71e2-4588-afc2-6baa49dad9e6 Hash do Documento Código para verificação:\n64ada0ca-71e2-4588-afc2-6baa49dad9e6 A60DF631AF9F77E59BCD1378C8FA9936F1A116E192FF48E8AF6CA5150E6AA18A Anexos 5509 - UTILIDADE PÚBLICA ASSOCIAÇÃO TURMA DO JOÃO - PL 113-2024 - VEREADOR CABO CASSOL..docx - 383fba09-0f21-4fe9-81a6-8a478eb27fc1 PL 113-2024 - CABO CASSOL.pdf - 0470aaef-dafb-4c15-883b-7891ce9ce962 5509 - UTILIDADE PÚBLICA ASSOCIAÇÃO TURMA DO JOÃO - PL 113-2024 - VEREADOR CABO CASSOL.pdf - a0481db3-cfc5-4d0c-b823-d0139e8bb601 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 20/12/2024 16:25:13 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 15:14:47 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 20/12/2024 15:11:55 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.509, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05507",
+   "short": "Lei 5507/2024",
+   "title": "Lei nº 5.507, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2215",
+   "first_law": "lei-2024-05507",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2215/5507.pdf",
+     "sha256": "12816c66c792140f7b0b3c4cf51478206233808697be4c2cdc6e77a97ab26401",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.507, DE 20 DE DEZEMBRO DE 2024.\nDeclara de Utilidade Pública a \"Maestro Esporte Clube - Maestro da Bola\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Maestro Esporte Clube - Maestro da Bola\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 7f04b2f9-af69-47b7-9719-65fcd070816d.\nID.: 1/1 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 01:08 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 20/12/2024 01:19 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/12/2024 01:54 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.507/2024 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"MAESTRO ESPORTE CLUBE - MAESTRO DA BOLA\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=7f04b2f9-af69-47b7-9719-65fcd070816d Hash do Documento Código para verificação:\n7f04b2f9-af69-47b7-9719-65fcd070816d 43A6C6BE6B29F05ED3625BDFB937208314180096E2647D1E32572CE078EBCF5B Anexos 5507 - UTILIDADE PÚBLICA MAESTRO ESPORTE CLUBE - PL 117-2024 - VEREADOR KALITO STOECKL..docx - c4cdc755-b139-4f48-9be8-d203e9658a40 5507 - UTILIDADE PÚBLICA MAESTRO ESPORTE CLUBE - PL 117-2024 - VEREADOR KALITO STOECKL.pdf - 2055e78f-0f4f-4327-9151-e25a58077cdd Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 20/12/2024 13:54:20 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 13:08:08 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 20/12/2024 13:19:27 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.507, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05506",
+   "short": "Lei 5506/2024",
+   "title": "Lei nº 5.506, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2214",
+   "first_law": "lei-2024-05506",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2214/5506.pdf",
+     "sha256": "fd7288d3cb5f966ede041e24bb9661d2126bff99f3c0b04246c4a2a9da8205e7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.506, DE 20 DE DEZEMBRO DE 2024.\nDeclara de Utilidade Pública a \"ONG Esportiva Alvorada\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"ONG Esportiva Alvorada\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 1fdb89f0-108f-411e-9ede-0d8a85e88af3.\nID.: 1/1 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 12:45 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 20/12/2024 01:20 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/12/2024 01:53 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.506/2024 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ONG ESPORTIVA ALVORADA\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=1fdb89f0-108f-411e-9ede-0d8a85e88af3 Hash do Documento Código para verificação:\n1fdb89f0-108f-411e-9ede-0d8a85e88af3 85F1AAE192F8260BEDBEF2319744A72C0C8662E1C7833A001DFB6D793E889603 Anexos 5506 - UTILIDADE PÚBLICA ONG ESPORTIVA ALVORADA - PL 112-2024 - VEREADOR MARCIO ROSA..docx - c0cff5ea-1e4a-4980-b0f3-6b78298c8ec8 5506 - UTILIDADE PÚBLICA ONG ESPORTIVA ALVORADA - PL 112-2024 - VEREADOR MARCIO ROSA.pdf - 104fe39a-058a-43c9-8815-9c33b202285d Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 20/12/2024 13:53:22 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 12:45:23 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 20/12/2024 13:20:21 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.506, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05505",
+   "short": "Lei 5505/2024",
+   "title": "Lei nº 5.505, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2213",
+   "first_law": "lei-2024-05505",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2213/5505.pdf",
+     "sha256": "2415ed0ee252eb20e309e6d8c2d35f30490b6694cea151bac40550c5cfbc406b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.505, DE 20 DE DEZEMBRO DE 2024.\nDeclara de Utilidade Pública a \"Associação Marcial Iguaçuense de Thaikido Academia Morales - AMITAM\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação Marcial Iguaçuense de Thaikido Academia Morales - AMITAM\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 996aa14f-b587-41c2-83c8-e18955b9bc48.\nID.: 1/1 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 12:44 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 20/12/2024 01:21 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/12/2024 01:54 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.505/2024 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO MARCIAL IGUAÇUENSE DE THAIKIDO ACADEMIA MORALES - AMITAM\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=996aa14f-b587-41c2-83c8-e18955b9bc48 Hash do Documento Código para verificação:\n996aa14f-b587-41c2-83c8-e18955b9bc48 41DD57DF9927209503DC03F62A62AD4BFD44B902CC7FA5EDCC054EAEED3B6323 Anexos 5505..docx - d1d07865-784f-4d23-b219-60fa757083ec 5505 - UTILIDADE PÚBLICA - ASSOCIAÇÃO MARCIAL IGUAÇUENSE DE THAIKIDO ACADEMIA MORALES AMITAM - PL 179-2023 - MARCIO ROSA.pdf - bfcc2807-e9e0-49bd-8840-752e8c1e3189 5505 - UTILIDADE PÚBLICA - ASSOCIAÇÃO MARCIAL IGUAÇUENSE DE THAIKIDO ACADEMIA MORALES AMITAM - PL 179-2023 - MARCIO ROSA..docx - 640a600b-6961-4e7f-b9cb-c16e218429d8 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 20/12/2024 13:54:56 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 12:44:40 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 20/12/2024 13:21:10 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.505, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00440",
+   "short": "LC 440/2024",
+   "title": "Lei Complementar nº 440, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2284",
+   "first_law": "lc-2024-00440",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2284/440.pdf",
+     "sha256": "835c6bddc008ee236e3da21ef740cbae4f909737031a2fd09cf790880dc5b3c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR No 440, DE 20 DE DEZEMBRO DE 2024.\nDispõe sobre o parcelamento dos débitos relativos à contribuição previdenciária incidente sobre a verba do adicional por decênio - cota segurado - junto ao RPPS a título de ressarcimento ao Município.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Esta Lei Complementar autoriza o pagamento de forma parcelada em até 60 (sessenta) vezes dos valores devidos pelos servidores públicos municipais - cota segurado - ao Município, a título de ressarcimento, referente aos débitos estabelecidos pelos Editais nos 001/2024, 002/2024, 003/2024 e 004/2024 - Termo de Constituição de Crédito Não Tributário, publicados no Diário Oficial do Município de 13 de novembro de 2024 e de 19 de novembro de 2024, e aos que vierem a lhes sucederem.\n§ 1o O parcelamento de que trata o caput deste artigo poderá ser requerido até a data de vencimento do débito estabelecido pelos editais citados e será efetivado por meio de Termo de Acordo de Parcelamento - TAP - junto à Secretaria Municipal da Fazenda, nos termos do art. 72, com aplicação da correção da Unidade Fiscal de Foz do Iguaçu - UFFI, na forma do art. 91, ambos da Lei Complementar no 82/2003 - Código Tributário Municipal.\n§ 2o O pagamento de que trata o caput deste artigo poderá ser efetuado nos bancos conveniados ou descontado diretamente na folha de pagamento dos servidores ativos e inativos, observado o disposto no art. 78, da Lei Complementar no 17, de 30 de agosto de 1993.\n§ 3o O valor de cada parcela de que trata o caput deste artigo não poderá ser inferior a 1/2 (meia) Unidade Fiscal de Foz do Iguaçu - UFFI.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Os débitos a que se refere o caput do art. 1o desta Lei Complementar são relativos à contribuição previdenciária ao Regime Próprio de Previdência Social - RPPS, incidente sobre a verba do adicional por decênio, devidos pelos servidores públicos municipais da Administração Municipal Direta e Indireta, que possuíam a referida rubrica e que se encontravam em atividade no período de janeiro de 2019 a junho de 2022, em conformidade com as orientações do Tribunal de Contas do Estado do Paraná - TCE/PR - por meio do Ofício no 88/24-CAGE, de 29 de outubro de 2024, Anexo I desta Lei Complementar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Os procedimentos complementares necessários para a aplicação desta Lei Complementar, poderão ser estabelecidos por ato do Poder Executivo Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei Complementar entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\n.../Lei Complementar no 440 - fl. 02 Francisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal da Transparência e Governança Salete Aparecida de Oliveira Horst Responsável pela Secretaria Municipal da Fazenda Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/12/2024 12:17 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 12:42 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 20/12/2024 01:00 Assinado digitalmente por SALETE APARECIDA DE OLIVEIRA HORST:72398302920 CPF: (72398302920) Data: 20/12/2024 02:20 PROTOCOLO DE ASSINATURA(S) Tipo: LEI COMPLEMENTAR Número: 440/2024 Assunto: DISPÕE SOBRE O PARCELAMENTO DOS DÉBITOS RELATIVOS À CONTRIBUIÇÃO PREVIDENCIÁRIA INCIDENTE SOBRE A VERBA DO ADICIONAL POR DECÊNIO - COTA SEGURADO - JUNTO AO RPPS A TÍTULO DE RESSARCIMENTO AO MUNICÍPIO.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=0ae304f1-a04e-41f5-b7d6-a17368d5e769 Hash do Documento Código para verificação:\n0ae304f1-a04e-41f5-b7d6-a17368d5e769 908A771BFFBAAA6778786BF651E7E8EEE697D297347782F1803041B860110B01 Anexos 440 - REGULARIZAÇÃO - DECENIO - VERSÃO 25-11-24 - MENSAGEM 81-2024..docx - 1bb4db3a-8f5e-43dc-8813-eb17206d07a2 440 - REGULARIZAÇÃO - DECENIO - VERSÃO 25-11-24 - MENSAGEM 81-2024.pdf - abd20d9b-6a4a-4479-be7f-99d38d34d3ba Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 20/12/2024 12:17:51 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 20/12/2024 12:42:53 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 20/12/2024 13:01:03 - OK Tipo: Assinatura Digital SALETE APARECIDA DE OLIVEIRA HORST (Signatário) - CPF: ***98302920** em 20/12/2024 14:20:57 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 440, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00439",
+   "short": "LC 439/2024",
+   "title": "Lei Complementar nº 439, de 20 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2283",
+   "first_law": "lc-2024-00439",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2283/439.pdf",
+     "sha256": "456590b5a7c200806f0e61b30ee075ad8eaa7da0cb7e3881c4d041ed901350b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR No 439, DE 20 DE DEZEMBRO DE 2024.\nAltera dispositivos da Lei Complementar no 107, de 19 de abril de 2006, que \"Dispõe sobre a reestruturação do Regime Próprio de Previdência do Município de Foz do Iguaçu, cria o FOZ PREVIDÊNCIA, altera dispositivos da Lei Complementar no 17, de 30 de agosto de 1993, e dá outras providências.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica alterado o art. 52-B, da Lei Complementar no 107, de 19 de abril de 2006, que passa a vigorar com a seguinte redação:\n\"Art. 52-B. [...] [...]\n§ 2o Os recursos previstos no § 1o deste artigo, a serem aportados ao FOZ PREVIDÊNCIA, não poderão ser inferiores aos previstos no Anexo III desta Lei Complementar, contendo a discriminação dos itens e dos valores, sendo que a partir de 2025, fica estipulado o valor mínimo de R$ 70.045.718,00 (setenta milhões, quarenta e cinco mil, setecentos e dezoito reais), que serão reajustados anualmente, por decreto municipal, pela variação do Índice Nacional de Preços ao Consumidor - INPC, do Instituto Brasileiro de Geografia e Estatística - IBGE, ou índice que venha a substituí-lo.\n[...]\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O Anexo III da Lei Complementar no 107, de 19 de abril de 2006, passa a vigorar conforme o Anexo desta Lei Complementar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei Complementar entra em vigor na data da publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 20 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal da Transparência e Governança Áurea Cecília da Fonseca Diretora-Superintendente da Foz Previdência - FOZPREV \"ANEXO III - PLANO DE APORTES AO FOZ PREVIDÊNCIA EXERCÍCIO IMPOSTO DE RENDA RETIDO NA FONTE - IRRF (SEM VINCULAÇÕES) \" (NR) Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 20/12/2024 12:11 Assinado digitalmente por AUREA CECILIA DA FONSECA:55695434904 CPF: (55695434904) Data: 20/12/2024 12:30 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 20/12/2024 12:33 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 20/12/2024 01:02 PROTOCOLO DE ASSINATURA(S) Tipo: LEI COMPLEMENTAR Número: 439/2024 Assunto: ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 107, DE 19 DE ABRIL DE 2006.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 439, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05504",
+   "short": "Lei 5504/2024",
+   "title": "Lei nº 5.504, de 19 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2212",
+   "first_law": "lei-2024-05504",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2212/5504.pdf",
+     "sha256": "c0442122186ccf6fb89ebc82f72814102c065224af92224d5b9b6575913463fd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.504, DE 19 DE DEZEMBRO DE 2024.\nInstitui e inclui no Calendário Oficial de Eventos do Município de Foz do Iguaçu o \"Dia da Conscientização da Apraxia de Fala na Infância\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído e incluído no Calendário Oficial de Eventos do Município de Foz do Iguaçu o \"Dia da Conscientização da Apraxia de Fala na Infância\", a ser comemorado anualmente no dia 14 de maio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o O \"Dia da Conscientização da Apraxia de Fala na Infância\" tem o objetivo de conscientizar a população, em especial os gestores e os profissionais da área de saúde, sobre a importância do diagnóstico precoce e do tratamento adequado para a Apraxia de Fala na Infância (AFI).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O disposto no art. 1o desta Lei visa a permitir iniciativas e ações do poder público em parceria com entidades médicas, universidades, escolas, organizações não governamentais e outras entidades da sociedade civil, órgãos municipais, estaduais e federais de saúde e reabilitação.\nParágrafo único. Será estimulada a participação dos profissionais e gestores de saúde nas atividades, com vistas a enfatizar a importância do diagnóstico e do tratamento adequado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 19 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Ulisses Figueiredo de Sousa Responsável pela Secretaria Municipal da Saúde Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 204fc312-c3bc-4b69-be8b-a8e493bb232d.\nID.: 1/1 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 19/12/2024 02:27 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 19/12/2024 03:03 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 19/12/2024 11:40 Assinado digitalmente por ULISSES FIGUEIREDO DE SOUSA:03469465495 CPF: (03469465495) Data: 20/12/2024 10:18 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.504/2024 Assunto: INSTITUI E INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE FOZ DO IGUAÇU O \"DIA DA CONSCIENTIZAÇÃO DA APRAXIA DE FALA NA INFÂNCIA\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=204fc312-c3bc-4b69-be8b-a8e493bb232d Hash do Documento Código para verificação:\n204fc312-c3bc-4b69-be8b-a8e493bb232d 56CDF97A23C8634558A3D12F67C5523FA6E3DC1921B80327B7F045A6D0562B80 Anexos 5504 - INSTITUI E INCLUI NO CALENDARIO OFICIAL DE EVENTOS O DIA DA CONSCIENTIZAÇÃO DA APRAXIA DE FALA NA INFÂNCIA - PL 96-2024 - VEREADORA ANICE GAZZAOUI..docx - ffd41a63-6f6f-4fca-9113-91a0ddf1945f 5504 - INSTITUI E INCLUI NO CALENDARIO OFICIAL DE EVENTOS O DIA DA CONSCIENTIZAÇÃO DA APRAXIA DE FALA NA INFÂNCIA - PL 96-2024 - VEREADORA ANICE GAZZAOUI.pdf - ff2711d0-3472-4d50-9f17-9f050aebe59c PL 96-2024 - ANICE GAZZAOUI.pdf - be5456b1-3979-4e38-8fba-af33dd333f0b Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 19/12/2024 23:40:17 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 19/12/2024 14:28:01 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 19/12/2024 15:03:58 - OK Tipo: Assinatura Digital Ulisses Figueiredo de Sousa (Signatário) - CPF: ***69465495** em 20/12/2024 10:18:55 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.504, de 19 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05503",
+   "short": "Lei 5503/2024",
+   "title": "Lei nº 5.503, de 19 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2211",
+   "first_law": "lei-2024-05503",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2211/5503.pdf",
+     "sha256": "05c9046453ba055e9a67b6c73e498b5f2c072f4089b2d8edf649f8dc788d96b2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.503, DE 19 DE DEZEMBRO DE 2024.\nDeclara de Utilidade Pública a \"Associação Mãos Vivas\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação Mãos Vivas\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 19 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 7521284f-6370-4e83-b30b-a52c295dca35.\nID.: 1/1 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 19/12/2024 01:09 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 19/12/2024 03:03 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 19/12/2024 11:39 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.503/2024 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO MÃOS VIVAS\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=7521284f-6370-4e83-b30b-a52c295dca35 Hash do Documento Código para verificação:\n7521284f-6370-4e83-b30b-a52c295dca35 515D2DA4DB88D3DF93916796A0720C280099242066E08D1422422FE78E65967C Anexos 5503 - UTILIDADE PÚBLICA - ASSOCIAÇÃO MÃOS VIVAS - PL 196-2023 - NEY PATRÍCIO..docx - f4edd212-e3e8-4a56-86d7-0e8817a58dc3 PL 196-2023 - NEY PATRÍCIO.pdf - 6adb4fbb-678d-4152-ae5b-4e657413c23c 5503 - UTILIDADE PÚBLICA - ASSOCIAÇÃO MÃOS VIVAS - PL 196-2023 - NEY PATRÍCIO.pdf - 26767bd2-2226-4a86-9113-8858937bd441 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 19/12/2024 23:39:36 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 19/12/2024 13:09:29 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 19/12/2024 15:03:07 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.503, de 19 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05502",
+   "short": "Lei 5502/2024",
+   "title": "Lei nº 5.502, de 19 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2210",
+   "first_law": "lei-2024-05502",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-20",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2210/5502.pdf",
+     "sha256": "f175dbb290078889ed29a5723941b51a340149d42ae8e51ecc94a5832092f48e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.502, DE 19 DE DEZEMBRO DE 2024.\nDeclara de Utilidade Pública a \"Associação dos Moradores da Vila C Velha - Itaipu C\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação dos Moradores da Vila C Velha - Itaipu C\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei a revogação dos efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 19 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 4e9f05bf-d485-4dd5-9259-1f0371445f20.\nID.: 1/1 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 19/12/2024 12:14 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 19/12/2024 03:03 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 19/12/2024 11:38 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.502/2024 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO DOS MORADORES DA VILA C VELHA - ITAIPU C\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=4e9f05bf-d485-4dd5-9259-1f0371445f20 Hash do Documento Código para verificação:\n4e9f05bf-d485-4dd5-9259-1f0371445f20 FCC9BC55475BA2F79C08B3FE3465765930F4F4C215A502DB7C7FED650ABFBD82 Anexos 5502 - UTILIDADE PÚBLICA - ASSOCIAÇÃO DOS MORADORES DA VILA C VELHA - ITAIPU C - PL 187-2023 - NEY PATRÍCIO..docx - 30d3ce29-2071-4d5c-8076-6065e1a8c95f PL 187-2023 - NEY PATRÍCIO.pdf - e26a20f5-5251-4966-9964-67f3fd8a5345 5502 - UTILIDADE PÚBLICA - ASSOCIAÇÃO DOS MORADORES DA VILA C VELHA - ITAIPU C - PL 187-2023 - NEY PATRÍCIO.pdf - d925b307-63a4-4b90-868a-5c393259d284 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 19/12/2024 23:38:34 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 19/12/2024 12:14:32 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 19/12/2024 15:03:29 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 25/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5122 - Data: 20/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.502, de 19 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05501",
+   "short": "Lei 5501/2024",
+   "title": "Lei nº 5.501, de 19 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2209",
+   "first_law": "lei-2024-05501",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-19",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2209/5501.pdf",
+     "sha256": "5acee2c1e5ed232abc6bd156046e8fd1c166b32637cfbb74f1e2003a6ab4f58d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.501, DE 19 DE DEZEMBRO DE 2024.\nAltera a Lei no 5.275, de 3 de agosto de 2023, que \"Autoriza a exploração do serviço público de loterias no Município de Foz do Iguaçu, denominado Loteria de Foz do Iguaçu - LOTOESTE.\"\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o O caput do art. 1o da Lei no 5.275/2023 passa a vigorar com a seguinte redação:\n\"Art. 1o Fica autorizada a exploração no Município de Foz do Iguaçu do serviço público de loterias, denominado Loteria de Foz do Iguaçu - LOTOESTE, sob quaisquer das modalidades lotéricas previstas na legislação federal vigente.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 19 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal da Transparência e Governança Salete Aparecida de Oliveira Horst Responsável pela Secretaria Municipal da Fazenda Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 61d9edc3-fae5-4dd9-bb44-623646cd96c6.\nID.: 1/1 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 19/12/2024 10:44 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 19/12/2024 10:52 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 19/12/2024 11:05 Assinado digitalmente por SALETE APARECIDA DE OLIVEIRA HORST:72398302920 CPF: (72398302920) Data: 19/12/2024 12:50 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.501/2024 Assunto: ALTERA A LEI Nº 5.275, DE 3 DE AGOSTO DE 2023, QUE \"AUTORIZA A EXPLORAÇÃO DO SERVIÇO PÚBLICO DE LOTERIAS NO MUNICÍPIO DE FOZ DO IGUAÇU, DENOMINADO LOTERIA DE FOZ DO IGUAÇU - LOTOESTE.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=61d9edc3-fae5-4dd9-bb44-623646cd96c6 Hash do Documento Código para verificação:\n61d9edc3-fae5-4dd9-bb44-623646cd96c6 AA94AF5EBDE9E55C5FCD4B81F676E57F68CB713F314999DF5DED65230394A284 Anexos 5501 - ALTERA LEI 5275-2023 - LOTOESTE - PL 121-2024 - VEREADORES NEY PATRÍCIO E EDIVALDO ALCANTARA..docx - ea961235-347b-4e97-b048-f692129c686b PL 121-2024 - EDIVALDO ALCÂNTARA E NEY PATRÍCIO.pdf - 979f0bac-4375-469c-84f6-25427ec3849e 5501 - ALTERA LEI 5275-2023 - LOTOESTE - PL 121-2024 - VEREADORES NEY PATRÍCIO E EDIVALDO ALCANTARA.pdf - 35a41cb2-32af-460d-aaf5-9aad8acd7268 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 19/12/2024 10:53:03 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 19/12/2024 11:05:44 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 19/12/2024 10:44:41 - OK Tipo: Assinatura Digital SALETE APARECIDA DE OLIVEIRA HORST (Signatário) - CPF: ***98302920** em 19/12/2024 12:50:13 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 20/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5121 - Data: 19/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.501, de 19 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05500",
+   "short": "Lei 5500/2024",
+   "title": "Lei nº 5.500, de 16 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2208",
+   "first_law": "lei-2024-05500",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-18",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2208/5500_-_promulgada.pdf",
+     "sha256": "c9d6cc367a2bd2af57af9d32ffd6a78a8a68e30572facc608edcae3d42d5cb92",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.500, DE 16 DE DEZEMBRO DE 2024.\nInstitui o uso do \"Cordão Tulipa Vermelha\" como instrumento auxiliar de orientação para identificação de pessoas com a Doença de Parkinson.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, o Prefeito Municipal, nos termos do § 1º do artigo 49 da Lei Orgânica do Município sancionou, e eu, Primeiro Vice-Presidente, nos termos do § 8º do mesmo artigo, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Foz do Iguaçu, o uso do \"Cordão Tulipa Vermelha\" como instrumento auxiliar e facilitador para identificação de pessoas com a Doença de Parkinson em locais públicos e privados.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos do uso do \"Cordão Tulipa Vermelha\":\nI - sinalizar discretamente aos colaboradores dos estabelecimentos públicos ou privados a restrição motora;\nII - evitar constrangimentos devido à sua condição ou intermitência da presença/ausência de sintomas motores;\nIII - garantir o atendimento preferencial;\nIV - receber suporte específico e ajuda para locomover-se;\nV - solicitar atenção especial em processos rotineiros de segurança dos estabelecimentos;\nVI - favorecer o resgate da autoestima, dignidade e cidadania.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para fins de entendimento e aplicação desta Lei, considera-se:\nI - Doença de Parkinson: é uma doença neurológica que afeta os movimentos da pessoa, causando tremores, lentidão de movimentos, rigidez muscular, desequilíbrio, além de alterações na fala e na escrita, sendo progressiva e incapacitante;\nII - Cordão Tulipa Vermelha: consiste numa faixa estreita de tecido ou material equivalente, de 20mm x 85cm, na cor branca, estampada com desenhos de tulipas vermelhas, acompanhado de um crachá, de 9cm x 6cm, para preenchimento com informações de identificação pessoal e sobre a Doença de Parkinson.\n§ 1º O crachá que acompanha o \"Cordão Tulipa Vermelha\" deverá, obrigatoriamente, conter as seguintes informações: nome completo, endereço, telefone de contato (do responsável ou para emergência), identificação da doença (CID 10 - Classificação Internacional de Doenças), restrição motora, uso de acessório, restrição de medicamentos, constar o uso de DBS (pessoas com implante de eletrodo e data da cirurgia), sendo sugerida, ainda, a adição da lista de medicamentos em uso (opcional).\n§ 2º Caso o crachá não esteja junto ao \"Cordão Tulipa Vermelha\", caberá ao usuário ou ao seu acompanhante / cuidador / responsável a obrigatoriedade de estar de posse do mesmo e do laudo médico atualizado (datado até um ano antes).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O uso do \"Cordão Tulipa Vermelha\" contendo o cartão de identificação é facultado aos indivíduos que tenham a Doença de Parkinson, bem como a seus acompanhantes e cuidadores.\n§ 1º Para sua aquisição do \"Cordão Tulipa Vermelha\", deverão ser apresentados os seguintes documentos: comprovante de aposentadoria por invalidez pela doença em questão, comprovante de cadastro na farmácia de alto custo ou laudo médico e exames comprobatórios, quando cabível.\n§ 2º O uso do \"Cordão Tulipa Vermelha\" não constitui fator condicionante para o gozo de direitos e benefícios já assegurados às pessoas com Doença de Parkinson.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os estabelecimentos públicos e privados devem orientar seus funcionários e colaboradores, diretos ou terceirizados, quanto à identificação de pessoa com Parkinson e outros distúrbios do movimento quanto ao uso do \"Cordão Tulipa Vermelha\", bem como aos procedimentos que possam ser adotados para atenuar as dificuldades dessas pessoas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Primeiro Vice-Presidente da Câmara Municipal de Foz do Iguaçu, 16 de dezembro de 2024.\nVereador Rogério Quadros Primeiro Vice-Presidente JC/ VERIFICAÇÃO DAS ASSINATURAS Código para verificação: 0FAD-5B55-B95B-09B5 Este documento foi assinado digitalmente pelos seguintes signatários nas datas indicadas:\nROGÉRIO QUADROS (CPF 703.XXX.XXX-49) em 17/12/2024 11:24:27 (GMT-03:00) Papel: Parte Emitido por: Sub-Autoridade Certificadora 1Doc (Assinatura 1Doc) Para verificar a validade das assinaturas, acesse a Central de Verificação por meio do link:\nhttps://fozdoiguacu.1doc.com.br/verificacao/0FAD-5B55-B95B-09B5 PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 5120, DE 18 DE DEZEMBRO DE 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.500, de 16 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05498",
+   "short": "Lei 5498/2024",
+   "title": "Lei nº 5.498, de 16 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2206",
+   "first_law": "lei-2024-05498",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-18",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2206/5498_-_promulgada.pdf",
+     "sha256": "11c488d529ed5dce8f3291184451a2fe73edd6b28bdaafba2427d73d42639aef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.498, DE 16 DE DEZEMBRO DE 2024.\nDispõe sobre a proibição de acesso ao benefício do Auxílio Aluguel no município para pessoas condenadas por maus-tratos contra animais.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou, o Prefeito Municipal, nos termos do § 1º do artigo 49 da Lei Orgânica do Município sancionou, e eu, Primeiro Vice-Presidente, nos termos do § 8º do mesmo artigo, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibido o acesso ao benefício do Auxílio Aluguel no município de Foz do Iguaçu para pessoas condenadas por maus-tratos contra animais, conforme estabelecido nesta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta Lei, considera-se maus-tratos a animais qualquer ato que cause dor, sofrimento ou morte a um animal, incluindo, mas não se limitando a: abandono, agressão física, negligência, abuso sexual, envenenamento, entre outros atos cruéis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A proibição de que trata esta Lei será aplicada a partir da data da condenação definitiva da pessoa por maus-tratos a animais, conforme decisão judicial transitada em julgado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Primeiro Vice-Presidente da Câmara Municipal de Foz do Iguaçu, 16 de dezembro de 2024.\nVereador Rogério Quadros Primeiro Vice-Presidente JC/ Assinado por 1 pessoa: ROGÉRIO QUADROS Para verificar a validade das assinaturas, acesse https://fozdoiguacu.1doc.com.br/verificacao/0163-88B5-74B9-C617 e informe o código 0163-88B5-74B9-C617 VERIFICAÇÃO DAS ASSINATURAS Código para verificação: 0163-88B5-74B9-C617 Este documento foi assinado digitalmente pelos seguintes signatários nas datas indicadas:\nROGÉRIO QUADROS (CPF 703.XXX.XXX-49) em 17/12/2024 11:25:48 (GMT-03:00) Papel: Parte Emitido por: Sub-Autoridade Certificadora 1Doc (Assinatura 1Doc) Para verificar a validade das assinaturas, acesse a Central de Verificação por meio do link:\nhttps://fozdoiguacu.1doc.com.br/verificacao/0163-88B5-74B9-C617 PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO Nº 5120, DE 18 DE DEZEMBRO DE 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.498, de 16 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05497",
+   "short": "Lei 5497/2024",
+   "title": "Lei nº 5.497, de 13 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2199",
+   "first_law": "lei-2024-05497",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-13",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2199/5497.pdf",
+     "sha256": "502bbdb69b0b0efc047317ff423af9953d25b2c0b271eb790eeb0693afdaa221",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.497, DE 13 DE DEZEMBRO DE 2024.\nDeclara de Utilidade Pública a \"Associação Mansão das Artes\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica declarada de Utilidade Pública, nos termos da Lei Municipal no 2.643, de 3 de setembro de 2002, a \"Associação Mansão das Artes\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A entidade referida no art. 1o deverá apresentar ao Chefe do Poder Executivo Municipal, até 30 (trinta) de abril de cada ano, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\nParágrafo único. O Poder Executivo enviará à Câmara Municipal, no prazo de 30 (trinta) dias a contar da data de seu recebimento, cópia do relatório circunstanciado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Será objeto de Lei revogando os efeitos da declaração de Utilidade Pública concedida à entidade, quando:\nI - deixar de cumprir a exigência do art. 2o desta Lei;\nII - substituir os fins estatutários ou negar-se a prestar serviços nestes compreendidos ou quando solicitados pela municipalidade, salvo este último por justo motivo;\nIII - alterar sua denominação e, dentro de 30 (trinta) dias contados da averbação no Registro Público, deixar de enviar a mesma à Câmara Municipal para tornar-se objeto de nova lei;\nIV - eleger nova diretoria após esta declaração de utilidade pública e deixar de comprovar a idoneidade moral de seus novos diretores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 13 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança Este documento foi assinado eletronicamente por vários signatários.\nPara verificar as assinaturas vá ao site https://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar e utilize o código 3425a122-842e-4ba3-865d-c2cc656ffb7f.\nID.: 1/1 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 13/12/2024 01:00 Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 13/12/2024 01:10 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 13/12/2024 01:21 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.497/2024 Assunto: DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO MANSÃO DAS ARTES\".\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=3425a122-842e-4ba3-865d-c2cc656ffb7f Hash do Documento Código para verificação:\n3425a122-842e-4ba3-865d-c2cc656ffb7f E6F16E906ED5B376807BA9D565C9A07977A64EDFB072F94C49F81FB21FA98ADE Anexos 5497 - UTILIDADE PUBLICA - ASSOCIAÇÃO MANSÃO DAS ARTES - PL 144-2023 - JOÃO MORALES..docx - 9c409137-4471-4cd6-b2b5-6486cc53d71f 5497 - UTILIDADE PUBLICA - ASSOCIAÇÃO MANSÃO DAS ARTES - PL 144-2023 - JOÃO MORALES.pdf - 67a5f773-31de-467f-b2b9-9c495a05d9a6 Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 13/12/2024 13:00:16 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 13/12/2024 13:10:50 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 13/12/2024 13:21:45 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 16/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5117 - Data: 13/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.497, de 13 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05495",
+   "short": "Lei 5495/2024",
+   "title": "Lei nº 5.495, de 4 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2185",
+   "first_law": "lei-2024-05495",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-05",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2185/5495.pdf",
+     "sha256": "073c9a4f74d9c6d18f9a015893829394486020dd5690300c43c9b60b4051005e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 5.495, DE 4 DE DEZEMBRO DE 2024.\nInstitui e inclui no Calendário Oficial de Eventos do Município de Foz do Iguaçu o mês \"Foz junto com a Melhor Idade\", conforme especifica.\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica instituído e incluído no Calendário Oficial de Eventos do Município de Foz do Iguaçu o mês \"Foz junto com a Melhor Idade\", a ser comemorado anualmente no mês de outubro, direcionado à população idosa do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o São objetivos do mês \"Foz Junto com a Melhor Idade\":\nI - contemplar a assistência integral ao idoso, considerando suas necessidades específicas;\nII - estimular um modo de viver mais saudável em todas as etapas da vida, principalmente ao extrato da população na faixa etária idosa;\nIII - favorecer a prática de atividades que contribuam com a melhoria da qualidade de vida.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O mês \"Foz Junto com a Melhor Idade\", previsto no caput do art. 1o, prevê a implantação das seguintes ações:\nI - promover a Saúde, Promoção Social, Educação, Esporte, Cultura, durante o mês de outubro, através de palestras com profissionais de diversas áreas, seminários, discussões em grupos, atividades de esportes e lazer e exposições;\nII - conscientizar a população sobre a questão do envelhecimento humano através de todos os meios de comunicação social disponíveis no Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito Municipal de Foz do Iguaçu, Estado do Paraná, em 4 de dezembro de 2024.\nFrancisco Lacerda Brasileiro Prefeito Municipal Jean Mauro Miyagawa Mezomo de Souza Secretário Municipal da Administração Ulisses Figueiredo de Sousa Responsável pela Secretaria Municipal da Saúde Nilton Aparecido Bobato Secretário Municipal de Transparência e Governança André dos Santos Responsável pela Secretaria Municipal de Assistência Social Antônio Aparecido Sapia Secretário Municipal de Esporte e Lazer Assinado digitalmente por JEAN MAURO MIYAGAWA MEZOMO DE SOUZA:00958518955 CPF: (00958518955) Data: 04/12/2024 12:54 Assinado digitalmente por FRANCISCO LACERDA BRASILEIRO:53736656491 CPF: (53736656491) Data: 04/12/2024 01:36 Assinado digitalmente por ANTONIO APARECIDO SAPIA:04387761865 CPF: (04387761865) Data: 04/12/2024 01:41 Assinado digitalmente por ANDRE DOS SANTOS:03215284928 CPF: (03215284928) Data: 04/12/2024 04:16 Assinado digitalmente por ULISSES FIGUEIREDO DE SOUSA:03469465495 CPF: (03469465495) Data: 04/12/2024 08:32 Assinado digitalmente por NILTON APARECIDO BOBATO:64806103934 CPF: (64806103934) Data: 05/12/2024 11:13 PROTOCOLO DE ASSINATURA(S) Tipo: LEI Número: 5.495/2024 Assunto: INSTITUI E INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE FOZ DO IGUAÇU O MÊS \"FOZ JUNTO COM A MELHOR IDADE\", CONFORME ESPECIFICA.\nO documento acima foi proposto para assinatura eletrônica na plataforma SID de assinaturas.\nPara verificar as assinaturas clique no link:\ne utilize o código abaixo para verificar se este documento é válido.\nhttps://sistemas.pmfi.pr.gov.br/rp/sidpublico/verificar?codigo=1071a067-8288-4e42-99bb-f3eda1eb6b90 Hash do Documento Código para verificação:\n1071a067-8288-4e42-99bb-f3eda1eb6b90 2D149CBA7E4CAF66830CF9E3D1656DE86D2F16D9FF4E081C732639C392A3765C Anexos 5495 - INSTITUI E INCLUI NO CALENDARIO OFICIAL DE EVENTOS O MÊS FOZ JUNTO COM A MELHOR IDADE - PL 92-2024 - VEREADORA ANICE GAZZAOUI..docx - cc34aace-c01e-43bf-b400-7932199e9c86 PL 92-2024 - ANICE GAZZAOUI.pdf - cf9477d8-2063-4254-9ad1-33a0884bbeeb 5495 - INSTITUI E INCLUI NO CALENDARIO OFICIAL DE EVENTOS O MÊS FOZ JUNTO COM A MELHOR IDADE - PL 92-2024 - VEREADORA ANICE GAZZAOUI.pdf - 9c9fc7a3-d2fe-4de4-b50b-35c3dfdfc07a Francisco Lacerda Brasileiro (Signatário) - CPF: ***36656491** em 04/12/2024 13:36:29 - OK Tipo: Assinatura Digital JEAN MAURO MIYAGAWA MEZOMO DE SOUZA (Signatário) - CPF: ***58518955** em 04/12/2024 12:54:03 - OK Tipo: Assinatura Digital Nilton Aparecido Bobato (Signatário) - CPF: ***06103934** em 05/12/2024 11:13:52 - OK Tipo: Assinatura Digital ANTONIO APARECIDO SAPIA (Signatário) - CPF: ***87761865** em 04/12/2024 13:42:06 - OK Tipo: Assinatura Digital Ulisses Figueiredo de Sousa (Signatário) - CPF: ***69465495** em 04/12/2024 20:32:35 - OK Tipo: Assinatura Digital ANDRE DOS SANTOS (Signatário) - CPF: ***15284928** em 04/12/2024 16:17:00 - OK Tipo: Assinatura Digital O(s) nome(s) indicado(s) para assinatura, bem como seu(s) status em 06/12/2024 é(são) :\nPublicado no Diário Oficial Edição: 5109 - Data: 05/12/2024 A ASSINATURA ELETRÔNICA DESTE DOCUMENTO ESTÁ AMPARADA PELO:\nDECRETO Nº 28.900, DE 20 DE JANEIRO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.495, de 4 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00437",
+   "short": "LC 437/2024",
+   "title": "Lei Complementar nº 437, de 3 de dezembro de 2024",
+   "url": "https://sapl.fozdoiguacu.pr.leg.br/norma/2184",
+   "first_law": "lc-2024-00437",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-04",
+     "source_url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2024/2184/437.pdf",
+     "sha256": "61c6fc7d4f3cd5cc8d92d944a401c1d3d262c43a5f9d04d6b217a300ada4943b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR No 437, DE 3 DE DEZEMBRO DE 2024.\nAltera a Lei Complementar no 244, de 10 de novembro de 2015, que \"Dispõe sobre o serviço de transporte escolar privado no âmbito do município de Foz do Iguaçu\".\nA Câmara Municipal de Foz do Iguaçu, Estado do Paraná, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica alterado o § 1o do art. 24 da Lei Complementar no 244, de 10 de novembro de 2015, que passa a ter a seguinte redação:\n\"Art. 24. [...]\n§ 1o A verificação do estado de conservação do veículo será realizada através de vistorias semestrais, efetuadas pelo órgão competente.\n[...]\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei Complementar entra em vigor na data da sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Fica revogada a Lei Complementar no 422, de 23 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 437, de 3 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
